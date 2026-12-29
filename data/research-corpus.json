@@ -8846,6 +8846,26 @@
           "status": "source_located",
           "wordingType": "not_transcribed",
           "notes": "Named in the cited biographical entry; identity with similarly named narrators must be checked before merging."
+        },
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Entry 1103: Hishām ibn ʿUrwa",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+          },
+          "status": "transcribed",
+          "wordingType": "direct",
+          "arabicText": "وقد سمع هشام بن عروة من عبد الله بن الزبير ... وقد روى هشام عن أبيه وعن امرأته فاطمة بنت المنذر وروى عن وهب بن كيسان وكان ثقة ثبتا كثير الحديث حجة",
+          "notes": "Ibn Saʿd records his hearing from Ibn al-Zubayr, narrations from his father, wife Fāṭima and Wahb ibn Kaysān, and describes him as trustworthy, established and prolific."
+        }
+      ],
+      "death": [
+        {
+          "value": 146,
+          "calendar": "AH",
+          "precision": "reported",
+          "sourceId": "ibn-sad-tabaqat"
         }
       ]
     },
@@ -9687,6 +9707,102 @@
           "status": "source_located",
           "wordingType": "not_transcribed",
           "notes": "Individual entry in Ibn Saʿd's fourth-class Medinan section. Exact printed page should be confirmed against the selected edition."
+        }
+      ]
+    },
+    {
+      "id": "fatima-bint-al-mundhir",
+      "names": [
+        {
+          "value": "فاطمة بنت المنذر بن الزبير",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Fāṭima bint al-Mundhir ibn al-Zubayr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Entry 1103: Hishām ibn ʿUrwa",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's fourth-class Medinan section."
+        }
+      ]
+    },
+    {
+      "id": "wahb-ibn-kaysan",
+      "names": [
+        {
+          "value": "وهب بن كيسان",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Wahb ibn Kaysān",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Entry 1103: Hishām ibn ʿUrwa",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's fourth-class Medinan section."
+        }
+      ]
+    },
+    {
+      "id": "ubaydullah-ibn-urwa",
+      "names": [
+        {
+          "value": "عبيد الله بن عروة بن الزبير",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUbayd Allāh ibn ʿUrwa ibn al-Zubayr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Entry 1104: ʿUbayd Allāh ibn ʿUrwa",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's fourth-class Medinan section."
         }
       ]
     }
@@ -15201,6 +15317,96 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "Explicit narrator/source direction in Ibn Saʿd's individual biography."
+    },
+    {
+      "id": "ibnsad-hisham-from-ibn-zubayr",
+      "subjectId": "abdullah-ibn-al-zubayr",
+      "objectId": "hisham-ibn-urwa",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Entry 1103: Hishām ibn ʿUrwa",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+      },
+      "arabicText": "وقد سمع هشام بن عروة من عبد الله بن الزبير",
+      "translation": "Hishām ibn ʿUrwa heard from ʿAbd Allāh ibn al-Zubayr.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit teacher/source statement in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-hisham-from-urwa",
+      "subjectId": "urwa-ibn-al-zubayr",
+      "objectId": "hisham-ibn-urwa",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Entry 1103: Hishām ibn ʿUrwa",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+      },
+      "arabicText": "وقد روى هشام عن أبيه",
+      "translation": "Hishām ibn ʿUrwa narrated from his father, ʿUrwa ibn al-Zubayr.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit teacher/source statement in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-hisham-from-fatima",
+      "subjectId": "fatima-bint-al-mundhir",
+      "objectId": "hisham-ibn-urwa",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Entry 1103: Hishām ibn ʿUrwa",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+      },
+      "arabicText": "وعن امرأته فاطمة بنت المنذر",
+      "translation": "Hishām ibn ʿUrwa narrated from his wife, Fāṭima bint al-Mundhir.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit teacher/source statement in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-hisham-from-wahb",
+      "subjectId": "wahb-ibn-kaysan",
+      "objectId": "hisham-ibn-urwa",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Entry 1103: Hishām ibn ʿUrwa",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+      },
+      "arabicText": "وروى عن وهب بن كيسان",
+      "translation": "Hishām ibn ʿUrwa narrated from Wahb ibn Kaysān.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit teacher/source statement in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-ubaydullah-urwa-no-hearing",
+      "subjectId": "urwa-ibn-al-zubayr",
+      "objectId": "ubaydullah-ibn-urwa",
+      "relationType": "rejected",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Entry 1104: ʿUbayd Allāh ibn ʿUrwa",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+      },
+      "arabicText": "وقد حكى عنه رؤية ولم يسمع منه حديثا",
+      "translation": "Ibn Saʿd says ʿUbayd Allāh saw his father but did not hear hadith from him.",
+      "wordingType": "direct",
+      "status": "rejected",
+      "confidence": "high",
+      "reviewNotes": "Negative evidence: do not draw a father-to-son hadith transmission edge on this basis."
     }
   ]
 }
