@@ -5762,7 +5762,7 @@
           "sourceId": "ibn-sad-tabaqat",
           "locator": {
             "volume": 5,
-            "page": 342,
+            "page": 326,
             "section": "Third class of the Medinan Successors, nabih-ibn-wahb",
             "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
           },
@@ -5796,7 +5796,7 @@
           "sourceId": "ibn-sad-tabaqat",
           "locator": {
             "volume": 5,
-            "page": 342,
+            "page": 326,
             "section": "Third class of the Medinan Successors, abdurrahman-ibn-al-miswar",
             "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
           },
@@ -5837,7 +5837,7 @@
           "sourceId": "ibn-sad-tabaqat",
           "locator": {
             "volume": 5,
-            "page": 342,
+            "page": 326,
             "section": "Third class of the Medinan Successors, salama-ibn-umar-abi-salama",
             "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
           },
@@ -5870,7 +5870,7 @@
           "sourceId": "ibn-sad-tabaqat",
           "locator": {
             "volume": 5,
-            "page": 342,
+            "page": 327,
             "section": "Third class of the Medinan Successors, al-muttalib-ibn-abdullah-ibn-hantab",
             "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
           },
@@ -9957,7 +9957,7 @@
       "sourceId": "ibn-sad-tabaqat",
       "locator": {
         "volume": 5,
-        "page": 342,
+        "page": 326,
         "section": "Entry 1047: Nāfiʿ mawla Ibn ʿUmar",
         "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
       },
@@ -9966,7 +9966,7 @@
       "wordingType": "direct",
       "status": "transcribed",
       "confidence": "high",
-      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+      "reviewNotes": "Explicit narrator link in entry 1013. The page locator has been corrected to the individual biography, not the later entry for Nāfiʿ."
     },
     {
       "id": "ibnsad-nafi-mawla-from-abdullah-ibn-umar",
