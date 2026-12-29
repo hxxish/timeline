@@ -5706,6 +5706,38 @@
           "notes": "Named in Ibn Saʿd's third-class section; common-name and nisbah identities need cross-checking."
         }
       ]
+    },
+    {
+      "id": "abdullah-ibn-kab-ibn-malik",
+      "names": [
+        {
+          "value": "عبد الله بن كعب بن مالك",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-hibban-thiqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Kaʿb ibn Mālik",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-hibban-thiqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-hibban-thiqat",
+          "locator": {
+            "volume": 5,
+            "page": 349,
+            "section": "Entry: ʿAbd al-Raḥmān ibn ʿAbd Allāh ibn Kaʿb"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named as the father of ʿAbd al-Raḥmān ibn ʿAbd Allāh ibn Kaʿb in Ibn Ḥibbān's entry."
+        }
+      ]
     }
   ],
   "claims": [
@@ -8501,7 +8533,22 @@
       "wordingType": "direct",
       "status": "transcribed",
       "confidence": "high",
-      "reviewNotes": "Explicit narrator direction in Ibn Saʿd."
+      "reviewNotes": "Explicit narrator direction in Ibn Saʿd.",
+      "corroborations": [
+        {
+          "sourceId": "ibn-hibban-thiqat",
+          "locator": {
+            "volume": 5,
+            "page": 349,
+            "section": "Entry: ʿAbd al-Raḥmān ibn ʿAbd Allāh ibn Kaʿb",
+            "digitalUrl": "https://www.nuralathar.org/maktaba/pdf/thiqat-ibn-hibban?vol=6#page=80"
+          },
+          "arabicText": "يروي عن أبيه، روى عنه الزهري",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "Ibn Ḥibbān independently states that he narrated from his father and that al-Zuhrī narrated from him."
+        }
+      ]
     },
     {
       "id": "ibnhajar-waqid-from-anas",
@@ -9062,6 +9109,25 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd. Some common-name identities remain provisional and require cross-checking."
+    },
+    {
+      "id": "ibnhibban-abdurrahman-from-father",
+      "subjectId": "abdullah-ibn-kab-ibn-malik",
+      "objectId": "abdurrahman-ibn-abdullah-ibn-kab",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-hibban-thiqat",
+      "locator": {
+        "volume": 5,
+        "page": 349,
+        "section": "Entry: ʿAbd al-Raḥmān ibn ʿAbd Allāh ibn Kaʿb",
+        "digitalUrl": "https://www.nuralathar.org/maktaba/pdf/thiqat-ibn-hibban?vol=6#page=80"
+      },
+      "arabicText": "يروي عن أبيه",
+      "translation": "Ibn Ḥibbān states that ʿAbd al-Raḥmān ibn ʿAbd Allāh ibn Kaʿb narrated from his father.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Independent later rijāl source. The father's identity is kept distinct from other similarly named members of the Kaʿb ibn Mālik family."
     }
   ]
 }
