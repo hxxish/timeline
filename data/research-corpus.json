@@ -1402,6 +1402,18 @@
           "status": "source_located",
           "wordingType": "not_transcribed",
           "notes": "Named in Ibn Saʿd's second class of the Medinan Successors. Individual identity should be checked against the cross-references printed with the entry."
+        },
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 156,
+            "section": "Entry 744: Ḥamza ibn ʿAbd Allāh ibn ʿUmar",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D9%82%D8%AF%DB%8C%D9%85-%D8%AC%D9%84%D8%AF-05-e5e80bd5/text/0008"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Ibn Saʿd says al-Zuhrī narrated from him and describes him as trustworthy, though with few reports."
         }
       ]
     },
@@ -2935,6 +2947,18 @@
           "status": "source_located",
           "wordingType": "not_transcribed",
           "notes": "Named in the teacher/source list in al-Qāsim's biography; independent biographical verification pending."
+        },
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 155,
+            "section": "Entry 742: ʿAbd Allāh ibn ʿAbd Allāh ibn ʿUmar",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D9%82%D8%AF%DB%8C%D9%85-%D8%AC%D9%84%D8%AF-05-e5e80bd5/text/0008"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry confirms he was his father's executor and was regarded as trustworthy, though he narrated relatively few reports."
         }
       ]
     },
@@ -3001,6 +3025,18 @@
           "status": "source_located",
           "wordingType": "not_transcribed",
           "notes": "Identified in al-Bukhārī's entry as Ibn Abī ʿAtīq; verify identity and exact page against the selected edition."
+        },
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 149,
+            "section": "Entry 740: ʿAbd Allāh ibn Abī ʿAtīq",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D9%82%D8%AF%DB%8C%D9%85-%D8%AC%D9%84%D8%AF-05-e5e80bd5/text/0008"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Ibn Saʿd identifies him as ʿAbd Allāh ibn Muḥammad ibn ʿAbd al-Raḥmān ibn Abī Bakr, known as Ibn Abī ʿAtīq."
         }
       ]
     },
@@ -3100,6 +3136,113 @@
           "status": "source_located",
           "wordingType": "not_transcribed",
           "notes": "Identified in al-Bukhārī's entry as Ibn Abī ʿAtīq; verify identity and exact page against the selected edition."
+        }
+      ]
+    },
+    {
+      "id": "salim-ibn-abdullah",
+      "names": [
+        {
+          "value": "سالم بن عبد الله بن عمر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Sālim ibn ʿAbd Allāh ibn ʿUmar",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 149,
+            "section": "Second class of the Medinan Successors",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D9%82%D8%AF%DB%8C%D9%85-%D8%AC%D9%84%D8%AF-05-e5e80bd5/text/0008"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd; cross-check parallel entries in Khalīfa ibn Khayyāṭ and early rijāl works."
+        }
+      ],
+      "death": [
+        {
+          "value": 106,
+          "calendar": "AH",
+          "precision": "reported",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ]
+    },
+    {
+      "id": "ubaydullah-ibn-abdullah-ibn-umar",
+      "names": [
+        {
+          "value": "عبيد الله بن عبد الله بن عمر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUbayd Allāh ibn ʿAbd Allāh ibn ʿUmar",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 155,
+            "section": "Second class of the Medinan Successors",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D9%82%D8%AF%DB%8C%D9%85-%D8%AC%D9%84%D8%AF-05-e5e80bd5/text/0008"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd; cross-check parallel entries in Khalīfa ibn Khayyāṭ and early rijāl works."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-abdurrahman-ibn-abi-bakr",
+      "names": [
+        {
+          "value": "عبد الله بن عبد الرحمن بن أبي بكر الصديق",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn ʿAbd al-Raḥmān ibn Abī Bakr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 149,
+            "section": "Second class of the Medinan Successors",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D9%82%D8%AF%DB%8C%D9%85-%D8%AC%D9%84%D8%AF-05-e5e80bd5/text/0008"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd; cross-check parallel entries in Khalīfa ibn Khayyāṭ and early rijāl works."
         }
       ]
     }
@@ -5261,6 +5404,120 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "Direct statement in al-Bukhārī's al-Tārīkh al-Kabīr. Confirm pagination against the edition selected for final bibliography."
+    },
+    {
+      "id": "ibnsad-salim-from-abu-ayyub",
+      "subjectId": "abu-ayyub-al-ansari",
+      "objectId": "salim-ibn-abdullah",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 154,
+        "section": "Entry 741: Sālim ibn ʿAbd Allāh",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D9%82%D8%AF%DB%8C%D9%85-%D8%AC%D9%84%D8%AF-05-e5e80bd5/text/0008"
+      },
+      "arabicText": "وقد روى سالم عن أبي أيوب الأنصاري وأبي هريرة وعن أبيه",
+      "translation": "Sālim narrated from Abū Ayyūb al-Anṣārī.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-salim-from-abu-hurayra",
+      "subjectId": "abu-hurayra",
+      "objectId": "salim-ibn-abdullah",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 154,
+        "section": "Entry 741: Sālim ibn ʿAbd Allāh",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D9%82%D8%AF%DB%8C%D9%85-%D8%AC%D9%84%D8%AF-05-e5e80bd5/text/0008"
+      },
+      "arabicText": "وقد روى سالم عن أبي أيوب الأنصاري وأبي هريرة وعن أبيه",
+      "translation": "Sālim narrated from Abū Hurayra.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-salim-from-ibn-umar",
+      "subjectId": "abdullah-ibn-umar",
+      "objectId": "salim-ibn-abdullah",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 154,
+        "section": "Entry 741: Sālim ibn ʿAbd Allāh",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D9%82%D8%AF%DB%8C%D9%85-%D8%AC%D9%84%D8%AF-05-e5e80bd5/text/0008"
+      },
+      "arabicText": "وقد روى سالم عن أبي أيوب الأنصاري وأبي هريرة وعن أبيه",
+      "translation": "Sālim narrated from his father, ʿAbd Allāh ibn ʿUmar.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-salim-heard-ibn-abi-atiq",
+      "subjectId": "abdullah-ibn-muhammad-ibn-abdurrahman-abi-bakr",
+      "objectId": "salim-ibn-abdullah",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 154,
+        "section": "Entry 741: Sālim ibn ʿAbd Allāh",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D9%82%D8%AF%DB%8C%D9%85-%D8%AC%D9%84%D8%AF-05-e5e80bd5/text/0008"
+      },
+      "arabicText": "وأسمع عبد الله بن محمد بن أبي بكر يخبر أباه عن عائشة عن النبي في بناء الكعبة",
+      "translation": "Sālim heard ʿAbd Allāh ibn Muḥammad ibn Abī Bakr relate to his father from ʿĀʾisha about the rebuilding of the Kaʿba.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Preserve the indirect report chain: Sālim heard Ibn Abī ʿAtīq relate to his father from ʿĀʾisha; do not create a direct Sālim-to-ʿĀʾisha edge."
+    },
+    {
+      "id": "ibnsad-ubaydullah-umar-to-zuhri",
+      "subjectId": "ubaydullah-ibn-abdullah-ibn-umar",
+      "objectId": "al-zuhri",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 156,
+        "section": "Entry 743: ʿUbayd Allāh ibn ʿAbd Allāh ibn ʿUmar",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D9%82%D8%AF%DB%8C%D9%85-%D8%AC%D9%84%D8%AF-05-e5e80bd5/text/0008"
+      },
+      "arabicText": "وقد روى عنه الزهري",
+      "translation": "Al-Zuhrī narrated from ʿUbayd Allāh ibn ʿAbd Allāh ibn ʿUmar.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-qasim-salim-shared-circle",
+      "subjectId": "al-qasim-ibn-muhammad",
+      "objectId": "salim-ibn-abdullah",
+      "relationType": "met",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 144,
+        "section": "al-Qāsim and Sālim teaching circle",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D9%82%D8%AF%DB%8C%D9%85-%D8%AC%D9%84%D8%AF-05-e5e80bd5/text/0008"
+      },
+      "arabicText": "وكان مجلس القاسم وسالم بن عبد الله في مسجد رسول الله واحدا",
+      "translation": "Al-Qāsim ibn Muḥammad and Sālim ibn ʿAbd Allāh shared a teaching circle in the Prophet's Mosque.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "This is a shared teaching circle, not a directional teacher-student claim."
     }
   ]
 }
