@@ -22591,7 +22591,69 @@
       ],
       "generation": "tabii",
       "identityStatus": "identified",
-      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text."
+      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text.",
+      "profile": {
+        "fullName": "al-Aswad ibn Yazīd ibn Qays al-Nakhaʿī",
+        "kunya": null,
+        "tribalAffiliation": [
+          "al-Nakhaʿ",
+          "Madhḥij"
+        ],
+        "residence": [
+          "Kufa"
+        ],
+        "summary": "An early Kufan Successor from al-Nakhaʿ. Ibn Saʿd identifies him as the paternal nephew of ʿAlqama ibn Qays and reports that he accompanied ʿAlqama on pilgrimage.",
+        "scholarlyRoles": [
+          "Qur'an reciter",
+          "Hadith transmitter",
+          "Kufan scholar"
+        ],
+        "reportedTeachers": [
+          "ʿĀʾisha (pilgrimage visit and reported closeness; verify direct transmission separately)",
+          "ʿAbd Allāh ibn Masʿūd (recitation/tashahhud instruction is reported in the ʿAlqama section)"
+        ],
+        "reportedStudents": [
+          "Ibrāhīm al-Nakhaʿī (family and study-circle association; individual transmission list pending)"
+        ],
+        "notableReports": [
+          "Ibn Saʿd identifies ʿAlqama as his paternal uncle.",
+          "Ibn Saʿd reports that Ibrāhīm al-Nakhaʿī performed pilgrimage with his maternal and paternal uncles, ʿAlqama and al-Aswad, before reaching maturity.",
+          "A report in the ʿAlqama section says al-Aswad saw Ibn Masʿūd teach ʿAlqama the tashahhud."
+        ],
+        "dates": {
+          "birth": "Not established in this profile batch",
+          "death": "Not established in this profile batch"
+        },
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "146–150; 279–280",
+              "section": "ʿAlqama ibn Qays; Ibrāhīm al-Nakhaʿī",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/617-ibrahim-al-nakhai"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "partial_profile",
+        "reviewNotes": "Do not treat family relation, shared pilgrimage or witness reports as proof of direct teacher-student transmission. Full individual entry and dates remain to be transcribed."
+      },
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "146–150; 279–280",
+            "section": "ʿAlqama ibn Qays; Ibrāhīm al-Nakhaʿī",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/617-ibrahim-al-nakhai"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase",
+          "notes": "Profile details summarized from the cited Ibn Saʿd section."
+        }
+      ]
     },
     {
       "id": "masruq-ibn-al-ajda",
@@ -22611,7 +22673,71 @@
       ],
       "generation": "tabii",
       "identityStatus": "identified",
-      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text."
+      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text.",
+      "profile": {
+        "fullName": "Masrūq ibn al-Ajdaʿ",
+        "kunya": null,
+        "tribalAffiliation": [],
+        "residence": [
+          "Kufa"
+        ],
+        "summary": "A prominent early Kufan Successor in the circle of Ibn Masʿūd. Ibn Saʿd's biography of Ibrāhīm al-Nakhaʿī places the young Ibrāhīm in gatherings with Masrūq and records that Ibrāhīm sat with him.",
+        "scholarlyRoles": [
+          "Kufan scholar",
+          "Hadith transmitter",
+          "Jurist (to be detailed from his own entry)"
+        ],
+        "reportedTeachers": [
+          "ʿĀʾisha",
+          "ʿAbd Allāh ibn Masʿūd",
+          "ʿUmar ibn al-Khaṭṭāb",
+          "ʿAlī ibn Abī Ṭālib",
+          "Khabbāb ibn al-Aratt",
+          "Ubayy ibn Kaʿb",
+          "ʿAbd Allāh ibn ʿAmr",
+          "ʿUbayd ibn ʿUmayr (requires correction/verification; omitted from network claims pending identity check)"
+        ],
+        "reportedStudents": [
+          "Ibrāhīm al-Nakhaʿī (Ibn Saʿd reports his association and study-circle attendance; direct transmission list to be verified)"
+        ],
+        "notableReports": [
+          "Ibn Saʿd records Ibrāhīm al-Nakhaʿī sitting with Masrūq while young.",
+          "Ibn Saʿd's separate entry must be checked before fixing lineage, kunya, dates or detailed teacher lists."
+        ],
+        "dates": {
+          "birth": "Not established in this profile batch",
+          "death": "Not established in this profile batch"
+        },
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "279–280",
+              "section": "Ibrāhīm al-Nakhaʿī and others",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/617-ibrahim-al-nakhai"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "partial_profile",
+        "reviewNotes": "This is intentionally a partial profile, not a substitute for his individual biography. Do not turn association into a transmission edge without the dedicated entry."
+      },
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "279–280",
+            "section": "Ibrāhīm al-Nakhaʿī and others",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/617-ibrahim-al-nakhai"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase",
+          "notes": "Profile details summarized from the cited Ibn Saʿd section."
+        }
+      ]
     },
     {
       "id": "khabbab-ibn-al-aratt",
@@ -33330,24 +33456,6 @@
         "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
       },
       "translation": "Ibn Saʿd explicitly states that Masrūq ibn al-Ajdaʿ related from ʿĀʾisha.",
-      "wordingType": "paraphrase",
-      "status": "source_located",
-      "confidence": "high",
-      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
-    },
-    {
-      "id": "ibnsad-kufa-ubayd-ibn-umayr-to-masruq-ibn-al-ajda",
-      "subjectId": "ubayd-ibn-umayr",
-      "objectId": "masruq-ibn-al-ajda",
-      "relationType": "narrated_from",
-      "sourceId": "ibn-sad-tabaqat",
-      "locator": {
-        "volume": 6,
-        "page": "138–139",
-        "section": "The first class of al-Kūfa, pp. 134–139",
-        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
-      },
-      "translation": "Ibn Saʿd explicitly states that Masrūq ibn al-Ajdaʿ related from ʿUbayd ibn ʿUmayr ibn Qatāda al-Laythī.",
       "wordingType": "paraphrase",
       "status": "source_located",
       "confidence": "high",
