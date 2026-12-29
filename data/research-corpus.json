@@ -9112,6 +9112,583 @@
           "notes": "Named in the cited biographical entry; identity with similarly named narrators must be checked before merging."
         }
       ]
+    },
+    {
+      "id": "abdurrahman-ibn-al-qasim-ibn-muhammad",
+      "names": [
+        {
+          "value": "عبد الرحمن بن القاسم بن محمد بن أبي بكر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Raḥmān ibn al-Qāsim ibn Muḥammad ibn Abī Bakr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fourth class of the Medinan Successors, abdurrahman-ibn-al-qasim-ibn-muhammad",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's fourth-class Medinan section. Exact printed page should be confirmed against the selected edition."
+        }
+      ]
+    },
+    {
+      "id": "ismail-ibn-amr-ibn-said",
+      "names": [
+        {
+          "value": "إسماعيل بن عمرو بن سعيد بن العاص",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ismāʿīl ibn ʿAmr ibn Saʿīd ibn al-ʿĀṣ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fourth class of the Medinan Successors, ismail-ibn-amr-ibn-said",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's fourth-class Medinan section. Exact printed page should be confirmed against the selected edition."
+        }
+      ]
+    },
+    {
+      "id": "sulayman-ibn-bilal",
+      "names": [
+        {
+          "value": "سليمان بن بلال",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Sulaymān ibn Bilāl",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fourth class of the Medinan Successors, sulayman-ibn-bilal",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's fourth-class Medinan section. Exact printed page should be confirmed against the selected edition."
+        }
+      ]
+    },
+    {
+      "id": "abu-bakr-ibn-abdullah-abi-sabra",
+      "names": [
+        {
+          "value": "أبو بكر بن عبد الله بن أبي سبرة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Bakr ibn ʿAbd Allāh ibn Abī Sabra",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fourth class of the Medinan Successors, abu-bakr-ibn-abdullah-abi-sabra",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's fourth-class Medinan section. Exact printed page should be confirmed against the selected edition."
+        }
+      ]
+    },
+    {
+      "id": "ismail-ibn-umayya",
+      "names": [
+        {
+          "value": "إسماعيل بن أمية",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ismāʿīl ibn Umayya",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fourth class of the Medinan Successors, ismail-ibn-umayya",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's fourth-class Medinan section. Exact printed page should be confirmed against the selected edition."
+        }
+      ]
+    },
+    {
+      "id": "ayyub-ibn-musa",
+      "names": [
+        {
+          "value": "أيوب بن موسى",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ayyūb ibn Mūsā",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fourth class of the Medinan Successors, ayyub-ibn-musa",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's fourth-class Medinan section. Exact printed page should be confirmed against the selected edition."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-akram",
+      "names": [
+        {
+          "value": "عبد الله بن أكرم",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Akram",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fourth class of the Medinan Successors, abdullah-ibn-akram",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's fourth-class Medinan section. Exact printed page should be confirmed against the selected edition."
+        }
+      ]
+    },
+    {
+      "id": "harith-ibn-akram",
+      "names": [
+        {
+          "value": "الحارث بن أكرم",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Ḥārith ibn Akram",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fourth class of the Medinan Successors, harith-ibn-akram",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's fourth-class Medinan section. Exact printed page should be confirmed against the selected edition."
+        }
+      ]
+    },
+    {
+      "id": "abu-bakr-ibn-ubaydullah-ibn-abdullah-umar",
+      "names": [
+        {
+          "value": "أبو بكر بن عبيد الله بن عبد الله بن عمر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Bakr ibn ʿUbayd Allāh ibn ʿAbd Allāh ibn ʿUmar",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fourth class of the Medinan Successors, abu-bakr-ibn-ubaydullah-ibn-abdullah-umar",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's fourth-class Medinan section. Exact printed page should be confirmed against the selected edition."
+        }
+      ]
+    },
+    {
+      "id": "qasim-ibn-ubaydullah-ibn-abdullah-umar",
+      "names": [
+        {
+          "value": "القاسم بن عبيد الله بن عبد الله بن عمر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Qāsim ibn ʿUbayd Allāh ibn ʿAbd Allāh ibn ʿUmar",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fourth class of the Medinan Successors, qasim-ibn-ubaydullah-ibn-abdullah-umar",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's fourth-class Medinan section. Exact printed page should be confirmed against the selected edition."
+        }
+      ]
+    },
+    {
+      "id": "umar-ibn-abdullah-ibn-abdullah-umar",
+      "names": [
+        {
+          "value": "عمر بن عبد الله بن عبد الله بن عمر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUmar ibn ʿAbd Allāh ibn ʿAbd Allāh ibn ʿUmar",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fourth class of the Medinan Successors, umar-ibn-abdullah-ibn-abdullah-umar",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's fourth-class Medinan section. Exact printed page should be confirmed against the selected edition."
+        }
+      ]
+    },
+    {
+      "id": "abu-al-zinad",
+      "names": [
+        {
+          "value": "أبو الزناد عبد الله بن ذكوان",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū al-Zinād ʿAbd Allāh ibn Dhakwān",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fourth class of the Medinan Successors, abu-al-zinad",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's fourth-class Medinan section. Exact printed page should be confirmed against the selected edition."
+        }
+      ]
+    },
+    {
+      "id": "abd-al-aziz-ibn-abdullah-ibn-abdullah-umar",
+      "names": [
+        {
+          "value": "عبد العزيز بن عبد الله بن عبد الله بن عمر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-ʿAzīz ibn ʿAbd Allāh ibn ʿAbd Allāh ibn ʿUmar",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fourth class of the Medinan Successors, abd-al-aziz-ibn-abdullah-ibn-abdullah-umar",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's fourth-class Medinan section. Exact printed page should be confirmed against the selected edition."
+        }
+      ]
+    },
+    {
+      "id": "jafar-ibn-salim-ibn-abdullah-umar",
+      "names": [
+        {
+          "value": "جعفر بن سالم بن عبد الله بن عمر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Jaʿfar ibn Sālim ibn ʿAbd Allāh ibn ʿUmar",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fourth class of the Medinan Successors, jafar-ibn-salim-ibn-abdullah-umar",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's fourth-class Medinan section. Exact printed page should be confirmed against the selected edition."
+        }
+      ]
+    },
+    {
+      "id": "abu-bakr-ibn-salim-ibn-abdullah-umar",
+      "names": [
+        {
+          "value": "أبو بكر بن سالم بن عبد الله بن عمر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Bakr ibn Sālim ibn ʿAbd Allāh ibn ʿUmar",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fourth class of the Medinan Successors, abu-bakr-ibn-salim-ibn-abdullah-umar",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's fourth-class Medinan section. Exact printed page should be confirmed against the selected edition."
+        }
+      ]
+    },
+    {
+      "id": "asim-ibn-ubaydullah-ibn-asim-umar",
+      "names": [
+        {
+          "value": "عاصم بن عبيد الله بن عاصم بن عمر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿĀṣim ibn ʿUbayd Allāh ibn ʿĀṣim ibn ʿUmar",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fourth class of the Medinan Successors, asim-ibn-ubaydullah-ibn-asim-umar",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's fourth-class Medinan section. Exact printed page should be confirmed against the selected edition."
+        }
+      ],
+      "notes": "Ibn Saʿd says he transmitted many hadith but was not used as proof. Preserve this specific evaluation rather than treating volume of narration as reliability."
+    },
+    {
+      "id": "abdullah-ibn-urwa-ibn-al-zubayr",
+      "names": [
+        {
+          "value": "عبد الله بن عروة بن الزبير",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn ʿUrwa ibn al-Zubayr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fourth class of the Medinan Successors, abdullah-ibn-urwa-ibn-al-zubayr",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's fourth-class Medinan section. Exact printed page should be confirmed against the selected edition."
+        }
+      ]
+    },
+    {
+      "id": "yahya-ibn-urwa-ibn-al-zubayr",
+      "names": [
+        {
+          "value": "يحيى بن عروة بن الزبير",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Yaḥyā ibn ʿUrwa ibn al-Zubayr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fourth class of the Medinan Successors, yahya-ibn-urwa-ibn-al-zubayr",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's fourth-class Medinan section. Exact printed page should be confirmed against the selected edition."
+        }
+      ]
     }
   ],
   "claims": [
@@ -14444,6 +15021,186 @@
       "status": "transcribed",
       "confidence": "medium",
       "reviewNotes": "The name Usāma ibn Zayd is not identified as the famous Companion Usāma ibn Zayd ibn Ḥāritha; kept as a separate unresolved Medinan transmitter."
+    },
+    {
+      "id": "ibnsad-sulayman-bilal-from-ismail-amr",
+      "subjectId": "ismail-ibn-amr-ibn-said",
+      "objectId": "sulayman-ibn-bilal",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1082–1100",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+      },
+      "arabicText": "وقد روى عنه سليمان بن بلال وأبو بكر بن عبد الله بن أبي سبرة وغيرهما",
+      "translation": "Sulaymān ibn Bilāl narrated from Ismāʿīl ibn ʿAmr ibn Saʿīd.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source direction in Ibn Saʿd's individual biography."
+    },
+    {
+      "id": "ibnsad-abu-bakr-abi-sabra-from-ismail-amr",
+      "subjectId": "ismail-ibn-amr-ibn-said",
+      "objectId": "abu-bakr-ibn-abdullah-abi-sabra",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1082–1100",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+      },
+      "arabicText": "وقد روى عنه سليمان بن بلال وأبو بكر بن عبد الله بن أبي سبرة وغيرهما",
+      "translation": "Abū Bakr ibn ʿAbd Allāh ibn Abī Sabra narrated from Ismāʿīl ibn ʿAmr ibn Saʿīd.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source direction in Ibn Saʿd's individual biography."
+    },
+    {
+      "id": "ibnsad-abdullah-umar-from-abu-bakr-ubaydullah",
+      "subjectId": "abdullah-ibn-umar",
+      "objectId": "abu-bakr-ibn-ubaydullah-ibn-abdullah-umar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1082–1100",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+      },
+      "arabicText": "روى أبو بكر عن ابن عمر",
+      "translation": "Abū Bakr ibn ʿUbayd Allāh narrated from ʿAbd Allāh ibn ʿUmar.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source direction in Ibn Saʿd's individual biography."
+    },
+    {
+      "id": "ibnsad-zuhri-from-abu-bakr-ubaydullah",
+      "subjectId": "abu-bakr-ibn-ubaydullah-ibn-abdullah-umar",
+      "objectId": "al-zuhri",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1082–1100",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+      },
+      "arabicText": "وروى الزهري عن أبي بكر بن عبد الله",
+      "translation": "Al-Zuhrī narrated from Abū Bakr ibn ʿUbayd Allāh.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source direction in Ibn Saʿd's individual biography."
+    },
+    {
+      "id": "ibnsad-abu-zinad-from-umar-abdullah",
+      "subjectId": "umar-ibn-abdullah-ibn-abdullah-umar",
+      "objectId": "abu-al-zinad",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1082–1100",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+      },
+      "arabicText": "وكان أبو الزناد يروي عنه",
+      "translation": "Abū al-Zinād narrated from ʿUmar ibn ʿAbd Allāh ibn ʿAbd Allāh ibn ʿUmar.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source direction in Ibn Saʿd's individual biography."
+    },
+    {
+      "id": "ibnsad-jafar-from-father",
+      "subjectId": "abdullah-ibn-umar",
+      "objectId": "jafar-ibn-salim-ibn-abdullah-umar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1082–1100",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+      },
+      "arabicText": "فروى جعفر عن أبيه وعن القاسم بن محمد",
+      "translation": "Jaʿfar ibn Sālim narrated from his father, ʿAbd Allāh ibn ʿUmar.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source direction in Ibn Saʿd's individual biography."
+    },
+    {
+      "id": "ibnsad-jafar-from-qasim",
+      "subjectId": "al-qasim-ibn-muhammad",
+      "objectId": "jafar-ibn-salim-ibn-abdullah-umar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1082–1100",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+      },
+      "arabicText": "فروى جعفر عن أبيه وعن القاسم بن محمد",
+      "translation": "Jaʿfar ibn Sālim narrated from al-Qāsim ibn Muḥammad.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source direction in Ibn Saʿd's individual biography."
+    },
+    {
+      "id": "ibnsad-ibn-umar-from-jafar",
+      "subjectId": "jafar-ibn-salim-ibn-abdullah-umar",
+      "objectId": "abdullah-ibn-umar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1082–1100",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+      },
+      "arabicText": "وروى عنه عبد الله بن عمر",
+      "translation": "ʿAbd Allāh ibn ʿUmar narrated from Jaʿfar ibn Sālim.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source direction in Ibn Saʿd's individual biography."
+    },
+    {
+      "id": "ibnsad-zuhri-from-abdullah-urwa",
+      "subjectId": "abdullah-ibn-urwa-ibn-al-zubayr",
+      "objectId": "al-zuhri",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1082–1100",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+      },
+      "arabicText": "وقد روى عنه الزهري",
+      "translation": "Al-Zuhrī narrated from ʿAbd Allāh ibn ʿUrwa.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source direction in Ibn Saʿd's individual biography."
+    },
+    {
+      "id": "ibnsad-zuhri-from-yahya-urwa",
+      "subjectId": "yahya-ibn-urwa-ibn-al-zubayr",
+      "objectId": "al-zuhri",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1082–1100",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+      },
+      "arabicText": "وقد روى الزهري عن يحيى بن عروة",
+      "translation": "Al-Zuhrī narrated from Yaḥyā ibn ʿUrwa.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source direction in Ibn Saʿd's individual biography."
     }
   ]
 }
