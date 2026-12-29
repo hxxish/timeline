@@ -4519,6 +4519,326 @@
           "notes": "Individual entry in Ibn Saʿd's third-class section; verify identity and scholarly activity in parallel biographical sources."
         }
       ]
+    },
+    {
+      "id": "abdurrahman-ibn-abdullah-ibn-kab",
+      "names": [
+        {
+          "value": "عبد الرحمن بن عبد الله بن كعب بن مالك",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Raḥmān ibn ʿAbd Allāh ibn Kaʿb ibn Mālik",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 338,
+            "section": "Third class of the Medinan Successors"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in the cited biographical notice; identities with common names remain unresolved until further evidence."
+        }
+      ]
+    },
+    {
+      "id": "waqid-ibn-amr-ibn-sad",
+      "names": [
+        {
+          "value": "واقد بن عمرو بن سعد بن معاذ",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Wāqid ibn ʿAmr ibn Saʿd ibn Muʿādh",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 338,
+            "section": "Third class of the Medinan Successors"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in the cited biographical notice; identities with common names remain unresolved until further evidence."
+        }
+      ]
+    },
+    {
+      "id": "aflah-mawla-abu-ayyub",
+      "names": [
+        {
+          "value": "أفلح مولى أبي أيوب",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-hajar-tahdhib"
+        },
+        {
+          "value": "Aflah, freedman of Abū Ayyūb",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-hajar-tahdhib"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-hajar-tahdhib",
+          "locator": {
+            "volume": 4,
+            "page": 318,
+            "section": "Wāqid ibn ʿAmr biography in Tahdhīb al-Tahdhīb"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in the cited biographical notice; identities with common names remain unresolved until further evidence."
+        }
+      ]
+    },
+    {
+      "id": "anas-ibn-malik",
+      "names": [
+        {
+          "value": "أنس بن مالك",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-hajar-tahdhib"
+        },
+        {
+          "value": "Anas ibn Mālik",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-hajar-tahdhib"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-hajar-tahdhib",
+          "locator": {
+            "volume": 4,
+            "page": 318,
+            "section": "Wāqid ibn ʿAmr biography in Tahdhīb al-Tahdhīb"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in the cited biographical notice; identities with common names remain unresolved until further evidence."
+        }
+      ]
+    },
+    {
+      "id": "yahya-ibn-said-al-ansari",
+      "names": [
+        {
+          "value": "يحيى بن سعيد الأنصاري",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-hajar-tahdhib"
+        },
+        {
+          "value": "Yaḥyā ibn Saʿīd al-Anṣārī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-hajar-tahdhib"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-hajar-tahdhib",
+          "locator": {
+            "volume": 4,
+            "page": 318,
+            "section": "Wāqid ibn ʿAmr biography in Tahdhīb al-Tahdhīb"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in the cited biographical notice; identities with common names remain unresolved until further evidence."
+        }
+      ]
+    },
+    {
+      "id": "muhammad-ibn-amr-ibn-alqama",
+      "names": [
+        {
+          "value": "محمد بن عمرو بن علقمة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-hajar-tahdhib"
+        },
+        {
+          "value": "Muḥammad ibn ʿAmr ibn ʿAlqama",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-hajar-tahdhib"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-hajar-tahdhib",
+          "locator": {
+            "volume": 4,
+            "page": 318,
+            "section": "Wāqid ibn ʿAmr biography in Tahdhīb al-Tahdhīb"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in the cited biographical notice; identities with common names remain unresolved until further evidence."
+        }
+      ]
+    },
+    {
+      "id": "sad-ibn-ishaq-ibn-kab",
+      "names": [
+        {
+          "value": "سعد بن إسحاق بن كعب بن عجرة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-hajar-tahdhib"
+        },
+        {
+          "value": "Saʿd ibn Isḥāq ibn Kaʿb ibn ʿUjra",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-hajar-tahdhib"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "evidence": [
+        {
+          "sourceId": "ibn-hajar-tahdhib",
+          "locator": {
+            "volume": 4,
+            "page": 318,
+            "section": "Wāqid ibn ʿAmr biography in Tahdhīb al-Tahdhīb"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in the cited biographical notice; identities with common names remain unresolved until further evidence."
+        }
+      ]
+    },
+    {
+      "id": "dawud-ibn-al-husayn",
+      "names": [
+        {
+          "value": "داود بن الحصين",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-hajar-tahdhib"
+        },
+        {
+          "value": "Dāwūd ibn al-Ḥuṣayn",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-hajar-tahdhib"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-hajar-tahdhib",
+          "locator": {
+            "volume": 4,
+            "page": 318,
+            "section": "Wāqid ibn ʿAmr biography in Tahdhīb al-Tahdhīb"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in the cited biographical notice; identities with common names remain unresolved until further evidence."
+        }
+      ]
+    },
+    {
+      "id": "muhammad-ibn-ziyad-unknown",
+      "names": [
+        {
+          "value": "محمد بن زياد",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-hajar-tahdhib"
+        },
+        {
+          "value": "Muḥammad ibn Ziyād (identity unresolved)",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-hajar-tahdhib"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "evidence": [
+        {
+          "sourceId": "ibn-hajar-tahdhib",
+          "locator": {
+            "volume": 4,
+            "page": 318,
+            "section": "Wāqid ibn ʿAmr biography in Tahdhīb al-Tahdhīb"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in the cited biographical notice; identities with common names remain unresolved until further evidence."
+        }
+      ]
+    },
+    {
+      "id": "utba-ibn-jubayra",
+      "names": [
+        {
+          "value": "عتبة بن جبيرة الأنصاري",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-hajar-tahdhib"
+        },
+        {
+          "value": "ʿUtba ibn Jubayra al-Anṣārī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-hajar-tahdhib"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "evidence": [
+        {
+          "sourceId": "ibn-hajar-tahdhib",
+          "locator": {
+            "volume": 4,
+            "page": 318,
+            "section": "Wāqid ibn ʿAmr biography in Tahdhīb al-Tahdhīb"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in the cited biographical notice; identities with common names remain unresolved until further evidence."
+        }
+      ]
     }
   ],
   "claims": [
@@ -7297,6 +7617,204 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd's third-class section."
+    },
+    {
+      "id": "ibnsad-zuhri-from-abdurrahman-ibn-kab",
+      "subjectId": "abdurrahman-ibn-abdullah-ibn-kab",
+      "objectId": "al-zuhri",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 338,
+        "section": "Entry 1029: ʿAbd al-Raḥmān ibn ʿAbd Allāh ibn Kaʿb"
+      },
+      "arabicText": "وقد روى الزهري عن عبد الرحمن بن عبد الله بن كعب بن مالك",
+      "translation": "Al-Zuhrī narrated from ʿAbd al-Raḥmān ibn ʿAbd Allāh ibn Kaʿb ibn Mālik.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator direction in Ibn Saʿd."
+    },
+    {
+      "id": "ibnhajar-waqid-from-anas",
+      "subjectId": "anas-ibn-malik",
+      "objectId": "waqid-ibn-amr-ibn-sad",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-hajar-tahdhib",
+      "locator": {
+        "volume": 4,
+        "page": 318,
+        "section": "Entry 7846: Wāqid ibn ʿAmr ibn Saʿd ibn Muʿādh"
+      },
+      "arabicText": "روى عن: أنس، وجابر، وأفلح مولى أبي أيوب، ونافع بن جبير بن مطعم",
+      "translation": "Wāqid narrated from Anas ibn Mālik.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Teacher/student list in Ibn Ḥajar's Tahdhīb al-Tahdhīb. Common-name identities remain provisional; no unverified identities should be merged."
+    },
+    {
+      "id": "ibnhajar-waqid-from-jabir",
+      "subjectId": "jabir-ibn-abdullah",
+      "objectId": "waqid-ibn-amr-ibn-sad",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-hajar-tahdhib",
+      "locator": {
+        "volume": 4,
+        "page": 318,
+        "section": "Entry 7846: Wāqid ibn ʿAmr ibn Saʿd ibn Muʿādh"
+      },
+      "arabicText": "روى عن: أنس، وجابر، وأفلح مولى أبي أيوب، ونافع بن جبير بن مطعم",
+      "translation": "Wāqid narrated from Jābir ibn ʿAbd Allāh.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Teacher/student list in Ibn Ḥajar's Tahdhīb al-Tahdhīb. Common-name identities remain provisional; no unverified identities should be merged."
+    },
+    {
+      "id": "ibnhajar-waqid-from-aflah",
+      "subjectId": "aflah-mawla-abu-ayyub",
+      "objectId": "waqid-ibn-amr-ibn-sad",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-hajar-tahdhib",
+      "locator": {
+        "volume": 4,
+        "page": 318,
+        "section": "Entry 7846: Wāqid ibn ʿAmr ibn Saʿd ibn Muʿādh"
+      },
+      "arabicText": "روى عن: أنس، وجابر، وأفلح مولى أبي أيوب، ونافع بن جبير بن مطعم",
+      "translation": "Wāqid narrated from Aflah, the freedman of Abū Ayyūb.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Teacher/student list in Ibn Ḥajar's Tahdhīb al-Tahdhīb. Common-name identities remain provisional; no unverified identities should be merged."
+    },
+    {
+      "id": "ibnhajar-waqid-from-nafi",
+      "subjectId": "nafi-ibn-jubayr",
+      "objectId": "waqid-ibn-amr-ibn-sad",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-hajar-tahdhib",
+      "locator": {
+        "volume": 4,
+        "page": 318,
+        "section": "Entry 7846: Wāqid ibn ʿAmr ibn Saʿd ibn Muʿādh"
+      },
+      "arabicText": "روى عن: أنس، وجابر، وأفلح مولى أبي أيوب، ونافع بن جبير بن مطعم",
+      "translation": "Wāqid narrated from Nāfiʿ ibn Jubayr ibn Muṭʿim.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Teacher/student list in Ibn Ḥajar's Tahdhīb al-Tahdhīb. Common-name identities remain provisional; no unverified identities should be merged."
+    },
+    {
+      "id": "ibnhajar-yahya-from-waqid",
+      "subjectId": "waqid-ibn-amr-ibn-sad",
+      "objectId": "yahya-ibn-said-al-ansari",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-hajar-tahdhib",
+      "locator": {
+        "volume": 4,
+        "page": 318,
+        "section": "Entry 7846: Wāqid ibn ʿAmr ibn Saʿd ibn Muʿādh"
+      },
+      "arabicText": "وعنه: يحيى بن سعيد الأنصاري، ومحمد بن عمرو بن علقمة، وسعد بن إسحاق بن كعب بن عجرة، وداود بن الحصين، ومحمد بن زياد، وعتبة بن جبيرة",
+      "translation": "Yaḥyā ibn Saʿīd al-Anṣārī narrated from Wāqid.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Teacher/student list in Ibn Ḥajar's Tahdhīb al-Tahdhīb. Common-name identities remain provisional; no unverified identities should be merged."
+    },
+    {
+      "id": "ibnhajar-muhammad-amr-from-waqid",
+      "subjectId": "waqid-ibn-amr-ibn-sad",
+      "objectId": "muhammad-ibn-amr-ibn-alqama",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-hajar-tahdhib",
+      "locator": {
+        "volume": 4,
+        "page": 318,
+        "section": "Entry 7846: Wāqid ibn ʿAmr ibn Saʿd ibn Muʿādh"
+      },
+      "arabicText": "وعنه: يحيى بن سعيد الأنصاري، ومحمد بن عمرو بن علقمة، وسعد بن إسحاق بن كعب بن عجرة، وداود بن الحصين، ومحمد بن زياد، وعتبة بن جبيرة",
+      "translation": "Muḥammad ibn ʿAmr ibn ʿAlqama narrated from Wāqid.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Teacher/student list in Ibn Ḥajar's Tahdhīb al-Tahdhīb. Common-name identities remain provisional; no unverified identities should be merged."
+    },
+    {
+      "id": "ibnhajar-sad-ishaq-from-waqid",
+      "subjectId": "waqid-ibn-amr-ibn-sad",
+      "objectId": "sad-ibn-ishaq-ibn-kab",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-hajar-tahdhib",
+      "locator": {
+        "volume": 4,
+        "page": 318,
+        "section": "Entry 7846: Wāqid ibn ʿAmr ibn Saʿd ibn Muʿādh"
+      },
+      "arabicText": "وعنه: يحيى بن سعيد الأنصاري، ومحمد بن عمرو بن علقمة، وسعد بن إسحاق بن كعب بن عجرة، وداود بن الحصين، ومحمد بن زياد، وعتبة بن جبيرة",
+      "translation": "Saʿd ibn Isḥāq ibn Kaʿb ibn ʿUjra narrated from Wāqid.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Teacher/student list in Ibn Ḥajar's Tahdhīb al-Tahdhīb. Common-name identities remain provisional; no unverified identities should be merged."
+    },
+    {
+      "id": "ibnhajar-dawud-from-waqid",
+      "subjectId": "waqid-ibn-amr-ibn-sad",
+      "objectId": "dawud-ibn-al-husayn",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-hajar-tahdhib",
+      "locator": {
+        "volume": 4,
+        "page": 318,
+        "section": "Entry 7846: Wāqid ibn ʿAmr ibn Saʿd ibn Muʿādh"
+      },
+      "arabicText": "وعنه: يحيى بن سعيد الأنصاري، ومحمد بن عمرو بن علقمة، وسعد بن إسحاق بن كعب بن عجرة، وداود بن الحصين، ومحمد بن زياد، وعتبة بن جبيرة",
+      "translation": "Dāwūd ibn al-Ḥuṣayn narrated from Wāqid.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Teacher/student list in Ibn Ḥajar's Tahdhīb al-Tahdhīb. Common-name identities remain provisional; no unverified identities should be merged."
+    },
+    {
+      "id": "ibnhajar-muhammad-ziyad-from-waqid",
+      "subjectId": "waqid-ibn-amr-ibn-sad",
+      "objectId": "muhammad-ibn-ziyad-unknown",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-hajar-tahdhib",
+      "locator": {
+        "volume": 4,
+        "page": 318,
+        "section": "Entry 7846: Wāqid ibn ʿAmr ibn Saʿd ibn Muʿādh"
+      },
+      "arabicText": "وعنه: يحيى بن سعيد الأنصاري، ومحمد بن عمرو بن علقمة، وسعد بن إسحاق بن كعب بن عجرة، وداود بن الحصين، ومحمد بن زياد، وعتبة بن جبيرة",
+      "translation": "Muḥammad ibn Ziyād narrated from Wāqid; the student's identity is not yet resolved.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "low",
+      "reviewNotes": "Teacher/student list in Ibn Ḥajar's Tahdhīb al-Tahdhīb. Common-name identities remain provisional; no unverified identities should be merged."
+    },
+    {
+      "id": "ibnhajar-utba-from-waqid",
+      "subjectId": "waqid-ibn-amr-ibn-sad",
+      "objectId": "utba-ibn-jubayra",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-hajar-tahdhib",
+      "locator": {
+        "volume": 4,
+        "page": 318,
+        "section": "Entry 7846: Wāqid ibn ʿAmr ibn Saʿd ibn Muʿādh"
+      },
+      "arabicText": "وعنه: يحيى بن سعيد الأنصاري، ومحمد بن عمرو بن علقمة، وسعد بن إسحاق بن كعب بن عجرة، وداود بن الحصين، ومحمد بن زياد، وعتبة بن جبيرة",
+      "translation": "ʿUtba ibn Jubayra narrated from Wāqid.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Teacher/student list in Ibn Ḥajar's Tahdhīb al-Tahdhīb. Common-name identities remain provisional; no unverified identities should be merged."
     }
   ]
 }
