@@ -15604,6 +15604,171 @@
           "notes": "Individual biographical entry or named subject in Ibn Saʿd. This is an initial source location; Arabic passage and independent corroboration remain pending."
         }
       ]
+    },
+    {
+      "id": "mujahid-ibn-jabr",
+      "names": [
+        {
+          "value": "مجاهد بن جبر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Mujāhid ibn Jabr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "19–20",
+            "section": "Second class of the people of Mecca; entry 1541",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry or explicitly named relative in Ibn Saʿd's Meccan section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "ata-ibn-abi-rabah",
+      "names": [
+        {
+          "value": "عطاء بن أبي رباح",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAṭāʾ ibn Abī Rabāḥ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "20–22",
+            "section": "Second class of the people of Mecca; entry 1542",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry or explicitly named relative in Ibn Saʿd's Meccan section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "yusuf-ibn-mahak",
+      "names": [
+        {
+          "value": "يوسف بن ماهك",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Yūsuf ibn Māhak",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "22–23",
+            "section": "Second class of the people of Mecca; entry 1543",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry or explicitly named relative in Ibn Saʿd's Meccan section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "miqsam",
+      "names": [
+        {
+          "value": "مقسم",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Miqsam, Abū al-Qāsim",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "23",
+            "section": "Second class of the people of Mecca; entry 1544",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry or explicitly named relative in Ibn Saʿd's Meccan section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "musayka-mother-of-yusuf-ibn-mahak",
+      "names": [
+        {
+          "value": "مسيكة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Musayka, mother of Yūsuf ibn Māhak",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "22–23",
+            "section": "Second class of the people of Mecca; entry 1543",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry or explicitly named relative in Ibn Saʿd's Meccan section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
     }
   ],
   "claims": [
@@ -23366,6 +23531,96 @@
       "status": "source_located",
       "confidence": "high",
       "reviewNotes": "Explicitly stated in Ibn Saʿd's entry as rendered in the Tafseel text. Relation is preserved at the source's stated level; Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-ibn-abbas-read-to-mujahid",
+      "subjectId": "abdullah-ibn-abbas",
+      "objectId": "mujahid-ibn-jabr",
+      "relationType": "read_to",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "19–20",
+        "section": "Second class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "Mujāhid said that he presented the Qurʾān to Ibn ʿAbbās thirty times.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "The wording describes repeated presentation/reading of the muṣḥaf before Ibn ʿAbbās; recorded as read_to, not a generic narration link. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-ibn-abbas-studied-miqsam",
+      "subjectId": "abdullah-ibn-abbas",
+      "objectId": "miqsam",
+      "relationType": "explicit_study",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "23",
+        "section": "Second class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "Miqsam kept close company with Ibn ʿAbbās and served him.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Ibn Saʿd explicitly says Miqsam kept close to Ibn ʿAbbās; this is recorded separately from narration. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-ibn-abbas-from-miqsam",
+      "subjectId": "abdullah-ibn-abbas",
+      "objectId": "miqsam",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "23",
+        "section": "Second class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "Miqsam narrated from Ibn ʿAbbās.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Ibn Saʿd explicitly states that Miqsam narrated from Ibn ʿAbbās. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-musayka-from-yusuf-mahak",
+      "subjectId": "musayka-mother-of-yusuf-ibn-mahak",
+      "objectId": "yusuf-ibn-mahak",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "22–23",
+        "section": "Second class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "Yūsuf ibn Māhak narrated from his mother, whose name was Musayka.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "The source names his mother and explicitly says he narrated from her; her wider identity and generation remain uncertain. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-ata-from-ibn-jurayj",
+      "subjectId": "ata-ibn-abi-rabah",
+      "objectId": "abd-al-malik-ibn-abd-al-aziz-ibn-jurayj",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "22",
+        "section": "Second class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "Ibn Jurayj narrated from ʿAṭāʾ ibn Abī Rabāḥ.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit transmission chain in Ibn Saʿd's entry for ʿAṭāʾ; do not infer that every report in the entry represents a continuous student relationship. Arabic transcription and independent corroboration remain pending."
     }
   ]
 }
