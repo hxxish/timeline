@@ -190,6 +190,51 @@
         },
         "notes": {
           "type": "string"
+        },
+        "evidence": {
+          "type": "array",
+          "description": "Source-specific evidence for the identity or biographical statements about this person.",
+          "items": {
+            "type": "object",
+            "required": [
+              "sourceId",
+              "locator",
+              "status"
+            ],
+            "properties": {
+              "sourceId": {
+                "type": "string"
+              },
+              "locator": {
+                "$ref": "#/$defs/locator"
+              },
+              "status": {
+                "enum": [
+                  "unreviewed",
+                  "source_located",
+                  "transcribed",
+                  "cross_checked",
+                  "reviewed",
+                  "disputed",
+                  "rejected"
+                ]
+              },
+              "wordingType": {
+                "enum": [
+                  "direct",
+                  "quoted_by_later_author",
+                  "paraphrase",
+                  "not_transcribed"
+                ]
+              },
+              "arabicText": {
+                "type": "string"
+              },
+              "notes": {
+                "type": "string"
+              }
+            }
+          }
         }
       }
     },
@@ -293,28 +338,7 @@
           "type": "string"
         },
         "locator": {
-          "type": "object",
-          "properties": {
-            "volume": {
-              "type": [
-                "string",
-                "integer"
-              ]
-            },
-            "page": {
-              "type": [
-                "string",
-                "integer"
-              ]
-            },
-            "section": {
-              "type": "string"
-            },
-            "digitalUrl": {
-              "type": "string",
-              "format": "uri"
-            }
-          }
+          "$ref": "#/$defs/locator"
         },
         "arabicText": {
           "type": "string"
@@ -354,6 +378,30 @@
         },
         "reviewedBy": {
           "type": "string"
+        }
+      }
+    },
+    "locator": {
+      "type": "object",
+      "properties": {
+        "volume": {
+          "type": [
+            "string",
+            "integer"
+          ]
+        },
+        "page": {
+          "type": [
+            "string",
+            "integer"
+          ]
+        },
+        "section": {
+          "type": "string"
+        },
+        "digitalUrl": {
+          "type": "string",
+          "format": "uri"
         }
       }
     }
