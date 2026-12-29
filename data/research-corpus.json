@@ -6,7 +6,7 @@
     "atba_al_tabii"
   ],
   "status": "source_extraction_in_progress",
-  "note": "Source-driven extraction from Ibn Sa'd vol. 5 is underway. Records marked transcribed have direct Arabic wording in their cited entry; source-located records still need transcription. Candidate people without individual evidence remain excluded from the approved dataset.",
+  "note": "Source-driven extraction continues. Exact Arabic passages are stored for transcribed claims; claims remain provisional until independently cross-checked. The ʿUrwa list is specifically separated from the generic heading for the Medinan Successor class.",
   "sources": [
     {
       "id": "ibn-sad-tabaqat",
@@ -1210,6 +1210,166 @@
           "notes": "The individual entry is present on this printed page. The linked digital text provides the page context; verify orthography and pagination against the chosen printed edition."
         }
       ]
+    },
+    {
+      "id": "musa-ibn-talha",
+      "names": [
+        {
+          "value": "موسى بن طلحة بن عبيد الله",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Mūsā ibn Ṭalḥa ibn ʿUbayd Allāh",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 123,
+            "section": "Entry 696",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+          },
+          "status": "transcribed",
+          "wordingType": "direct",
+          "notes": "Named in Ibn Saʿd's biographical section. Exact biography and classification should be compared with parallel early rijāl entries."
+        }
+      ],
+      "death": [
+        {
+          "value": 103,
+          "calendar": "AH",
+          "precision": "reported",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": 104,
+          "calendar": "AH",
+          "precision": "reported",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ]
+    },
+    {
+      "id": "amir-ibn-sad",
+      "names": [
+        {
+          "value": "عامر بن سعد بن أبي وقاص",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿĀmir ibn Saʿd ibn Abī Waqqāṣ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 128,
+            "section": "Entry 704",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+          },
+          "status": "transcribed",
+          "wordingType": "direct",
+          "notes": "Named in Ibn Saʿd's biographical section. Exact biography and classification should be compared with parallel early rijāl entries."
+        }
+      ],
+      "death": [
+        {
+          "value": 104,
+          "calendar": "AH",
+          "precision": "reported",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "During the caliphate of al-Walid ibn ʿAbd al-Malik",
+          "calendar": "AH",
+          "precision": "approximate",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ]
+    },
+    {
+      "id": "talha-ibn-ubayd-allah",
+      "names": [
+        {
+          "value": "طلحة بن عبيد الله",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ṭalḥa ibn ʿUbayd Allāh",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": 239,
+            "section": "Musa ibn Talha biography",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/2095"
+          },
+          "status": "transcribed",
+          "wordingType": "direct",
+          "notes": "Named in Ibn Saʿd's biographical section. Exact biography and classification should be compared with parallel early rijāl entries."
+        }
+      ]
+    },
+    {
+      "id": "abu-dharr-al-ghifari",
+      "names": [
+        {
+          "value": "أبو ذر الغفاري",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Dharr al-Ghifārī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": 239,
+            "section": "Musa ibn Talha biography",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/2095"
+          },
+          "status": "transcribed",
+          "wordingType": "direct",
+          "notes": "Named in Ibn Saʿd's biographical section. Exact biography and classification should be compared with parallel early rijāl entries."
+        }
+      ]
     }
   ],
   "claims": [
@@ -1756,6 +1916,82 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "Direct statement in Ibn Saʿd's biographical entry. Requires independent cross-check in the cited rijāl works; this status records transcription, not final review."
+    },
+    {
+      "id": "ibnsad-musa-from-uthman",
+      "subjectId": "uthman-ibn-affan",
+      "objectId": "musa-ibn-talha",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": 239,
+        "section": "Mūsā ibn Ṭalḥa biography",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/2095"
+      },
+      "arabicText": "وقد روى موسى بن طلحة عن عثمان وطلحة والزبير وأبي ذر، وكان ثقة له أحاديث.",
+      "translation": "Ibn Saʿd states that Mūsā ibn Ṭalḥa narrated from ʿUthmān.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit collective list in Ibn Saʿd. Each listed Companion is represented as a separate relationship claim. Cross-check in early rijāl works remains pending."
+    },
+    {
+      "id": "ibnsad-musa-from-talha-ibn-ubayd-allah",
+      "subjectId": "talha-ibn-ubayd-allah",
+      "objectId": "musa-ibn-talha",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": 239,
+        "section": "Mūsā ibn Ṭalḥa biography",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/2095"
+      },
+      "arabicText": "وقد روى موسى بن طلحة عن عثمان وطلحة والزبير وأبي ذر، وكان ثقة له أحاديث.",
+      "translation": "Ibn Saʿd states that Mūsā ibn Ṭalḥa narrated from Ṭalḥa.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit collective list in Ibn Saʿd. Each listed Companion is represented as a separate relationship claim. Cross-check in early rijāl works remains pending."
+    },
+    {
+      "id": "ibnsad-musa-from-zubayr",
+      "subjectId": "zubayr-ibn-al-awwam",
+      "objectId": "musa-ibn-talha",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": 239,
+        "section": "Mūsā ibn Ṭalḥa biography",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/2095"
+      },
+      "arabicText": "وقد روى موسى بن طلحة عن عثمان وطلحة والزبير وأبي ذر، وكان ثقة له أحاديث.",
+      "translation": "Ibn Saʿd states that Mūsā ibn Ṭalḥa narrated from al-Zubayr.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit collective list in Ibn Saʿd. Each listed Companion is represented as a separate relationship claim. Cross-check in early rijāl works remains pending."
+    },
+    {
+      "id": "ibnsad-musa-from-abu-dharr",
+      "subjectId": "abu-dharr-al-ghifari",
+      "objectId": "musa-ibn-talha",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": 239,
+        "section": "Mūsā ibn Ṭalḥa biography",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/2095"
+      },
+      "arabicText": "وقد روى موسى بن طلحة عن عثمان وطلحة والزبير وأبي ذر، وكان ثقة له أحاديث.",
+      "translation": "Ibn Saʿd states that Mūsā ibn Ṭalḥa narrated from Abū Dharr.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit collective list in Ibn Saʿd. Each listed Companion is represented as a separate relationship claim. Cross-check in early rijāl works remains pending."
     }
   ]
 }
