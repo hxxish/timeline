@@ -1931,6 +1931,18 @@
           "status": "source_located",
           "wordingType": "not_transcribed",
           "notes": "Named as a source in the entry for Nafi ibn Jubayr. Generation/identity needs separate verification."
+        },
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "47–49",
+            "section": "Al-Ṭāʾif",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's al-Ṭāʾif section; Arabic transcription and independent corroboration remain pending."
         }
       ]
     },
@@ -19786,6 +19798,803 @@
           "notes": "Named in Ibn Saʿd's Meccan fifth-class section. Arabic transcription and independent corroboration remain pending."
         }
       ]
+    },
+    {
+      "id": "muhammad-rasul-allah",
+      "names": [
+        {
+          "value": "محمد رسول الله",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad, Messenger of Allah ﷺ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "other",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "45–49",
+            "section": "Al-Ṭāʾif",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's al-Ṭāʾif section; Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "ubayy-ibn-kaab",
+      "names": [
+        {
+          "value": "أبي بن كعب",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ubayy ibn Kaʿb",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "48",
+            "section": "Al-Ṭāʾif",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's al-Ṭāʾif section; Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "aws-ibn-hudhayfa",
+      "names": [
+        {
+          "value": "أوس بن حذيفة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Aws ibn Ḥudhayfa",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "49–50",
+            "section": "Al-Ṭāʾif",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's al-Ṭāʾif section; Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "harith-ibn-uways-thaqafi",
+      "names": [
+        {
+          "value": "الحارث بن أويس",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Ḥārith ibn Uways",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "51",
+            "section": "Al-Ṭāʾif",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's al-Ṭāʾif section; Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "sharid-ibn-suwayd",
+      "names": [
+        {
+          "value": "الشريد بن سويد",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Sharīd ibn Suwayd",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "51",
+            "section": "Al-Ṭāʾif",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's al-Ṭāʾif section; Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abu-razin-laqit-ibn-amir",
+      "names": [
+        {
+          "value": "لقيط بن عامر بن المنتفق",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Laqīṭ ibn ʿĀmir (Abū Razīn)",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "54",
+            "section": "Al-Ṭāʾif",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's al-Ṭāʾif section; Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abu-zuhayr-ibn-muadh",
+      "names": [
+        {
+          "value": "أبو زهير بن معاذ",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Zuhayr ibn Muʿādh",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "52",
+            "section": "Al-Ṭāʾif",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's al-Ṭāʾif section; Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abu-bakr-ibn-abi-zuhayr",
+      "names": [
+        {
+          "value": "أبو بكر بن أبي زهير",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Bakr ibn Abī Zuhayr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "52",
+            "section": "Al-Ṭāʾif",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's al-Ṭāʾif section; Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "asim-ibn-sufyan-thaqafi",
+      "names": [
+        {
+          "value": "عاصم بن سفيان",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿĀṣim ibn Sufyān",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "54",
+            "section": "Al-Ṭāʾif",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's al-Ṭāʾif section; Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abu-hindiyya",
+      "names": [
+        {
+          "value": "أبو هندية",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Hindiyya",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "54",
+            "section": "Al-Ṭāʾif",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's al-Ṭāʾif section; Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "amr-ibn-aws-hudhayfa",
+      "names": [
+        {
+          "value": "عمرو بن أوس بن حذيفة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAmr ibn Aws ibn Ḥudhayfa",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "54",
+            "section": "Al-Ṭāʾif",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's al-Ṭāʾif section; Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abdurrahman-ibn-abdullah-ibn-uthman-thaqafi",
+      "names": [
+        {
+          "value": "عبد الرحمن بن عبد الله بن عثمان",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Raḥmān ibn ʿAbd Allāh (Ibn Umm al-Ḥakam)",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "54–55",
+            "section": "Al-Ṭāʾif",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's al-Ṭāʾif section; Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "waki-ibn-udas",
+      "names": [
+        {
+          "value": "وكيع بن عدس",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Wakīʿ ibn ʿUdas",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "55",
+            "section": "Al-Ṭāʾif",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's al-Ṭāʾif section; Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "yala-ibn-ata",
+      "names": [
+        {
+          "value": "يعلى بن عطاء",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Yaʿlā ibn ʿAṭāʾ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "55",
+            "section": "Al-Ṭāʾif",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's al-Ṭāʾif section; Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "bishr-ibn-asim-sufyan",
+      "names": [
+        {
+          "value": "بشر بن عاصم بن سفيان",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Bishr ibn ʿĀṣim ibn Sufyān",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "55",
+            "section": "Al-Ṭāʾif",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's al-Ṭāʾif section; Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "said-ibn-al-saib-taifi",
+      "names": [
+        {
+          "value": "سعيد بن السائب الطائفي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Saʿīd ibn al-Sāʾib",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Generation or identity remains uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "56",
+            "section": "Al-Ṭāʾif",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's al-Ṭāʾif section; Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-abd-alrahman-yala",
+      "names": [
+        {
+          "value": "عبد الله بن عبد الرحمن بن يعلى",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn ʿAbd al-Raḥmān ibn Yaʿlā",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Generation or identity remains uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "56",
+            "section": "Al-Ṭāʾif",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's al-Ṭāʾif section; Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "yunus-ibn-al-harith-taifi",
+      "names": [
+        {
+          "value": "يونس بن الحارث الطائفي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Yūnus ibn al-Ḥārith",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Generation or identity remains uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "56",
+            "section": "Al-Ṭāʾif",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's al-Ṭāʾif section; Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "muhammad-ibn-abdullah-ibn-aflah",
+      "names": [
+        {
+          "value": "محمد بن عبد الله بن أفلح",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn ʿAbd Allāh ibn Aflaḥ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Generation or identity remains uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "56",
+            "section": "Al-Ṭāʾif",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's al-Ṭāʾif section; Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "muhammad-ibn-muslim-ibn-sawsan",
+      "names": [
+        {
+          "value": "محمد بن مسلم بن سوسن الطائفي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn Muslim ibn Sawsan",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Generation or identity remains uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "56",
+            "section": "Al-Ṭāʾif",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's al-Ṭāʾif section; Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abu-asim-al-nabil",
+      "names": [
+        {
+          "value": "أبو عاصم النبيل",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū ʿĀṣim al-Nabīl",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "other",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "56",
+            "section": "Al-Ṭāʾif",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's al-Ṭāʾif section; Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "humayd-ibn-abd-alrahman-al-ruasi",
+      "names": [
+        {
+          "value": "حميد بن عبد الرحمن الرؤاسي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ḥumayd al-Ruʾāsī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "other",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "56",
+            "section": "Al-Ṭāʾif",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's al-Ṭāʾif section; Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "man-ibn-isa",
+      "names": [
+        {
+          "value": "معن بن عيسى",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Maʿn ibn ʿĪsā",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "other",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "56",
+            "section": "Al-Ṭāʾif",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's al-Ṭāʾif section; Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "muhammad-ibn-abdullah-al-asadi",
+      "names": [
+        {
+          "value": "محمد بن عبد الله الأسدي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn ʿAbd Allāh al-Asadī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "other",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "48–56",
+            "section": "Al-Ṭāʾif",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's al-Ṭāʾif section; Arabic transcription and independent corroboration remain pending."
+        }
+      ]
     }
   ],
   "claims": [
@@ -28193,6 +29002,564 @@
       "status": "source_located",
       "confidence": "high",
       "reviewNotes": "Ibn Saʿd explicitly calls him Sufyān's companion and transmitter; the directional relationship is Sufyān to al-Ḥumaydī. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-prophet-uthman-abi-as",
+      "subjectId": "muhammad-rasul-allah",
+      "objectId": "uthman-ibn-abi-al-as",
+      "relationType": "explicit_study",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "47–48",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "ʿUthmān ibn Abī al-ʿĀṣ asked the Prophet ﷺ to teach him the religion and Qur'an recitation.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-abu-bakr-teaches-uthman",
+      "subjectId": "abu-bakr-al-siddiq",
+      "objectId": "uthman-ibn-abi-al-as",
+      "relationType": "read_to",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "48",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "Abū Bakr taught ʿUthmān ibn Abī al-ʿĀṣ to recite the Qur'an.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-ubayy-teaches-uthman",
+      "subjectId": "ubayy-ibn-kaab",
+      "objectId": "uthman-ibn-abi-al-as",
+      "relationType": "read_to",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "48",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "Ubayy ibn Kaʿb taught ʿUthmān ibn Abī al-ʿĀṣ to recite the Qur'an.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-prophet-aws-hudhayfa",
+      "subjectId": "muhammad-rasul-allah",
+      "objectId": "aws-ibn-hudhayfa",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "49–50",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "Aws ibn Ḥudhayfa narrated from the Prophet ﷺ.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-prophet-harith-uways",
+      "subjectId": "muhammad-rasul-allah",
+      "objectId": "harith-ibn-uways-thaqafi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "51",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "Al-Ḥārith ibn Uways narrated from the Prophet ﷺ.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-prophet-sharid",
+      "subjectId": "muhammad-rasul-allah",
+      "objectId": "sharid-ibn-suwayd",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "51",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "Al-Sharīd ibn Suwayd narrated from the Prophet ﷺ.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-prophet-abu-razin",
+      "subjectId": "muhammad-rasul-allah",
+      "objectId": "abu-razin-laqit-ibn-amir",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "54",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "Abū Razīn came to the Prophet ﷺ and narrated his question and the Prophet's answer.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-abu-zuhayr-son",
+      "subjectId": "abu-zuhayr-ibn-muadh",
+      "objectId": "abu-bakr-ibn-abi-zuhayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "52",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "Abū Bakr ibn Abī Zuhayr narrated from his father, Abū Zuhayr ibn Muʿādh.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-umar-asim",
+      "subjectId": "umar-ibn-al-khattab",
+      "objectId": "asim-ibn-sufyan-thaqafi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "54",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "ʿĀṣim ibn Sufyān narrated from ʿUmar ibn al-Khaṭṭāb.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-umar-abu-hindiyya",
+      "subjectId": "umar-ibn-al-khattab",
+      "objectId": "abu-hindiyya",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "54",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "Abū Hindiyya narrated from ʿUmar ibn al-Khaṭṭāb.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-aws-hudhayfa-amr",
+      "subjectId": "aws-ibn-hudhayfa",
+      "objectId": "amr-ibn-aws-hudhayfa",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "54",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "ʿAmr ibn Aws narrated from his father, Aws ibn Ḥudhayfa.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-uthman-affan-abdurrahman",
+      "subjectId": "uthman-ibn-affan",
+      "objectId": "abdurrahman-ibn-abdullah-ibn-uthman-thaqafi",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "54–55",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "ʿAbd al-Raḥmān ibn ʿAbd Allāh heard from ʿUthmān ibn ʿAffān.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-abu-razin-waki",
+      "subjectId": "abu-razin-laqit-ibn-amir",
+      "objectId": "waki-ibn-udas",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "55",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "Wakīʿ ibn ʿUdas narrated from his paternal uncle, Abū Razīn.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-waki-yala",
+      "subjectId": "waki-ibn-udas",
+      "objectId": "yala-ibn-ata",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "55",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "Yaʿlā ibn ʿAṭāʾ narrated from Wakīʿ ibn ʿUdas.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-asim-bishr",
+      "subjectId": "asim-ibn-sufyan-thaqafi",
+      "objectId": "bishr-ibn-asim-sufyan",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "55",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "Bishr ibn ʿĀṣim narrated from his father, ʿĀṣim ibn Sufyān.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-yala-shuba",
+      "subjectId": "yala-ibn-ata",
+      "objectId": "shuba-ibn-al-hajjaj",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "55",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "Shuʿba heard from Yaʿlā ibn ʿAṭāʾ.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-yala-hushaym",
+      "subjectId": "yala-ibn-ata",
+      "objectId": "hushaym-ibn-bashir",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "55",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "Hushaym heard from Yaʿlā ibn ʿAṭāʾ.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-yala-abu-awana",
+      "subjectId": "yala-ibn-ata",
+      "objectId": "abu-awana-al-waddah",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "55",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "Abū ʿAwāna heard from Yaʿlā ibn ʿAṭāʾ.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-said-saib-waki",
+      "subjectId": "said-ibn-al-saib-taifi",
+      "objectId": "waki-ibn-al-jarrah",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "56",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "Wakīʿ narrated from Saʿīd ibn al-Sāʾib.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-said-saib-humayd",
+      "subjectId": "said-ibn-al-saib-taifi",
+      "objectId": "humayd-ibn-abd-alrahman-al-ruasi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "56",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "Ḥumayd al-Ruʾāsī narrated from Saʿīd ibn al-Sāʾib.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-said-saib-man",
+      "subjectId": "said-ibn-al-saib-taifi",
+      "objectId": "man-ibn-isa",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "56",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "Maʿn ibn ʿĪsā narrated from Saʿīd ibn al-Sāʾib.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-abdullah-abdrahman-waki",
+      "subjectId": "abdullah-ibn-abd-alrahman-yala",
+      "objectId": "waki-ibn-al-jarrah",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "56",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "Wakīʿ narrated from ʿAbd Allāh ibn ʿAbd al-Raḥmān.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-abdullah-abdrahman-abu-asim",
+      "subjectId": "abdullah-ibn-abd-alrahman-yala",
+      "objectId": "abu-asim-al-nabil",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "56",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "Abū ʿĀṣim al-Nabīl narrated from ʿAbd Allāh ibn ʿAbd al-Raḥmān.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-abdullah-abdrahman-abu-nuaym",
+      "subjectId": "abdullah-ibn-abd-alrahman-yala",
+      "objectId": "al-fadl-ibn-dukayn",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "56",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "Abū Nuʿaym narrated from ʿAbd Allāh ibn ʿAbd al-Raḥmān.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-abdullah-abdrahman-asadi",
+      "subjectId": "abdullah-ibn-abd-alrahman-yala",
+      "objectId": "muhammad-ibn-abdullah-al-asadi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "56",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "Muḥammad ibn ʿAbd Allāh al-Asadī narrated from ʿAbd Allāh ibn ʿAbd al-Raḥmān.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-yunus-waki",
+      "subjectId": "yunus-ibn-al-harith-taifi",
+      "objectId": "waki-ibn-al-jarrah",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "56",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "Wakīʿ narrated from Yūnus ibn al-Ḥārith.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-yunus-abu-asim",
+      "subjectId": "yunus-ibn-al-harith-taifi",
+      "objectId": "abu-asim-al-nabil",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "56",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "Abū ʿĀṣim al-Nabīl narrated from Yūnus ibn al-Ḥārith.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-muhammad-aflah-waki",
+      "subjectId": "muhammad-ibn-abdullah-ibn-aflah",
+      "objectId": "waki-ibn-al-jarrah",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "56",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "Wakīʿ narrated from Muḥammad ibn ʿAbd Allāh ibn Aflaḥ.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-muhammad-sawsan-waki",
+      "subjectId": "muhammad-ibn-muslim-ibn-sawsan",
+      "objectId": "waki-ibn-al-jarrah",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "56",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "Wakīʿ heard from Muḥammad ibn Muslim ibn Sawsan.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-muhammad-sawsan-abu-nuaym",
+      "subjectId": "muhammad-ibn-muslim-ibn-sawsan",
+      "objectId": "al-fadl-ibn-dukayn",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "56",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "Abū Nuʿaym heard from Muḥammad ibn Muslim ibn Sawsan.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "taif-muhammad-sawsan-man",
+      "subjectId": "muhammad-ibn-muslim-ibn-sawsan",
+      "objectId": "man-ibn-isa",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "56",
+        "section": "Al-Ṭāʾif",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/603-al-taif"
+      },
+      "translation": "Maʿn ibn ʿĪsā heard from Muḥammad ibn Muslim ibn Sawsan.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
     }
   ]
 }
