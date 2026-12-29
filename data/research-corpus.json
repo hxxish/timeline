@@ -6,7 +6,7 @@
     "atba_al_tabii"
   ],
   "status": "source_extraction_in_progress",
-  "note": "Ibn Saʿd extraction now includes the second class of Medinan Successors through the entries on pp. 156–162. Explicit teacher/narrator relations are kept separate from genealogical relationships. Candidate identities and unreviewed claims require independent rijāl cross-checks.",
+  "note": "Extraction has reached the continuation of Ibn Saʿd's second class of Medinan Successors. Explicit learning encounters and narrator links are distinguished; group-based first-person plural evidence is marked medium confidence rather than converted into certainty.",
   "sources": [
     {
       "id": "ibn-sad-tabaqat",
@@ -1931,6 +1931,138 @@
           "notes": "Named as a source in the entry for Nafi ibn Jubayr. Generation/identity needs separate verification."
         }
       ]
+    },
+    {
+      "id": "ali-ibn-al-husayn",
+      "names": [
+        {
+          "value": "علي بن الحسين بن علي بن أبي طالب",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAlī ibn al-Ḥusayn ibn ʿAlī (Zayn al-ʿĀbidīn)",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 163,
+            "section": "Entry 755: ʿAlī ibn al-Ḥusayn; continuation pp. 166–171",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%94%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0009"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in the continuation of the second class of Medinan Successors. Exact identity and role should be cross-checked against parallel biographies."
+        }
+      ]
+    },
+    {
+      "id": "ubaydullah-ibn-abdullah-ibn-utba",
+      "names": [
+        {
+          "value": "عبيد الله بن عبد الله بن عتبة بن مسعود",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUbayd Allāh ibn ʿAbd Allāh ibn ʿUtba ibn Masʿūd",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 163,
+            "section": "Entry 755: ʿAlī ibn al-Ḥusayn; continuation pp. 166–171",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%94%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0009"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in the continuation of the second class of Medinan Successors. Exact identity and role should be cross-checked against parallel biographies."
+        }
+      ]
+    },
+    {
+      "id": "said-ibn-jubayr",
+      "names": [
+        {
+          "value": "سعيد بن جبير",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Saʿīd ibn Jubayr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 163,
+            "section": "Entry 755: ʿAlī ibn al-Ḥusayn; continuation pp. 166–171",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%94%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0009"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in the continuation of the second class of Medinan Successors. Exact identity and role should be cross-checked against parallel biographies."
+        }
+      ]
+    },
+    {
+      "id": "muhammad-ibn-ali-al-baqir",
+      "names": [
+        {
+          "value": "محمد بن علي بن الحسين",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn ʿAlī ibn al-Ḥusayn (al-Bāqir)",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 163,
+            "section": "Entry 755: ʿAlī ibn al-Ḥusayn; continuation pp. 166–171",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%94%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0009"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in the continuation of the second class of Medinan Successors. Exact identity and role should be cross-checked against parallel biographies."
+        }
+      ]
     }
   ],
   "claims": [
@@ -2956,6 +3088,63 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "Direct wording in Ibn Abī Ḥātim. This is an independent rijāl cross-check of the earlier Ibn Saʿd extraction or an additional relationship found in the later source."
+    },
+    {
+      "id": "ibnsad-ali-ibn-husayn-asked-ubaydullah",
+      "subjectId": "ubaydullah-ibn-abdullah-ibn-utba",
+      "objectId": "ali-ibn-al-husayn",
+      "relationType": "explicit_study",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 166,
+        "section": "Continuation of the second class of Medinan Successors",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%94%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0009"
+      },
+      "arabicText": "جاء علي بن حسين بن علي بن أبي طالب إلى عبيد الله بن عبد الله بن عتبة بن مسعود يسأله عن بعض الشيء",
+      "translation": "ʿAlī ibn al-Ḥusayn came to ʿUbayd Allāh ibn ʿAbd Allāh ibn ʿUtba asking him about a matter.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "medium",
+      "reviewNotes": "This establishes a specific knowledge-seeking consultation; it does not by itself prove a formal or long-term teacher-student relationship."
+    },
+    {
+      "id": "ibnsad-said-ibn-jubayr-to-ali-ibn-husayn",
+      "subjectId": "said-ibn-jubayr",
+      "objectId": "ali-ibn-al-husayn",
+      "relationType": "explicit_study",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 167,
+        "section": "Continuation of the second class of Medinan Successors",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%94%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0009"
+      },
+      "arabicText": "ذاك رجل كان يمر بنا فنسائله عن الفرائض وأشياء مما ينفعنا الله بها",
+      "translation": "ʿAlī said that Saʿīd ibn Jubayr used to pass by them and they would ask him about inheritance and other beneficial matters.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "medium",
+      "reviewNotes": "The statement is in the first-person plural ('we would ask him'); it indicates a learning circle associated with ʿAlī, but does not uniquely identify every participant."
+    },
+    {
+      "id": "ibnsad-jabir-to-muhammad-al-baqir",
+      "subjectId": "jabir-ibn-abdullah",
+      "objectId": "muhammad-ibn-ali-al-baqir",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 171,
+        "section": "Continuation of the second class of Medinan Successors",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%94%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0009"
+      },
+      "arabicText": "ولقي أبو جعفر جابر بن عبد الله ورووا عنه",
+      "translation": "Abū Jaʿfar met Jābir ibn ʿAbd Allāh and they narrated from him.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Ibn Saʿd explicitly states that Abū Jaʿfar met Jābir and narrated from him. Abū Jaʿfar here is identified in context as Muḥammad ibn ʿAlī."
     }
   ]
 }
