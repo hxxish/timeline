@@ -5,8 +5,8 @@
     "tabii",
     "atba_al_tabii"
   ],
-  "status": "source_extraction_in_progress",
-  "note": "Extraction has expanded into Ibn Saʿd's third class of Medinan Successors (beginning vol. 5 p. 239). These records are from the supplementary continuation of the edition; do not conflate its manuscript-supplement pagination with other printed editions.",
+  "status": "source_extraction_corrected",
+  "note": "A prior draft incorrectly mapped several names to entries 1383–1396 due to a pagination/index mismatch. Those unsupported people and claims have been removed. The sixth-class section has been re-entered using the actual entry headings. The schema now distinguishes written collection transmission from oral narration.",
   "sources": [
     {
       "id": "ibn-sad-tabaqat",
@@ -13072,16 +13072,16 @@
       ]
     },
     {
-      "id": "muhammad-ibn-abdullah-ibn-uthman-amr-kab",
+      "id": "muhammad-ibn-abdullah-ibn-muhammad-abi-sabra",
       "names": [
         {
-          "value": "محمد بن عبد الله بن عثمان بن عمرو بن كعب",
+          "value": "محمد بن عبد الله بن محمد بن أبي سبرة",
           "language": "ar",
           "kind": "personal",
           "sourceId": "ibn-sad-tabaqat"
         },
         {
-          "value": "Muḥammad ibn ʿAbd Allāh ibn ʿUthmān ibn ʿAmr ibn Kaʿb",
+          "value": "Muḥammad ibn ʿAbd Allāh ibn Muḥammad ibn Abī Sabra",
           "language": "en",
           "kind": "normalized",
           "sourceId": "ibn-sad-tabaqat"
@@ -13094,26 +13094,26 @@
           "sourceId": "ibn-sad-tabaqat",
           "locator": {
             "volume": 5,
-            "section": "Sixth class of the Medinan Successors, muhammad-ibn-abdullah-ibn-uthman-amr-kab",
+            "section": "Sixth class of the Medinan Successors, muhammad-ibn-abdullah-ibn-muhammad-abi-sabra",
             "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
           },
           "status": "source_located",
           "wordingType": "not_transcribed",
-          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section."
+          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section; no relationship is inferred where the entry provides none."
         }
       ]
     },
     {
-      "id": "muhammad-ibn-jafar-abi-kathir",
+      "id": "abu-bakr-ibn-abdullah-ibn-muhammad-abi-sabra",
       "names": [
         {
-          "value": "محمد بن جعفر بن أبي كثير",
+          "value": "أبو بكر بن عبد الله بن محمد بن أبي سبرة",
           "language": "ar",
           "kind": "personal",
           "sourceId": "ibn-sad-tabaqat"
         },
         {
-          "value": "Muḥammad ibn Jaʿfar ibn Abī Kathīr",
+          "value": "Abū Bakr ibn ʿAbd Allāh ibn Muḥammad ibn Abī Sabra",
           "language": "en",
           "kind": "normalized",
           "sourceId": "ibn-sad-tabaqat"
@@ -13126,26 +13126,59 @@
           "sourceId": "ibn-sad-tabaqat",
           "locator": {
             "volume": 5,
-            "section": "Sixth class of the Medinan Successors, muhammad-ibn-jafar-abi-kathir",
+            "section": "Sixth class of the Medinan Successors, abu-bakr-ibn-abdullah-ibn-muhammad-abi-sabra",
             "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
           },
           "status": "source_located",
           "wordingType": "not_transcribed",
-          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section."
+          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section; no relationship is inferred where the entry provides none."
+        }
+      ],
+      "notes": "Ibn Saʿd describes him as highly knowledgeable with extensive hearing and narration, a jurist in Medina and judge in Mecca. He wrote 1,000 hadith for Ibn Jurayj; neither read them to the other, so this must be classified as written collection transmission, not direct oral audition."
+    },
+    {
+      "id": "shubayb-ibn-talha",
+      "names": [
+        {
+          "value": "شعيب بن طلحة بن عبد الله بن عبد الرحمن بن أبي بكر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Shuʿayb ibn Ṭalḥa ibn ʿAbd Allāh ibn ʿAbd al-Raḥmān ibn Abī Bakr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Sixth class of the Medinan Successors, shubayb-ibn-talha",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section; no relationship is inferred where the entry provides none."
         }
       ]
     },
     {
-      "id": "sad-ibn-ammar-ibn-sad-abi-waqqas",
+      "id": "munkadir-ibn-muhammad-ibn-al-munkadir",
       "names": [
         {
-          "value": "سعد بن عمار بن سعد بن أبي وقاص",
+          "value": "المنكدر بن محمد بن المنكدر",
           "language": "ar",
           "kind": "personal",
           "sourceId": "ibn-sad-tabaqat"
         },
         {
-          "value": "Saʿd ibn ʿAmmār ibn Saʿd ibn Abī Waqqāṣ",
+          "value": "al-Munkadir ibn Muḥammad ibn al-Munkadir",
           "language": "en",
           "kind": "normalized",
           "sourceId": "ibn-sad-tabaqat"
@@ -13158,26 +13191,26 @@
           "sourceId": "ibn-sad-tabaqat",
           "locator": {
             "volume": 5,
-            "section": "Sixth class of the Medinan Successors, sad-ibn-ammar-ibn-sad-abi-waqqas",
+            "section": "Sixth class of the Medinan Successors, munkadir-ibn-muhammad-ibn-al-munkadir",
             "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
           },
           "status": "source_located",
           "wordingType": "not_transcribed",
-          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section."
+          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section; no relationship is inferred where the entry provides none."
         }
       ]
     },
     {
-      "id": "abdurrahman-ibn-sad-ammar",
+      "id": "abd-al-aziz-ibn-al-muttalib",
       "names": [
         {
-          "value": "عبد الرحمن بن سعد بن عمار بن سعد بن أبي وقاص",
+          "value": "عبد العزيز بن المطلب بن عبد الله بن المطلب بن حنطب",
           "language": "ar",
           "kind": "personal",
           "sourceId": "ibn-sad-tabaqat"
         },
         {
-          "value": "ʿAbd al-Raḥmān ibn Saʿd ibn ʿAmmār ibn Saʿd ibn Abī Waqqāṣ",
+          "value": "ʿAbd al-ʿAzīz ibn al-Muṭṭalib ibn ʿAbd Allāh ibn al-Muṭṭalib ibn Ḥanṭab",
           "language": "en",
           "kind": "normalized",
           "sourceId": "ibn-sad-tabaqat"
@@ -13190,26 +13223,26 @@
           "sourceId": "ibn-sad-tabaqat",
           "locator": {
             "volume": 5,
-            "section": "Sixth class of the Medinan Successors, abdurrahman-ibn-sad-ammar",
+            "section": "Sixth class of the Medinan Successors, abd-al-aziz-ibn-al-muttalib",
             "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
           },
           "status": "source_located",
           "wordingType": "not_transcribed",
-          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section."
+          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section; no relationship is inferred where the entry provides none."
         }
       ]
     },
     {
-      "id": "muhammad-ibn-abdurrahman-sad-ammar",
+      "id": "attaf-ibn-khalid",
       "names": [
         {
-          "value": "محمد بن عبد الرحمن بن سعد بن عمار",
+          "value": "العطاف بن خالد بن عبد الله بن عثمان",
           "language": "ar",
           "kind": "personal",
           "sourceId": "ibn-sad-tabaqat"
         },
         {
-          "value": "Muḥammad ibn ʿAbd al-Raḥmān ibn Saʿd ibn ʿAmmār",
+          "value": "al-ʿAṭṭāf ibn Khālid ibn ʿAbd Allāh ibn ʿUthmān",
           "language": "en",
           "kind": "normalized",
           "sourceId": "ibn-sad-tabaqat"
@@ -13222,26 +13255,26 @@
           "sourceId": "ibn-sad-tabaqat",
           "locator": {
             "volume": 5,
-            "section": "Sixth class of the Medinan Successors, muhammad-ibn-abdurrahman-sad-ammar",
+            "section": "Sixth class of the Medinan Successors, attaf-ibn-khalid",
             "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
           },
           "status": "source_located",
           "wordingType": "not_transcribed",
-          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section."
+          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section; no relationship is inferred where the entry provides none."
         }
       ]
     },
     {
-      "id": "abdullah-ibn-amr-ibn-suhayl",
+      "id": "said-ibn-abdurrahman-ibn-jamil",
       "names": [
         {
-          "value": "عبد الله بن عمرو بن سهيل بن عمرو",
+          "value": "سعيد بن عبد الرحمن بن جميل",
           "language": "ar",
           "kind": "personal",
           "sourceId": "ibn-sad-tabaqat"
         },
         {
-          "value": "ʿAbd Allāh ibn ʿAmr ibn Suhayl ibn ʿAmr",
+          "value": "Saʿīd ibn ʿAbd al-Raḥmān ibn Jamīl",
           "language": "en",
           "kind": "normalized",
           "sourceId": "ibn-sad-tabaqat"
@@ -13254,26 +13287,26 @@
           "sourceId": "ibn-sad-tabaqat",
           "locator": {
             "volume": 5,
-            "section": "Sixth class of the Medinan Successors, abdullah-ibn-amr-ibn-suhayl",
+            "section": "Sixth class of the Medinan Successors, said-ibn-abdurrahman-ibn-jamil",
             "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
           },
           "status": "source_located",
           "wordingType": "not_transcribed",
-          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section."
+          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section; no relationship is inferred where the entry provides none."
         }
       ]
     },
     {
-      "id": "hakam-ibn-maslama",
+      "id": "ibrahim-ibn-al-fadl-ibn-salman",
       "names": [
         {
-          "value": "حكم بن مسلمة بن عبد الرحمن بن أبي رافع",
+          "value": "إبراهيم بن الفضل بن سلمان",
           "language": "ar",
           "kind": "personal",
           "sourceId": "ibn-sad-tabaqat"
         },
         {
-          "value": "Ḥakam ibn Maslama ibn ʿAbd al-Raḥmān ibn Abī Rāfiʿ",
+          "value": "Ibrāhīm ibn al-Faḍl ibn Salmān",
           "language": "en",
           "kind": "normalized",
           "sourceId": "ibn-sad-tabaqat"
@@ -13286,26 +13319,26 @@
           "sourceId": "ibn-sad-tabaqat",
           "locator": {
             "volume": 5,
-            "section": "Sixth class of the Medinan Successors, hakam-ibn-maslama",
+            "section": "Sixth class of the Medinan Successors, ibrahim-ibn-al-fadl-ibn-salman",
             "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
           },
           "status": "source_located",
           "wordingType": "not_transcribed",
-          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section."
+          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section; no relationship is inferred where the entry provides none."
         }
       ]
     },
     {
-      "id": "yahya-ibn-abdullah-ibn-malik-hisham",
+      "id": "ali-ibn-abi-ali-ibn-utba",
       "names": [
         {
-          "value": "يحيى بن عبد الله بن مالك بن عبد الله بن هشام",
+          "value": "علي بن أبي علي بن عتبة بن أبي غليظ",
           "language": "ar",
           "kind": "personal",
           "sourceId": "ibn-sad-tabaqat"
         },
         {
-          "value": "Yaḥyā ibn ʿAbd Allāh ibn Mālik ibn ʿAbd Allāh ibn Hishām",
+          "value": "ʿAlī ibn Abī ʿAlī ibn ʿUtba ibn Abī Ghulayẓ",
           "language": "en",
           "kind": "normalized",
           "sourceId": "ibn-sad-tabaqat"
@@ -13318,26 +13351,26 @@
           "sourceId": "ibn-sad-tabaqat",
           "locator": {
             "volume": 5,
-            "section": "Sixth class of the Medinan Successors, yahya-ibn-abdullah-ibn-malik-hisham",
+            "section": "Sixth class of the Medinan Successors, ali-ibn-abi-ali-ibn-utba",
             "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
           },
           "status": "source_located",
           "wordingType": "not_transcribed",
-          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section."
+          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section; no relationship is inferred where the entry provides none."
         }
       ]
     },
     {
-      "id": "amr-ibn-abdullah-ibn-amr-uthman",
+      "id": "abdurrahman-ibn-muhammad-abi-bakr-hazm",
       "names": [
         {
-          "value": "عمرو بن عبد الله بن عمرو بن عثمان بن عفان",
+          "value": "عبد الرحمن بن محمد بن أبي بكر بن محمد بن عمرو بن حزم",
           "language": "ar",
           "kind": "personal",
           "sourceId": "ibn-sad-tabaqat"
         },
         {
-          "value": "ʿAmr ibn ʿAbd Allāh ibn ʿAmr ibn ʿUthmān ibn ʿAffān",
+          "value": "ʿAbd al-Raḥmān ibn Muḥammad ibn Abī Bakr ibn Muḥammad ibn ʿAmr ibn Ḥazm",
           "language": "en",
           "kind": "normalized",
           "sourceId": "ibn-sad-tabaqat"
@@ -13350,26 +13383,26 @@
           "sourceId": "ibn-sad-tabaqat",
           "locator": {
             "volume": 5,
-            "section": "Sixth class of the Medinan Successors, amr-ibn-abdullah-ibn-amr-uthman",
+            "section": "Sixth class of the Medinan Successors, abdurrahman-ibn-muhammad-abi-bakr-hazm",
             "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
           },
           "status": "source_located",
           "wordingType": "not_transcribed",
-          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section."
+          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section; no relationship is inferred where the entry provides none."
         }
       ]
     },
     {
-      "id": "said-ibn-uthman-ibn-affan",
+      "id": "abd-al-malik-ibn-muhammad-abi-bakr-hazm",
       "names": [
         {
-          "value": "سعيد بن عثمان بن عفان",
+          "value": "عبد الملك بن محمد بن أبي بكر بن محمد بن عمرو بن حزم",
           "language": "ar",
           "kind": "personal",
           "sourceId": "ibn-sad-tabaqat"
         },
         {
-          "value": "Saʿīd ibn ʿUthmān ibn ʿAffān",
+          "value": "ʿAbd al-Malik ibn Muḥammad ibn Abī Bakr ibn Muḥammad ibn ʿAmr ibn Ḥazm",
           "language": "en",
           "kind": "normalized",
           "sourceId": "ibn-sad-tabaqat"
@@ -13382,26 +13415,26 @@
           "sourceId": "ibn-sad-tabaqat",
           "locator": {
             "volume": 5,
-            "section": "Sixth class of the Medinan Successors, said-ibn-uthman-ibn-affan",
+            "section": "Sixth class of the Medinan Successors, abd-al-malik-ibn-muhammad-abi-bakr-hazm",
             "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
           },
           "status": "source_located",
           "wordingType": "not_transcribed",
-          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section."
+          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section; no relationship is inferred where the entry provides none."
         }
       ]
     },
     {
-      "id": "muhammad-ibn-abdullah-ibn-amr-uthman",
+      "id": "kharija-ibn-abdullah-ibn-sulayman-thabit",
       "names": [
         {
-          "value": "محمد بن عبد الله بن عمرو بن عثمان بن عفان",
+          "value": "خارجة بن عبد الله بن سليمان بن زيد بن ثابت",
           "language": "ar",
           "kind": "personal",
           "sourceId": "ibn-sad-tabaqat"
         },
         {
-          "value": "Muḥammad ibn ʿAbd Allāh ibn ʿAmr ibn ʿUthmān ibn ʿAffān",
+          "value": "Khārija ibn ʿAbd Allāh ibn Sulaymān ibn Zayd ibn Thābit",
           "language": "en",
           "kind": "normalized",
           "sourceId": "ibn-sad-tabaqat"
@@ -13414,26 +13447,26 @@
           "sourceId": "ibn-sad-tabaqat",
           "locator": {
             "volume": 5,
-            "section": "Sixth class of the Medinan Successors, muhammad-ibn-abdullah-ibn-amr-uthman",
+            "section": "Sixth class of the Medinan Successors, kharija-ibn-abdullah-ibn-sulayman-thabit",
             "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
           },
           "status": "source_located",
           "wordingType": "not_transcribed",
-          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section."
+          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section; no relationship is inferred where the entry provides none."
         }
       ]
     },
     {
-      "id": "yazid-ibn-abdullah-ibn-amr-uthman",
+      "id": "haritha-abi-al-rijal",
       "names": [
         {
-          "value": "يزيد بن عبد الله بن عمرو بن عثمان",
+          "value": "حارثة بن أبي الرجال (محمد بن عبد الرحمن بن عبد الله بن حارثة)",
           "language": "ar",
           "kind": "personal",
           "sourceId": "ibn-sad-tabaqat"
         },
         {
-          "value": "Yazīd ibn ʿAbd Allāh ibn ʿAmr ibn ʿUthmān",
+          "value": "Ḥāritha ibn Abī al-Rijāl (Muḥammad ibn ʿAbd al-Raḥmān ibn ʿAbd Allāh ibn Ḥāritha)",
           "language": "en",
           "kind": "normalized",
           "sourceId": "ibn-sad-tabaqat"
@@ -13446,26 +13479,26 @@
           "sourceId": "ibn-sad-tabaqat",
           "locator": {
             "volume": 5,
-            "section": "Sixth class of the Medinan Successors, yazid-ibn-abdullah-ibn-amr-uthman",
+            "section": "Sixth class of the Medinan Successors, haritha-abi-al-rijal",
             "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
           },
           "status": "source_located",
           "wordingType": "not_transcribed",
-          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section."
+          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section; no relationship is inferred where the entry provides none."
         }
       ]
     },
     {
-      "id": "abu-al-harith-muhammad-ibn-abdurrahman-sad",
+      "id": "malik-ibn-abi-al-rijal",
       "names": [
         {
-          "value": "أبو الحارث محمد بن عبد الرحمن بن سعد",
+          "value": "مالك بن أبي الرجال",
           "language": "ar",
           "kind": "personal",
           "sourceId": "ibn-sad-tabaqat"
         },
         {
-          "value": "Abū al-Ḥārith Muḥammad ibn ʿAbd al-Raḥmān ibn Saʿd",
+          "value": "Mālik ibn Abī al-Rijāl",
           "language": "en",
           "kind": "normalized",
           "sourceId": "ibn-sad-tabaqat"
@@ -13478,26 +13511,26 @@
           "sourceId": "ibn-sad-tabaqat",
           "locator": {
             "volume": 5,
-            "section": "Sixth class of the Medinan Successors, abu-al-harith-muhammad-ibn-abdurrahman-sad",
+            "section": "Sixth class of the Medinan Successors, malik-ibn-abi-al-rijal",
             "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
           },
           "status": "source_located",
           "wordingType": "not_transcribed",
-          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section."
+          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section; no relationship is inferred where the entry provides none."
         }
       ]
     },
     {
-      "id": "abu-bakr-ibn-uthman-ibn-sahl",
+      "id": "abdurrahman-ibn-abi-al-rijal",
       "names": [
         {
-          "value": "أبو بكر بن عثمان بن سهل بن حنيف",
+          "value": "عبد الرحمن بن أبي الرجال",
           "language": "ar",
           "kind": "personal",
           "sourceId": "ibn-sad-tabaqat"
         },
         {
-          "value": "Abū Bakr ibn ʿUthmān ibn Sahl ibn Ḥunayf",
+          "value": "ʿAbd al-Raḥmān ibn Abī al-Rijāl",
           "language": "en",
           "kind": "normalized",
           "sourceId": "ibn-sad-tabaqat"
@@ -13510,26 +13543,26 @@
           "sourceId": "ibn-sad-tabaqat",
           "locator": {
             "volume": 5,
-            "section": "Sixth class of the Medinan Successors, abu-bakr-ibn-uthman-ibn-sahl",
+            "section": "Sixth class of the Medinan Successors, abdurrahman-ibn-abi-al-rijal",
             "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
           },
           "status": "source_located",
           "wordingType": "not_transcribed",
-          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section."
+          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section; no relationship is inferred where the entry provides none."
         }
       ]
     },
     {
-      "id": "ismail-ibn-rafi",
+      "id": "abdurrahman-ibn-abd-al-aziz-hunayfi",
       "names": [
         {
-          "value": "إسماعيل بن رافع",
+          "value": "عبد الرحمن بن عبد العزيز بن عبد الله بن عثمان بن حنيف",
           "language": "ar",
           "kind": "personal",
           "sourceId": "ibn-sad-tabaqat"
         },
         {
-          "value": "Ismāʿīl ibn Rāfiʿ",
+          "value": "ʿAbd al-Raḥmān ibn ʿAbd al-ʿAzīz ibn ʿAbd Allāh ibn ʿUthmān ibn Ḥunayf",
           "language": "en",
           "kind": "normalized",
           "sourceId": "ibn-sad-tabaqat"
@@ -13542,12 +13575,204 @@
           "sourceId": "ibn-sad-tabaqat",
           "locator": {
             "volume": 5,
-            "section": "Sixth class of the Medinan Successors, ismail-ibn-rafi",
+            "section": "Sixth class of the Medinan Successors, abdurrahman-ibn-abd-al-aziz-hunayfi",
             "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
           },
           "status": "source_located",
           "wordingType": "not_transcribed",
-          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section."
+          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section; no relationship is inferred where the entry provides none."
+        }
+      ]
+    },
+    {
+      "id": "ubaydullah-ibn-abd-al-aziz-hunayfi",
+      "names": [
+        {
+          "value": "عبيد الله بن عبد العزيز بن عبد الله بن عثمان بن حنيف",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUbayd Allāh ibn ʿAbd al-ʿAzīz ibn ʿAbd Allāh ibn ʿUthmān ibn Ḥunayf",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Sixth class of the Medinan Successors, ubaydullah-ibn-abd-al-aziz-hunayfi",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section; no relationship is inferred where the entry provides none."
+        }
+      ]
+    },
+    {
+      "id": "mujamma-ibn-yaqub",
+      "names": [
+        {
+          "value": "مجمع بن يعقوب بن مجمع",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Mujammaʿ ibn Yaʿqūb ibn Mujammaʿ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Sixth class of the Medinan Successors, mujamma-ibn-yaqub",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section; no relationship is inferred where the entry provides none."
+        }
+      ]
+    },
+    {
+      "id": "abdurrahman-ibn-sulayman-ibn-hanzala",
+      "names": [
+        {
+          "value": "عبد الرحمن بن سليمان بن عبد الرحمن بن عبد الله بن حنظلة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Raḥmān ibn Sulaymān ibn ʿAbd al-Raḥmān ibn ʿAbd Allāh ibn Ḥanẓala",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Sixth class of the Medinan Successors, abdurrahman-ibn-sulayman-ibn-hanzala",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section; no relationship is inferred where the entry provides none."
+        }
+      ]
+    },
+    {
+      "id": "muhammad-ibn-al-fadl-ibn-ubaydullah-rafi",
+      "names": [
+        {
+          "value": "محمد بن الفضل بن عبيد الله بن رافع بن خديج",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn al-Faḍl ibn ʿUbayd Allāh ibn Rāfiʿ ibn Khadīj",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Sixth class of the Medinan Successors, muhammad-ibn-al-fadl-ibn-ubaydullah-rafi",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section; no relationship is inferred where the entry provides none."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-al-hurayr",
+      "names": [
+        {
+          "value": "عبد الله بن الهرير بن عبد الرحمن بن رافع بن خديج",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn al-Hurayr ibn ʿAbd al-Raḥmān ibn Rāfiʿ ibn Khadīj",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Sixth class of the Medinan Successors, abdullah-ibn-al-hurayr",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section; no relationship is inferred where the entry provides none."
+        }
+      ]
+    },
+    {
+      "id": "muhammad-ibn-yahya-ibn-sahl-abi-hathma",
+      "names": [
+        {
+          "value": "محمد بن يحيى بن سهل بن أبي حثمة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn Yaḥyā ibn Sahl ibn Abī Ḥathma",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Sixth class of the Medinan Successors, muhammad-ibn-yahya-ibn-sahl-abi-hathma",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section; no relationship is inferred where the entry provides none."
         }
       ]
     }
@@ -20864,238 +21089,58 @@
       "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd."
     },
     {
-      "id": "ibnsad-malik-from-muhammad-uthman-amr",
-      "subjectId": "muhammad-ibn-abdullah-ibn-uthman-amr-kab",
-      "objectId": "malik-ibn-anas",
-      "relationType": "narrated_from",
+      "id": "ibnsad-written-hadith-abu-bakr-abi-sabra-to-ibn-jurayj",
+      "subjectId": "abu-bakr-ibn-abdullah-ibn-muhammad-abi-sabra",
+      "objectId": "abd-al-malik-ibn-abd-al-aziz-ibn-jurayj",
+      "relationType": "written_collection",
       "sourceId": "ibn-sad-tabaqat",
       "locator": {
         "volume": 5,
-        "section": "Sixth class of the Medinan Successors, entries 1383–1396",
+        "section": "Entry 1384: Abū Bakr ibn ʿAbd Allāh ibn Muḥammad ibn Abī Sabra",
         "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
       },
-      "arabicText": "وقد روى عنه مالك بن أنس ومحمد بن جعفر بن أبي كثير وابن أبي ذئب",
-      "translation": "Mālik ibn Anas narrated from Muḥammad ibn ʿAbd Allāh ibn ʿUthmān.",
+      "arabicText": "قال لي ابن جريج: اكتب لي أحاديث من أحاديثك جيادا. قال: فكتبت له ألف حديث. ودفعتها إليه. ما قرأها علي ولا قرأتها عليه ... يقول: حدثني أبو بكر بن عبد الله",
+      "translation": "Ibn Jurayj asked Abū Bakr ibn Abī Sabra to write down a thousand good hadith; he handed them over, but neither read them to the other. Ibn Jurayj later included them in his books with the wording 'Abū Bakr narrated to me'.",
       "wordingType": "direct",
       "status": "transcribed",
       "confidence": "high",
-      "reviewNotes": "Explicit narrator/student statement in Ibn Saʿd."
+      "reviewNotes": "This is written collection transmission, not proof of direct oral audition. It is a strong example of why transmission mode must be stored separately from the mere appearance of 'ḥaddathanī' in a later book."
     },
     {
-      "id": "ibnsad-muhammad-jafar-from-muhammad-uthman-amr",
-      "subjectId": "muhammad-ibn-abdullah-ibn-uthman-amr-kab",
-      "objectId": "muhammad-ibn-jafar-abi-kathir",
+      "id": "ibnsad-ibn-abi-najih-from-ibrahim-fadl",
+      "subjectId": "ibrahim-ibn-al-fadl-ibn-salman",
+      "objectId": "abdullah-ibn-abi-najih",
       "relationType": "narrated_from",
       "sourceId": "ibn-sad-tabaqat",
       "locator": {
         "volume": 5,
-        "section": "Sixth class of the Medinan Successors, entries 1383–1396",
+        "section": "Entries 1390–1391",
         "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
       },
-      "arabicText": "وقد روى عنه مالك بن أنس ومحمد بن جعفر بن أبي كثير وابن أبي ذئب",
-      "translation": "Muḥammad ibn Jaʿfar ibn Abī Kathīr narrated from Muḥammad ibn ʿAbd Allāh ibn ʿUthmān.",
+      "arabicText": "روي عنه ابن أبي نجيح وغيره",
+      "translation": "Ibn Abī Najīḥ narrated from Ibrāhīm ibn al-Faḍl.",
       "wordingType": "direct",
       "status": "transcribed",
       "confidence": "high",
-      "reviewNotes": "Explicit narrator/student statement in Ibn Saʿd."
+      "reviewNotes": "Explicit student statement in Ibn Saʿd."
     },
     {
-      "id": "ibnsad-ibn-abi-dhib-from-muhammad-uthman-amr",
-      "subjectId": "muhammad-ibn-abdullah-ibn-uthman-amr-kab",
-      "objectId": "muhammad-ibn-abd-al-rahman-ibn-abi-dhib",
+      "id": "ibnsad-ibn-abi-fudayk-from-ali-abi-ali",
+      "subjectId": "ali-ibn-abi-ali-ibn-utba",
+      "objectId": "ibn-abi-fudayk",
       "relationType": "narrated_from",
       "sourceId": "ibn-sad-tabaqat",
       "locator": {
         "volume": 5,
-        "section": "Sixth class of the Medinan Successors, entries 1383–1396",
+        "section": "Entries 1390–1391",
         "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
       },
-      "arabicText": "وقد روى عنه مالك بن أنس ومحمد بن جعفر بن أبي كثير وابن أبي ذئب",
-      "translation": "Ibn Abī Dhiʾb narrated from Muḥammad ibn ʿAbd Allāh ibn ʿUthmān.",
+      "arabicText": "وقد روي عنه محمد بن إسماعيل بن أبي فديك ومحمد بن عمر وغيرهما",
+      "translation": "Muḥammad ibn Ismāʿīl ibn Abī Fudayk narrated from ʿAlī ibn Abī ʿAlī.",
       "wordingType": "direct",
       "status": "transcribed",
       "confidence": "high",
-      "reviewNotes": "Explicit narrator/student statement in Ibn Saʿd."
-    },
-    {
-      "id": "ibnsad-abdurrahman-from-sad-ammar",
-      "subjectId": "sad-ibn-ammar-ibn-sad-abi-waqqas",
-      "objectId": "abdurrahman-ibn-sad-ammar",
-      "relationType": "narrated_from",
-      "sourceId": "ibn-sad-tabaqat",
-      "locator": {
-        "volume": 5,
-        "section": "Sixth class of the Medinan Successors, entries 1383–1396",
-        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
-      },
-      "arabicText": "يروي عن أبيه وروى عنه ابن أبي ذئب",
-      "translation": "ʿAbd al-Raḥmān ibn Saʿd narrated from his father, Saʿd ibn ʿAmmār.",
-      "wordingType": "direct",
-      "status": "transcribed",
-      "confidence": "high",
-      "reviewNotes": "Explicit narrator/student statement in Ibn Saʿd."
-    },
-    {
-      "id": "ibnsad-ibn-abi-dhib-from-abdurrahman-sad",
-      "subjectId": "abdurrahman-ibn-sad-ammar",
-      "objectId": "muhammad-ibn-abd-al-rahman-ibn-abi-dhib",
-      "relationType": "narrated_from",
-      "sourceId": "ibn-sad-tabaqat",
-      "locator": {
-        "volume": 5,
-        "section": "Sixth class of the Medinan Successors, entries 1383–1396",
-        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
-      },
-      "arabicText": "يروي عن أبيه وروى عنه ابن أبي ذئب",
-      "translation": "Ibn Abī Dhiʾb narrated from ʿAbd al-Raḥmān ibn Saʿd.",
-      "wordingType": "direct",
-      "status": "transcribed",
-      "confidence": "high",
-      "reviewNotes": "Explicit narrator/student statement in Ibn Saʿd."
-    },
-    {
-      "id": "ibnsad-ibn-ishaq-from-abdullah-suhayl",
-      "subjectId": "abdullah-ibn-amr-ibn-suhayl",
-      "objectId": "muhammad-ibn-ishaq",
-      "relationType": "narrated_from",
-      "sourceId": "ibn-sad-tabaqat",
-      "locator": {
-        "volume": 5,
-        "section": "Sixth class of the Medinan Successors, entries 1383–1396",
-        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
-      },
-      "arabicText": "وروى عنه محمد بن إسحاق",
-      "translation": "Muḥammad ibn Isḥāq narrated from ʿAbd Allāh ibn ʿAmr ibn Suhayl.",
-      "wordingType": "direct",
-      "status": "transcribed",
-      "confidence": "high",
-      "reviewNotes": "Explicit narrator/student statement in Ibn Saʿd."
-    },
-    {
-      "id": "ibnsad-ibn-abi-dhib-from-hakam-maslama",
-      "subjectId": "hakam-ibn-maslama",
-      "objectId": "muhammad-ibn-abd-al-rahman-ibn-abi-dhib",
-      "relationType": "narrated_from",
-      "sourceId": "ibn-sad-tabaqat",
-      "locator": {
-        "volume": 5,
-        "section": "Sixth class of the Medinan Successors, entries 1383–1396",
-        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
-      },
-      "arabicText": "وروى عنه ابن أبي ذئب",
-      "translation": "Ibn Abī Dhiʾb narrated from Ḥakam ibn Maslama.",
-      "wordingType": "direct",
-      "status": "transcribed",
-      "confidence": "high",
-      "reviewNotes": "Explicit narrator/student statement in Ibn Saʿd."
-    },
-    {
-      "id": "ibnsad-ibn-ishaq-from-yahya-malik",
-      "subjectId": "yahya-ibn-abdullah-ibn-malik-hisham",
-      "objectId": "muhammad-ibn-ishaq",
-      "relationType": "narrated_from",
-      "sourceId": "ibn-sad-tabaqat",
-      "locator": {
-        "volume": 5,
-        "section": "Sixth class of the Medinan Successors, entries 1383–1396",
-        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
-      },
-      "arabicText": "وروى عنه محمد بن إسحاق",
-      "translation": "Muḥammad ibn Isḥāq narrated from Yaḥyā ibn ʿAbd Allāh.",
-      "wordingType": "direct",
-      "status": "transcribed",
-      "confidence": "high",
-      "reviewNotes": "Explicit narrator/student statement in Ibn Saʿd."
-    },
-    {
-      "id": "ibnsad-amr-from-father",
-      "subjectId": "abdullah-ibn-amr-ibn-uthman",
-      "objectId": "amr-ibn-abdullah-ibn-amr-uthman",
-      "relationType": "narrated_from",
-      "sourceId": "ibn-sad-tabaqat",
-      "locator": {
-        "volume": 5,
-        "section": "Sixth class of the Medinan Successors, entries 1383–1396",
-        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
-      },
-      "arabicText": "يروي عن أبيه وروى عنه محمد بن إسحاق",
-      "translation": "ʿAmr ibn ʿAbd Allāh narrated from his father, ʿAbd Allāh ibn ʿAmr ibn ʿUthmān.",
-      "wordingType": "direct",
-      "status": "transcribed",
-      "confidence": "high",
-      "reviewNotes": "Explicit narrator/student statement in Ibn Saʿd."
-    },
-    {
-      "id": "ibnsad-ibn-ishaq-from-amr",
-      "subjectId": "amr-ibn-abdullah-ibn-amr-uthman",
-      "objectId": "muhammad-ibn-ishaq",
-      "relationType": "narrated_from",
-      "sourceId": "ibn-sad-tabaqat",
-      "locator": {
-        "volume": 5,
-        "section": "Sixth class of the Medinan Successors, entries 1383–1396",
-        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
-      },
-      "arabicText": "يروي عن أبيه وروى عنه محمد بن إسحاق",
-      "translation": "Muḥammad ibn Isḥāq narrated from ʿAmr ibn ʿAbd Allāh.",
-      "wordingType": "direct",
-      "status": "transcribed",
-      "confidence": "high",
-      "reviewNotes": "Explicit narrator/student statement in Ibn Saʿd."
-    },
-    {
-      "id": "ibnsad-ibn-ishaq-from-said-uthman",
-      "subjectId": "said-ibn-uthman-ibn-affan",
-      "objectId": "muhammad-ibn-ishaq",
-      "relationType": "narrated_from",
-      "sourceId": "ibn-sad-tabaqat",
-      "locator": {
-        "volume": 5,
-        "section": "Sixth class of the Medinan Successors, entries 1383–1396",
-        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
-      },
-      "arabicText": "وقد روى عنه ابن إسحاق",
-      "translation": "Muḥammad ibn Isḥāq narrated from Saʿīd ibn ʿUthmān.",
-      "wordingType": "direct",
-      "status": "transcribed",
-      "confidence": "high",
-      "reviewNotes": "Explicit narrator/student statement in Ibn Saʿd."
-    },
-    {
-      "id": "ibnsad-malik-from-muhammad-amr-uthman",
-      "subjectId": "muhammad-ibn-abdullah-ibn-amr-uthman",
-      "objectId": "malik-ibn-anas",
-      "relationType": "narrated_from",
-      "sourceId": "ibn-sad-tabaqat",
-      "locator": {
-        "volume": 5,
-        "section": "Sixth class of the Medinan Successors, entries 1383–1396",
-        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
-      },
-      "arabicText": "وقد روى عنه مالك بن أنس",
-      "translation": "Mālik ibn Anas narrated from Muḥammad ibn ʿAbd Allāh ibn ʿAmr ibn ʿUthmān.",
-      "wordingType": "direct",
-      "status": "transcribed",
-      "confidence": "high",
-      "reviewNotes": "Explicit narrator/student statement in Ibn Saʿd."
-    },
-    {
-      "id": "ibnsad-ibn-ishaq-from-abu-harith",
-      "subjectId": "abu-al-harith-muhammad-ibn-abdurrahman-sad",
-      "objectId": "muhammad-ibn-ishaq",
-      "relationType": "narrated_from",
-      "sourceId": "ibn-sad-tabaqat",
-      "locator": {
-        "volume": 5,
-        "section": "Sixth class of the Medinan Successors, entries 1383–1396",
-        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
-      },
-      "arabicText": "وقد روى عنه ابن إسحاق",
-      "translation": "Muḥammad ibn Isḥāq narrated from Abū al-Ḥārith Muḥammad ibn ʿAbd al-Raḥmān.",
-      "wordingType": "direct",
-      "status": "transcribed",
-      "confidence": "high",
-      "reviewNotes": "Explicit narrator/student statement in Ibn Saʿd."
+      "reviewNotes": "Explicit student statement in Ibn Saʿd."
     }
   ]
 }
