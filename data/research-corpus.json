@@ -5112,6 +5112,600 @@
           "notes": "Named in Ibn Saʿd's third-class Medinan section; exact identity and any homonyms should be checked against the parallel rijāl entries."
         }
       ]
+    },
+    {
+      "id": "ali-ibn-abdurrahman-al-muawi",
+      "names": [
+        {
+          "value": "علي بن عبد الرحمن المعاوي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAlī ibn ʿAbd al-Raḥmān al-Muʿāwī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 340,
+            "section": "Third class of the Medinan Successors, entry ali-ibn-abdurrahman-al-muawi",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; common-name and nisbah identities need cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "muhammad-ibn-kab-al-qurazi",
+      "names": [
+        {
+          "value": "محمد بن كعب القرظي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn Kaʿb al-Quraẓī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 340,
+            "section": "Third class of the Medinan Successors, entry muhammad-ibn-kab-al-qurazi",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; common-name and nisbah identities need cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "muhammad-ibn-abi-hamid-al-ansari",
+      "names": [
+        {
+          "value": "محمد بن أبي حميد الأنصاري",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn Abī Ḥumayd al-Anṣārī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 340,
+            "section": "Third class of the Medinan Successors, entry muhammad-ibn-abi-hamid-al-ansari",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; common-name and nisbah identities need cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-kharrash-al-kalbi",
+      "names": [
+        {
+          "value": "عبد الله بن خراش الكلبي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Kharrāsh al-Kalbī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 340,
+            "section": "Third class of the Medinan Successors, entry abdullah-ibn-kharrash-al-kalbi",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; common-name and nisbah identities need cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "bukayr-ibn-mismar",
+      "names": [
+        {
+          "value": "بكير بن مسمار",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Bukayr ibn Mismār",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 340,
+            "section": "Third class of the Medinan Successors, entry bukayr-ibn-mismar",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; common-name and nisbah identities need cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "musa-ibn-ubayda-al-rabadhi",
+      "names": [
+        {
+          "value": "موسى بن عبيدة الربذي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Mūsā ibn ʿUbayda al-Rabadhī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 340,
+            "section": "Third class of the Medinan Successors, entry musa-ibn-ubayda-al-rabadhi",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; common-name and nisbah identities need cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-dinar-ibn-mukram",
+      "names": [
+        {
+          "value": "عبد الله بن دينار بن مكرم الأسلمي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Dīnār ibn Mukram al-Aslamī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 341,
+            "section": "Third class of the Medinan Successors, entry abdullah-ibn-dinar-ibn-mukram",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; common-name and nisbah identities need cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "abu-salama-al-hadrami",
+      "names": [
+        {
+          "value": "أبو سلمة الحضرمي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Salama al-Ḥaḍramī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 341,
+            "section": "Third class of the Medinan Successors, entry abu-salama-al-hadrami",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; common-name and nisbah identities need cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "qarith-ibn-shayba",
+      "names": [
+        {
+          "value": "قارظ بن شيبة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Qāriẓ ibn Shayba",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 341,
+            "section": "Third class of the Medinan Successors, entry qarith-ibn-shayba",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; common-name and nisbah identities need cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "umar-ibn-shayba",
+      "names": [
+        {
+          "value": "عمر بن شيبة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUmar ibn Shayba",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 341,
+            "section": "Third class of the Medinan Successors, entry umar-ibn-shayba",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; common-name and nisbah identities need cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "muawiya-ibn-abdullah-ibn-badr",
+      "names": [
+        {
+          "value": "معاوية بن عبد الله بن بدر الجهني",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muʿāwiya ibn ʿAbd Allāh ibn Badr al-Juhanī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 341,
+            "section": "Third class of the Medinan Successors, entry muawiya-ibn-abdullah-ibn-badr",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; common-name and nisbah identities need cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "bajah-ibn-abdullah-ibn-badr",
+      "names": [
+        {
+          "value": "بعجة بن عبد الله بن بدر الجهني",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Baʿja ibn ʿAbd Allāh ibn Badr al-Juhanī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 341,
+            "section": "Third class of the Medinan Successors, entry bajah-ibn-abdullah-ibn-badr",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; common-name and nisbah identities need cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "muadh-ibn-abdullah-ibn-khubayb",
+      "names": [
+        {
+          "value": "معاذ بن عبد الله بن خبيب الجهني",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muʿādh ibn ʿAbd Allāh ibn Khubayb al-Juhanī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 341,
+            "section": "Third class of the Medinan Successors, entry muadh-ibn-abdullah-ibn-khubayb",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; common-name and nisbah identities need cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "ismail-ibn-abdurrahman-ibn-dhuayb",
+      "names": [
+        {
+          "value": "إسماعيل بن عبد الرحمن بن ذؤيب",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ismāʿīl ibn ʿAbd al-Raḥmān ibn Dhuʾayb",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 342,
+            "section": "Third class of the Medinan Successors, entry ismail-ibn-abdurrahman-ibn-dhuayb",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; common-name and nisbah identities need cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "muhammad-ibn-abdurrahman-ibn-dhuayb",
+      "names": [
+        {
+          "value": "محمد بن عبد الرحمن بن ذؤيب",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn ʿAbd al-Raḥmān ibn Dhuʾayb",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 342,
+            "section": "Third class of the Medinan Successors, entry muhammad-ibn-abdurrahman-ibn-dhuayb",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; common-name and nisbah identities need cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-abi-najih",
+      "names": [
+        {
+          "value": "عبد الله بن أبي نجيح",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Abī Najīḥ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 342,
+            "section": "Third class of the Medinan Successors, entry abdullah-ibn-abi-najih",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; common-name and nisbah identities need cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "said-ibn-khalid-al-qarithi",
+      "names": [
+        {
+          "value": "سعيد بن خالد القارظي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Saʿīd ibn Khālid al-Qāriẓī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 342,
+            "section": "Third class of the Medinan Successors, entry said-ibn-khalid-al-qarithi",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; common-name and nisbah identities need cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "muslim-ibn-jundub",
+      "names": [
+        {
+          "value": "مسلم بن جندب الهذلي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muslim ibn Jundub al-Hudhalī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 342,
+            "section": "Third class of the Medinan Successors, entry muslim-ibn-jundub",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; common-name and nisbah identities need cross-checking."
+        }
+      ]
     }
   ],
   "claims": [
@@ -8221,6 +8815,253 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "Explicit narrator relationship in Ibn Saʿd's third-class Medinan section."
+    },
+    {
+      "id": "ibnsad-zuhri-from-ali-abdurrahman",
+      "subjectId": "ali-ibn-abdurrahman-al-muawi",
+      "objectId": "al-zuhri",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 340,
+        "section": "Third class of the Medinan Successors",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+      },
+      "arabicText": "وقد روى الزهري عن علي بن عبد الرحمن المعاوي",
+      "translation": "Al-Zuhrī narrated from ʿAlī ibn ʿAbd al-Raḥmān al-Muʿāwī.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd. Some common-name identities remain provisional and require cross-checking."
+    },
+    {
+      "id": "ibnsad-muhammad-abi-hamid-from-qurazi",
+      "subjectId": "muhammad-ibn-kab-al-qurazi",
+      "objectId": "muhammad-ibn-abi-hamid-al-ansari",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 340,
+        "section": "Third class of the Medinan Successors",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+      },
+      "arabicText": "وقد لقيه محمد بن أبي حميد وسمع منه",
+      "translation": "Muḥammad ibn Abī Ḥumayd met Muḥammad ibn Kaʿb al-Quraẓī and heard from him.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd. Some common-name identities remain provisional and require cross-checking."
+    },
+    {
+      "id": "ibnsad-abu-hurayra-from-kharrash",
+      "subjectId": "abu-hurayra",
+      "objectId": "abdullah-ibn-kharrash-al-kalbi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 340,
+        "section": "Third class of the Medinan Successors",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+      },
+      "arabicText": "روى عن أبي هريرة وكعب",
+      "translation": "ʿAbd Allāh ibn Kharrāsh narrated from Abū Hurayra.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd. Some common-name identities remain provisional and require cross-checking."
+    },
+    {
+      "id": "ibnsad-kab-from-kharrash",
+      "subjectId": "kab-al-ahbar",
+      "objectId": "abdullah-ibn-kharrash-al-kalbi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 340,
+        "section": "Third class of the Medinan Successors",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+      },
+      "arabicText": "روى عن أبي هريرة وكعب",
+      "translation": "ʿAbd Allāh ibn Kharrāsh narrated from Kaʿb al-Aḥbār.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd. Some common-name identities remain provisional and require cross-checking."
+    },
+    {
+      "id": "ibnsad-kharrash-from-bukayr",
+      "subjectId": "abdullah-ibn-kharrash-al-kalbi",
+      "objectId": "bukayr-ibn-mismar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 340,
+        "section": "Third class of the Medinan Successors",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+      },
+      "arabicText": "روى عنه بكير بن مسمار وموسى بن عبيدة الربذي وغيرهما",
+      "translation": "Bukayr ibn Mismār narrated from ʿAbd Allāh ibn Kharrāsh.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd. Some common-name identities remain provisional and require cross-checking."
+    },
+    {
+      "id": "ibnsad-kharrash-from-musa",
+      "subjectId": "abdullah-ibn-kharrash-al-kalbi",
+      "objectId": "musa-ibn-ubayda-al-rabadhi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 340,
+        "section": "Third class of the Medinan Successors",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+      },
+      "arabicText": "روى عنه بكير بن مسمار وموسى بن عبيدة الربذي وغيرهما",
+      "translation": "Mūsā ibn ʿUbayda al-Rabadhī narrated from ʿAbd Allāh ibn Kharrāsh.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd. Some common-name identities remain provisional and require cross-checking."
+    },
+    {
+      "id": "ibnsad-muadh-from-ibn-abbas",
+      "subjectId": "abdullah-ibn-abbas",
+      "objectId": "muadh-ibn-abdullah-ibn-khubayb",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 341,
+        "section": "Third class of the Medinan Successors",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+      },
+      "arabicText": "لقي ابن عباس وروى عنه",
+      "translation": "Muʿādh ibn ʿAbd Allāh met and narrated from ʿAbd Allāh ibn ʿAbbās.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd. Some common-name identities remain provisional and require cross-checking."
+    },
+    {
+      "id": "ibnsad-ismail-from-ibn-umar",
+      "subjectId": "abdullah-ibn-umar",
+      "objectId": "ismail-ibn-abdurrahman-ibn-dhuayb",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 342,
+        "section": "Third class of the Medinan Successors",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+      },
+      "arabicText": "سمع من ابن عمر وروى عنه عبد الله بن أبي نجيح وسعيد بن خالد القارظي",
+      "translation": "Ismāʿīl ibn ʿAbd al-Raḥmān heard from ʿAbd Allāh ibn ʿUmar.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd. Some common-name identities remain provisional and require cross-checking."
+    },
+    {
+      "id": "ibnsad-abdullah-najih-from-ismail",
+      "subjectId": "ismail-ibn-abdurrahman-ibn-dhuayb",
+      "objectId": "abdullah-ibn-abi-najih",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 342,
+        "section": "Third class of the Medinan Successors",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+      },
+      "arabicText": "سمع من ابن عمر وروى عنه عبد الله بن أبي نجيح وسعيد بن خالد القارظي",
+      "translation": "ʿAbd Allāh ibn Abī Najīḥ narrated from Ismāʿīl ibn ʿAbd al-Raḥmān.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd. Some common-name identities remain provisional and require cross-checking."
+    },
+    {
+      "id": "ibnsad-said-khalid-from-ismail",
+      "subjectId": "ismail-ibn-abdurrahman-ibn-dhuayb",
+      "objectId": "said-ibn-khalid-al-qarithi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 342,
+        "section": "Third class of the Medinan Successors",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+      },
+      "arabicText": "سمع من ابن عمر وروى عنه عبد الله بن أبي نجيح وسعيد بن خالد القارظي",
+      "translation": "Saʿīd ibn Khālid al-Qāriẓī narrated from Ismāʿīl ibn ʿAbd al-Raḥmān.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd. Some common-name identities remain provisional and require cross-checking."
+    },
+    {
+      "id": "ibnsad-ismail-from-muhammad-brother",
+      "subjectId": "muhammad-ibn-abdurrahman-ibn-dhuayb",
+      "objectId": "ismail-ibn-abdurrahman-ibn-dhuayb",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 342,
+        "section": "Third class of the Medinan Successors",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+      },
+      "arabicText": "وأخوه محمد بن عبد الرحمن بن ذؤيب وقد روى عنه أيضا",
+      "translation": "Ismāʿīl ibn ʿAbd al-Raḥmān also narrated from his brother Muḥammad.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd. Some common-name identities remain provisional and require cross-checking."
+    },
+    {
+      "id": "ibnsad-muslim-from-ibn-umar",
+      "subjectId": "abdullah-ibn-umar",
+      "objectId": "muslim-ibn-jundub",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 342,
+        "section": "Third class of the Medinan Successors",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+      },
+      "arabicText": "وسمع من عبد الله بن عمر وأصحاب عمر وأسلم مولى عمر وغيره",
+      "translation": "Muslim ibn Jundub heard from ʿAbd Allāh ibn ʿUmar.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd. Some common-name identities remain provisional and require cross-checking."
+    },
+    {
+      "id": "ibnsad-muslim-from-aslam",
+      "subjectId": "aslam-mawla-umar",
+      "objectId": "muslim-ibn-jundub",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 342,
+        "section": "Third class of the Medinan Successors",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+      },
+      "arabicText": "وسمع من عبد الله بن عمر وأصحاب عمر وأسلم مولى عمر وغيره",
+      "translation": "Muslim ibn Jundub heard from Aslam, the freedman of ʿUmar.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd. Some common-name identities remain provisional and require cross-checking."
     }
   ]
 }
