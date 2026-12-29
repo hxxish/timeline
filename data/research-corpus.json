@@ -7883,6 +7883,140 @@
           "notes": "Individual entry in Ibn Saʿd's third-class Medinan section. Biographical details and any scholarly role should be checked against parallel sources."
         }
       ]
+    },
+    {
+      "id": "abdullah-ibn-wahb-ibn-zamaa",
+      "names": [
+        {
+          "value": "عبد الله بن وهب بن زمعة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Wahb ibn Zamʿa",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 326,
+            "section": "Third class of the Medinan Successors, entry abdullah-ibn-wahb-ibn-zamaa",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/633"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd. The source gives genealogy and biographical remarks; no teacher/student link is inferred where none is stated."
+        }
+      ]
+    },
+    {
+      "id": "ibad-ibn-abdullah-ibn-zubayr",
+      "names": [
+        {
+          "value": "عباد بن عبد الله بن الزبير",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbbād ibn ʿAbd Allāh ibn al-Zubayr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 327,
+            "section": "Third class of the Medinan Successors, entry ibad-ibn-abdullah-ibn-zubayr",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/633"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd. The source gives genealogy and biographical remarks; no teacher/student link is inferred where none is stated."
+        }
+      ],
+      "notes": "Ibn Saʿd describes him as trustworthy and prolific in hadith."
+    },
+    {
+      "id": "khubayb-ibn-abdullah-ibn-zubayr",
+      "names": [
+        {
+          "value": "خبيب بن عبد الله بن الزبير",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Khubayb ibn ʿAbd Allāh ibn al-Zubayr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 327,
+            "section": "Third class of the Medinan Successors, entry khubayb-ibn-abdullah-ibn-zubayr",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/633"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd. The source gives genealogy and biographical remarks; no teacher/student link is inferred where none is stated."
+        }
+      ],
+      "notes": "Ibn Saʿd describes him as learned. He was punished and died after the governor's order; preserve this historical report without turning it into a narrator judgement."
+    },
+    {
+      "id": "hamza-ibn-abdullah-ibn-zubayr",
+      "names": [
+        {
+          "value": "حمزة بن عبد الله بن الزبير",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ḥamza ibn ʿAbd Allāh ibn al-Zubayr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 327,
+            "section": "Third class of the Medinan Successors, entry hamza-ibn-abdullah-ibn-zubayr",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/633"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd. The source gives genealogy and biographical remarks; no teacher/student link is inferred where none is stated."
+        }
+      ]
     }
   ],
   "claims": [
