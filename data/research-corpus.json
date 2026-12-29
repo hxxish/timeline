@@ -2087,6 +2087,18 @@
           "status": "source_located",
           "wordingType": "not_transcribed",
           "notes": "Named in the continuation of the second class of Medinan Successors. Exact identity and role should be cross-checked against parallel biographies."
+        },
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 246,
+            "section": "Entry 985: Abū Jaʿfar Muḥammad ibn ʿAlī ibn al-Ḥusayn",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/1557"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Ibn Saʿd includes him in the third class of Medinan Successors; this is the same Abū Jaʿfar already recorded in the corpus."
         }
       ]
     },
@@ -3944,6 +3956,138 @@
           "status": "source_located",
           "wordingType": "not_transcribed",
           "notes": "Listed in Ibn Saʿd's third class of Medinan Successors; the individual biography should be cross-checked before treating the person as a verified scholar."
+        }
+      ]
+    },
+    {
+      "id": "salt-ibn-abdullah-ibn-nawfal",
+      "names": [
+        {
+          "value": "الصلت بن عبد الله بن نوفل",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Ṣalt ibn ʿAbd Allāh ibn Nawfal",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 243,
+            "section": "Third class of the Medinan Successors; salt-ibn-abdullah-ibn-nawfal",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/1557"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class section. Cross-check identity, scholarly activity and generation with parallel rijāl sources."
+        }
+      ]
+    },
+    {
+      "id": "muhammad-ibn-abdullah-ibn-nawfal",
+      "names": [
+        {
+          "value": "محمد بن عبد الله بن نوفل",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn ʿAbd Allāh ibn Nawfal",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 243,
+            "section": "Third class of the Medinan Successors; muhammad-ibn-abdullah-ibn-nawfal",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/1557"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class section. Cross-check identity, scholarly activity and generation with parallel rijāl sources."
+        }
+      ]
+    },
+    {
+      "id": "zayd-ibn-hasan-ibn-ali",
+      "names": [
+        {
+          "value": "زيد بن حسن بن علي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Zayd ibn Ḥasan ibn ʿAlī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 244,
+            "section": "Third class of the Medinan Successors; zayd-ibn-hasan-ibn-ali",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/1557"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class section. Cross-check identity, scholarly activity and generation with parallel rijāl sources."
+        }
+      ]
+    },
+    {
+      "id": "hasan-ibn-hasan-ibn-ali",
+      "names": [
+        {
+          "value": "حسن بن حسن بن علي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ḥasan ibn Ḥasan ibn ʿAlī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 244,
+            "section": "Third class of the Medinan Successors; hasan-ibn-hasan-ibn-ali",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/1557"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class section. Cross-check identity, scholarly activity and generation with parallel rijāl sources."
         }
       ]
     }
@@ -6591,6 +6735,25 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "Explicit narrator-source statement in Ibn Saʿd's third-class section. Preserve the source's exact direction."
+    },
+    {
+      "id": "ibnsad-zuhri-from-muhammad-ibn-abdullah-nawfal",
+      "subjectId": "muhammad-ibn-abdullah-ibn-nawfal",
+      "objectId": "al-zuhri",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 244,
+        "section": "Entry 982: Muḥammad ibn ʿAbd Allāh ibn Nawfal",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/1557"
+      },
+      "arabicText": "وقد روى الزهري عن محمد بن عبد الله بن نوفل",
+      "translation": "Al-Zuhrī narrated from Muḥammad ibn ʿAbd Allāh ibn Nawfal.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator direction in Ibn Saʿd."
     }
   ]
 }
