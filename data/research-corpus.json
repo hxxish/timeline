@@ -6,7 +6,7 @@
     "atba_al_tabii"
   ],
   "status": "source_extraction_in_progress",
-  "note": "Extraction has reached the continuation of Ibn Saʿd's second class of Medinan Successors. Explicit learning encounters and narrator links are distinguished; group-based first-person plural evidence is marked medium confidence rather than converted into certainty.",
+  "note": "Ibn Saʿd's first class of Medinan Successors has now yielded the extensive ʿAṭāʾ ibn Yasār and Sulaymān ibn Yasār teacher lists. These lists are transcribed from the individual biographies, not inferred from the class heading. Date variants are preserved separately.",
   "sources": [
     {
       "id": "ibn-sad-tabaqat",
@@ -2236,6 +2236,463 @@
           "notes": "Named in Ibn Saʿd's entries on printed page 134; individual name and role should be compared with the cited parallel rijāl references."
         }
       ]
+    },
+    {
+      "id": "ata-ibn-yasar",
+      "names": [
+        {
+          "value": "عطاء بن يسار",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAṭāʾ ibn Yasār",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 132,
+            "section": "Entry 718 (ʿAṭāʾ ibn Yasār) or 719 (Sulaymān ibn Yasār)",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in a teacher/source list. Individual identity and generation classification should be checked in the cited biographical sources."
+        }
+      ],
+      "death": [
+        {
+          "value": 103,
+          "calendar": "AH",
+          "precision": "reported",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": 94,
+          "calendar": "AH",
+          "precision": "reported",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ]
+    },
+    {
+      "id": "sulayman-ibn-yasar",
+      "names": [
+        {
+          "value": "سليمان بن يسار",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Sulaymān ibn Yasār",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 132,
+            "section": "Entry 718 (ʿAṭāʾ ibn Yasār) or 719 (Sulaymān ibn Yasār)",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in a teacher/source list. Individual identity and generation classification should be checked in the cited biographical sources."
+        }
+      ],
+      "death": [
+        {
+          "value": 107,
+          "calendar": "AH",
+          "precision": "reported",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": 103,
+          "calendar": "AH",
+          "precision": "reported",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-yasar",
+      "names": [
+        {
+          "value": "عبد الله بن يسار",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Yasār",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 132,
+            "section": "Entry 718 (ʿAṭāʾ ibn Yasār) or 719 (Sulaymān ibn Yasār)",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in a teacher/source list. Individual identity and generation classification should be checked in the cited biographical sources."
+        }
+      ]
+    },
+    {
+      "id": "abd-al-malik-ibn-yasar",
+      "names": [
+        {
+          "value": "عبد الملك بن يسار",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Malik ibn Yasār",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 132,
+            "section": "Entry 718 (ʿAṭāʾ ibn Yasār) or 719 (Sulaymān ibn Yasār)",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in a teacher/source list. Individual identity and generation classification should be checked in the cited biographical sources."
+        }
+      ]
+    },
+    {
+      "id": "ubayy-ibn-kab",
+      "names": [
+        {
+          "value": "أبي بن كعب",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ubayy ibn Kaʿb",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 132,
+            "section": "Entry 718 (ʿAṭāʾ ibn Yasār) or 719 (Sulaymān ibn Yasār)",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in a teacher/source list. Individual identity and generation classification should be checked in the cited biographical sources."
+        }
+      ]
+    },
+    {
+      "id": "khawwat-ibn-jubayr",
+      "names": [
+        {
+          "value": "خوات بن جبير",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Khawwāt ibn Jubayr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 132,
+            "section": "Entry 718 (ʿAṭāʾ ibn Yasār) or 719 (Sulaymān ibn Yasār)",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in a teacher/source list. Individual identity and generation classification should be checked in the cited biographical sources."
+        }
+      ]
+    },
+    {
+      "id": "abu-rafi",
+      "names": [
+        {
+          "value": "أبو رافع",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Rāfiʿ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 132,
+            "section": "Entry 718 (ʿAṭāʾ ibn Yasār) or 719 (Sulaymān ibn Yasār)",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in a teacher/source list. Individual identity and generation classification should be checked in the cited biographical sources."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-salam",
+      "names": [
+        {
+          "value": "عبد الله بن سلام",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Salām",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 132,
+            "section": "Entry 718 (ʿAṭāʾ ibn Yasār) or 719 (Sulaymān ibn Yasār)",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in a teacher/source list. Individual identity and generation classification should be checked in the cited biographical sources."
+        }
+      ]
+    },
+    {
+      "id": "zayd-ibn-khalid-al-juhani",
+      "names": [
+        {
+          "value": "زيد بن خالد الجهني",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Zayd ibn Khālid al-Juhanī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 132,
+            "section": "Entry 718 (ʿAṭāʾ ibn Yasār) or 719 (Sulaymān ibn Yasār)",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in a teacher/source list. Individual identity and generation classification should be checked in the cited biographical sources."
+        }
+      ]
+    },
+    {
+      "id": "abu-malik-al-ashjai",
+      "names": [
+        {
+          "value": "أبو مالك الأشجعي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Mālik al-Ashjaʿī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 132,
+            "section": "Entry 718 (ʿAṭāʾ ibn Yasār) or 719 (Sulaymān ibn Yasār)",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in a teacher/source list. Individual identity and generation classification should be checked in the cited biographical sources."
+        }
+      ]
+    },
+    {
+      "id": "kab-al-ahbar",
+      "names": [
+        {
+          "value": "كعب الأحبار",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Kaʿb al-Aḥbār",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 132,
+            "section": "Entry 718 (ʿAṭāʾ ibn Yasār) or 719 (Sulaymān ibn Yasār)",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in a teacher/source list. Individual identity and generation classification should be checked in the cited biographical sources."
+        }
+      ]
+    },
+    {
+      "id": "abu-abdullah-al-sunabihi",
+      "names": [
+        {
+          "value": "أبو عبد الله الصنابحي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū ʿAbd Allāh al-Ṣunābiḥī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 132,
+            "section": "Entry 718 (ʿAṭāʾ ibn Yasār) or 719 (Sulaymān ibn Yasār)",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in a teacher/source list. Individual identity and generation classification should be checked in the cited biographical sources."
+        }
+      ]
+    },
+    {
+      "id": "ubaydullah-ibn-al-abbas",
+      "names": [
+        {
+          "value": "عبيد الله بن العباس",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUbayd Allāh ibn al-ʿAbbās",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 132,
+            "section": "Entry 718 (ʿAṭāʾ ibn Yasār) or 719 (Sulaymān ibn Yasār)",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in a teacher/source list. Individual identity and generation classification should be checked in the cited biographical sources."
+        }
+      ]
     }
   ],
   "claims": [
@@ -3458,6 +3915,519 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "Ibn Saʿd explicitly lists Abū Wāqid. A later rijāl compilation (al-Kalābādhī, al-Hidāya wa-l-Irshād) also lists Abū Wāqid among his sources; exact edition/page still to be added. Identity clarified as mawla of Umm Hāniʾ, also attributed to ʿAqīl."
+    },
+    {
+      "id": "ibnsad-ata-from-ubayy-ibn-kab",
+      "subjectId": "ubayy-ibn-kab",
+      "objectId": "ata-ibn-yasar",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 132,
+        "section": "Entry 718: ʿAṭāʾ ibn Yasār",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وسمع عطاء بن يسار من أبي بن كعب وعبد الله بن مسعود وخوات بن جبير وأبي أيوب الأنصاري وأبي واقد الليثي وأبي رافع وعبد الله بن سلام وزيد بن خالد الجهني وأبي هريرة وأبي سعيد الخدري وابن عمر وعائشة وميمونة وأبي مالك الأشجعي وعبد الله بن عباس وكعب الأحبار وأبي عبد الله الصنابحي",
+      "translation": "Ibn Saʿd states that ʿAṭāʾ ibn Yasār heard from أبي بن كعب.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+    },
+    {
+      "id": "ibnsad-ata-from-abdullah-ibn-masud",
+      "subjectId": "abdullah-ibn-masud",
+      "objectId": "ata-ibn-yasar",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 132,
+        "section": "Entry 718: ʿAṭāʾ ibn Yasār",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وسمع عطاء بن يسار من أبي بن كعب وعبد الله بن مسعود وخوات بن جبير وأبي أيوب الأنصاري وأبي واقد الليثي وأبي رافع وعبد الله بن سلام وزيد بن خالد الجهني وأبي هريرة وأبي سعيد الخدري وابن عمر وعائشة وميمونة وأبي مالك الأشجعي وعبد الله بن عباس وكعب الأحبار وأبي عبد الله الصنابحي",
+      "translation": "Ibn Saʿd states that ʿAṭāʾ ibn Yasār heard from عبد الله بن مسعود.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+    },
+    {
+      "id": "ibnsad-ata-from-khawwat-ibn-jubayr",
+      "subjectId": "khawwat-ibn-jubayr",
+      "objectId": "ata-ibn-yasar",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 132,
+        "section": "Entry 718: ʿAṭāʾ ibn Yasār",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وسمع عطاء بن يسار من أبي بن كعب وعبد الله بن مسعود وخوات بن جبير وأبي أيوب الأنصاري وأبي واقد الليثي وأبي رافع وعبد الله بن سلام وزيد بن خالد الجهني وأبي هريرة وأبي سعيد الخدري وابن عمر وعائشة وميمونة وأبي مالك الأشجعي وعبد الله بن عباس وكعب الأحبار وأبي عبد الله الصنابحي",
+      "translation": "Ibn Saʿd states that ʿAṭāʾ ibn Yasār heard from خوات بن جبير.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+    },
+    {
+      "id": "ibnsad-ata-from-abu-ayyub-al-ansari",
+      "subjectId": "abu-ayyub-al-ansari",
+      "objectId": "ata-ibn-yasar",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 132,
+        "section": "Entry 718: ʿAṭāʾ ibn Yasār",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وسمع عطاء بن يسار من أبي بن كعب وعبد الله بن مسعود وخوات بن جبير وأبي أيوب الأنصاري وأبي واقد الليثي وأبي رافع وعبد الله بن سلام وزيد بن خالد الجهني وأبي هريرة وأبي سعيد الخدري وابن عمر وعائشة وميمونة وأبي مالك الأشجعي وعبد الله بن عباس وكعب الأحبار وأبي عبد الله الصنابحي",
+      "translation": "Ibn Saʿd states that ʿAṭāʾ ibn Yasār heard from أبو أيوب الأنصاري.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+    },
+    {
+      "id": "ibnsad-ata-from-abu-waqid-al-laythi",
+      "subjectId": "abu-waqid-al-laythi",
+      "objectId": "ata-ibn-yasar",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 132,
+        "section": "Entry 718: ʿAṭāʾ ibn Yasār",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وسمع عطاء بن يسار من أبي بن كعب وعبد الله بن مسعود وخوات بن جبير وأبي أيوب الأنصاري وأبي واقد الليثي وأبي رافع وعبد الله بن سلام وزيد بن خالد الجهني وأبي هريرة وأبي سعيد الخدري وابن عمر وعائشة وميمونة وأبي مالك الأشجعي وعبد الله بن عباس وكعب الأحبار وأبي عبد الله الصنابحي",
+      "translation": "Ibn Saʿd states that ʿAṭāʾ ibn Yasār heard from أبو واقد الليثي.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+    },
+    {
+      "id": "ibnsad-ata-from-abu-rafi",
+      "subjectId": "abu-rafi",
+      "objectId": "ata-ibn-yasar",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 132,
+        "section": "Entry 718: ʿAṭāʾ ibn Yasār",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وسمع عطاء بن يسار من أبي بن كعب وعبد الله بن مسعود وخوات بن جبير وأبي أيوب الأنصاري وأبي واقد الليثي وأبي رافع وعبد الله بن سلام وزيد بن خالد الجهني وأبي هريرة وأبي سعيد الخدري وابن عمر وعائشة وميمونة وأبي مالك الأشجعي وعبد الله بن عباس وكعب الأحبار وأبي عبد الله الصنابحي",
+      "translation": "Ibn Saʿd states that ʿAṭāʾ ibn Yasār heard from أبو رافع.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+    },
+    {
+      "id": "ibnsad-ata-from-abdullah-ibn-salam",
+      "subjectId": "abdullah-ibn-salam",
+      "objectId": "ata-ibn-yasar",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 132,
+        "section": "Entry 718: ʿAṭāʾ ibn Yasār",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وسمع عطاء بن يسار من أبي بن كعب وعبد الله بن مسعود وخوات بن جبير وأبي أيوب الأنصاري وأبي واقد الليثي وأبي رافع وعبد الله بن سلام وزيد بن خالد الجهني وأبي هريرة وأبي سعيد الخدري وابن عمر وعائشة وميمونة وأبي مالك الأشجعي وعبد الله بن عباس وكعب الأحبار وأبي عبد الله الصنابحي",
+      "translation": "Ibn Saʿd states that ʿAṭāʾ ibn Yasār heard from عبد الله بن سلام.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+    },
+    {
+      "id": "ibnsad-ata-from-zayd-ibn-khalid-al-juhani",
+      "subjectId": "zayd-ibn-khalid-al-juhani",
+      "objectId": "ata-ibn-yasar",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 132,
+        "section": "Entry 718: ʿAṭāʾ ibn Yasār",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وسمع عطاء بن يسار من أبي بن كعب وعبد الله بن مسعود وخوات بن جبير وأبي أيوب الأنصاري وأبي واقد الليثي وأبي رافع وعبد الله بن سلام وزيد بن خالد الجهني وأبي هريرة وأبي سعيد الخدري وابن عمر وعائشة وميمونة وأبي مالك الأشجعي وعبد الله بن عباس وكعب الأحبار وأبي عبد الله الصنابحي",
+      "translation": "Ibn Saʿd states that ʿAṭāʾ ibn Yasār heard from زيد بن خالد الجهني.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+    },
+    {
+      "id": "ibnsad-ata-from-abu-hurayra",
+      "subjectId": "abu-hurayra",
+      "objectId": "ata-ibn-yasar",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 132,
+        "section": "Entry 718: ʿAṭāʾ ibn Yasār",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وسمع عطاء بن يسار من أبي بن كعب وعبد الله بن مسعود وخوات بن جبير وأبي أيوب الأنصاري وأبي واقد الليثي وأبي رافع وعبد الله بن سلام وزيد بن خالد الجهني وأبي هريرة وأبي سعيد الخدري وابن عمر وعائشة وميمونة وأبي مالك الأشجعي وعبد الله بن عباس وكعب الأحبار وأبي عبد الله الصنابحي",
+      "translation": "Ibn Saʿd states that ʿAṭāʾ ibn Yasār heard from أبو هريرة.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+    },
+    {
+      "id": "ibnsad-ata-from-abu-said-al-khudri",
+      "subjectId": "abu-said-al-khudri",
+      "objectId": "ata-ibn-yasar",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 132,
+        "section": "Entry 718: ʿAṭāʾ ibn Yasār",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وسمع عطاء بن يسار من أبي بن كعب وعبد الله بن مسعود وخوات بن جبير وأبي أيوب الأنصاري وأبي واقد الليثي وأبي رافع وعبد الله بن سلام وزيد بن خالد الجهني وأبي هريرة وأبي سعيد الخدري وابن عمر وعائشة وميمونة وأبي مالك الأشجعي وعبد الله بن عباس وكعب الأحبار وأبي عبد الله الصنابحي",
+      "translation": "Ibn Saʿd states that ʿAṭāʾ ibn Yasār heard from أبو سعيد الخدري.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+    },
+    {
+      "id": "ibnsad-ata-from-abdullah-ibn-umar",
+      "subjectId": "abdullah-ibn-umar",
+      "objectId": "ata-ibn-yasar",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 132,
+        "section": "Entry 718: ʿAṭāʾ ibn Yasār",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وسمع عطاء بن يسار من أبي بن كعب وعبد الله بن مسعود وخوات بن جبير وأبي أيوب الأنصاري وأبي واقد الليثي وأبي رافع وعبد الله بن سلام وزيد بن خالد الجهني وأبي هريرة وأبي سعيد الخدري وابن عمر وعائشة وميمونة وأبي مالك الأشجعي وعبد الله بن عباس وكعب الأحبار وأبي عبد الله الصنابحي",
+      "translation": "Ibn Saʿd states that ʿAṭāʾ ibn Yasār heard from ابن عمر.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+    },
+    {
+      "id": "ibnsad-ata-from-aisha-bint-abi-bakr",
+      "subjectId": "aisha-bint-abi-bakr",
+      "objectId": "ata-ibn-yasar",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 132,
+        "section": "Entry 718: ʿAṭāʾ ibn Yasār",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وسمع عطاء بن يسار من أبي بن كعب وعبد الله بن مسعود وخوات بن جبير وأبي أيوب الأنصاري وأبي واقد الليثي وأبي رافع وعبد الله بن سلام وزيد بن خالد الجهني وأبي هريرة وأبي سعيد الخدري وابن عمر وعائشة وميمونة وأبي مالك الأشجعي وعبد الله بن عباس وكعب الأحبار وأبي عبد الله الصنابحي",
+      "translation": "Ibn Saʿd states that ʿAṭāʾ ibn Yasār heard from عائشة.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+    },
+    {
+      "id": "ibnsad-ata-from-maymuna-bint-al-harith",
+      "subjectId": "maymuna-bint-al-harith",
+      "objectId": "ata-ibn-yasar",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 132,
+        "section": "Entry 718: ʿAṭāʾ ibn Yasār",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وسمع عطاء بن يسار من أبي بن كعب وعبد الله بن مسعود وخوات بن جبير وأبي أيوب الأنصاري وأبي واقد الليثي وأبي رافع وعبد الله بن سلام وزيد بن خالد الجهني وأبي هريرة وأبي سعيد الخدري وابن عمر وعائشة وميمونة وأبي مالك الأشجعي وعبد الله بن عباس وكعب الأحبار وأبي عبد الله الصنابحي",
+      "translation": "Ibn Saʿd states that ʿAṭāʾ ibn Yasār heard from ميمونة.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+    },
+    {
+      "id": "ibnsad-ata-from-abu-malik-al-ashjai",
+      "subjectId": "abu-malik-al-ashjai",
+      "objectId": "ata-ibn-yasar",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 132,
+        "section": "Entry 718: ʿAṭāʾ ibn Yasār",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وسمع عطاء بن يسار من أبي بن كعب وعبد الله بن مسعود وخوات بن جبير وأبي أيوب الأنصاري وأبي واقد الليثي وأبي رافع وعبد الله بن سلام وزيد بن خالد الجهني وأبي هريرة وأبي سعيد الخدري وابن عمر وعائشة وميمونة وأبي مالك الأشجعي وعبد الله بن عباس وكعب الأحبار وأبي عبد الله الصنابحي",
+      "translation": "Ibn Saʿd states that ʿAṭāʾ ibn Yasār heard from أبو مالك الأشجعي.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+    },
+    {
+      "id": "ibnsad-ata-from-abdullah-ibn-abbas",
+      "subjectId": "abdullah-ibn-abbas",
+      "objectId": "ata-ibn-yasar",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 132,
+        "section": "Entry 718: ʿAṭāʾ ibn Yasār",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وسمع عطاء بن يسار من أبي بن كعب وعبد الله بن مسعود وخوات بن جبير وأبي أيوب الأنصاري وأبي واقد الليثي وأبي رافع وعبد الله بن سلام وزيد بن خالد الجهني وأبي هريرة وأبي سعيد الخدري وابن عمر وعائشة وميمونة وأبي مالك الأشجعي وعبد الله بن عباس وكعب الأحبار وأبي عبد الله الصنابحي",
+      "translation": "Ibn Saʿd states that ʿAṭāʾ ibn Yasār heard from عبد الله بن عباس.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+    },
+    {
+      "id": "ibnsad-ata-from-kab-al-ahbar",
+      "subjectId": "kab-al-ahbar",
+      "objectId": "ata-ibn-yasar",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 132,
+        "section": "Entry 718: ʿAṭāʾ ibn Yasār",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وسمع عطاء بن يسار من أبي بن كعب وعبد الله بن مسعود وخوات بن جبير وأبي أيوب الأنصاري وأبي واقد الليثي وأبي رافع وعبد الله بن سلام وزيد بن خالد الجهني وأبي هريرة وأبي سعيد الخدري وابن عمر وعائشة وميمونة وأبي مالك الأشجعي وعبد الله بن عباس وكعب الأحبار وأبي عبد الله الصنابحي",
+      "translation": "Ibn Saʿd states that ʿAṭāʾ ibn Yasār heard from كعب الأحبار.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+    },
+    {
+      "id": "ibnsad-ata-from-abu-abdullah-al-sunabihi",
+      "subjectId": "abu-abdullah-al-sunabihi",
+      "objectId": "ata-ibn-yasar",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 132,
+        "section": "Entry 718: ʿAṭāʾ ibn Yasār",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وسمع عطاء بن يسار من أبي بن كعب وعبد الله بن مسعود وخوات بن جبير وأبي أيوب الأنصاري وأبي واقد الليثي وأبي رافع وعبد الله بن سلام وزيد بن خالد الجهني وأبي هريرة وأبي سعيد الخدري وابن عمر وعائشة وميمونة وأبي مالك الأشجعي وعبد الله بن عباس وكعب الأحبار وأبي عبد الله الصنابحي",
+      "translation": "Ibn Saʿd states that ʿAṭāʾ ibn Yasār heard from أبو عبد الله الصنابحي.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+    },
+    {
+      "id": "ibnsad-sulayman-from-zayd-ibn-thabit",
+      "subjectId": "zayd-ibn-thabit",
+      "objectId": "sulayman-ibn-yasar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 133,
+        "section": "Entry 719: Sulaymān ibn Yasār",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وقد روى سليمان عن زيد بن ثابت وأبي واقد الليثي وأبي هريرة وابن عمر وعبيد الله وعبد الله ابني العباس وعائشة وأم سلمة وميمونة وعروة بن الزبير",
+      "translation": "Ibn Saʿd states that Sulaymān ibn Yasār narrated from زيد بن ثابت.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+    },
+    {
+      "id": "ibnsad-sulayman-from-abu-waqid-al-laythi",
+      "subjectId": "abu-waqid-al-laythi",
+      "objectId": "sulayman-ibn-yasar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 133,
+        "section": "Entry 719: Sulaymān ibn Yasār",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وقد روى سليمان عن زيد بن ثابت وأبي واقد الليثي وأبي هريرة وابن عمر وعبيد الله وعبد الله ابني العباس وعائشة وأم سلمة وميمونة وعروة بن الزبير",
+      "translation": "Ibn Saʿd states that Sulaymān ibn Yasār narrated from أبو واقد الليثي.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+    },
+    {
+      "id": "ibnsad-sulayman-from-abu-hurayra",
+      "subjectId": "abu-hurayra",
+      "objectId": "sulayman-ibn-yasar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 133,
+        "section": "Entry 719: Sulaymān ibn Yasār",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وقد روى سليمان عن زيد بن ثابت وأبي واقد الليثي وأبي هريرة وابن عمر وعبيد الله وعبد الله ابني العباس وعائشة وأم سلمة وميمونة وعروة بن الزبير",
+      "translation": "Ibn Saʿd states that Sulaymān ibn Yasār narrated from أبو هريرة.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+    },
+    {
+      "id": "ibnsad-sulayman-from-abdullah-ibn-umar",
+      "subjectId": "abdullah-ibn-umar",
+      "objectId": "sulayman-ibn-yasar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 133,
+        "section": "Entry 719: Sulaymān ibn Yasār",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وقد روى سليمان عن زيد بن ثابت وأبي واقد الليثي وأبي هريرة وابن عمر وعبيد الله وعبد الله ابني العباس وعائشة وأم سلمة وميمونة وعروة بن الزبير",
+      "translation": "Ibn Saʿd states that Sulaymān ibn Yasār narrated from ابن عمر.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+    },
+    {
+      "id": "ibnsad-sulayman-from-ubaydullah-ibn-al-abbas",
+      "subjectId": "ubaydullah-ibn-al-abbas",
+      "objectId": "sulayman-ibn-yasar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 133,
+        "section": "Entry 719: Sulaymān ibn Yasār",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وقد روى سليمان عن زيد بن ثابت وأبي واقد الليثي وأبي هريرة وابن عمر وعبيد الله وعبد الله ابني العباس وعائشة وأم سلمة وميمونة وعروة بن الزبير",
+      "translation": "Ibn Saʿd states that Sulaymān ibn Yasār narrated from عبيد الله بن العباس.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+    },
+    {
+      "id": "ibnsad-sulayman-from-abdullah-ibn-abbas",
+      "subjectId": "abdullah-ibn-abbas",
+      "objectId": "sulayman-ibn-yasar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 133,
+        "section": "Entry 719: Sulaymān ibn Yasār",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وقد روى سليمان عن زيد بن ثابت وأبي واقد الليثي وأبي هريرة وابن عمر وعبيد الله وعبد الله ابني العباس وعائشة وأم سلمة وميمونة وعروة بن الزبير",
+      "translation": "Ibn Saʿd states that Sulaymān ibn Yasār narrated from عبد الله بن العباس.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+    },
+    {
+      "id": "ibnsad-sulayman-from-aisha-bint-abi-bakr",
+      "subjectId": "aisha-bint-abi-bakr",
+      "objectId": "sulayman-ibn-yasar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 133,
+        "section": "Entry 719: Sulaymān ibn Yasār",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وقد روى سليمان عن زيد بن ثابت وأبي واقد الليثي وأبي هريرة وابن عمر وعبيد الله وعبد الله ابني العباس وعائشة وأم سلمة وميمونة وعروة بن الزبير",
+      "translation": "Ibn Saʿd states that Sulaymān ibn Yasār narrated from عائشة.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+    },
+    {
+      "id": "ibnsad-sulayman-from-umm-salama",
+      "subjectId": "umm-salama",
+      "objectId": "sulayman-ibn-yasar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 133,
+        "section": "Entry 719: Sulaymān ibn Yasār",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وقد روى سليمان عن زيد بن ثابت وأبي واقد الليثي وأبي هريرة وابن عمر وعبيد الله وعبد الله ابني العباس وعائشة وأم سلمة وميمونة وعروة بن الزبير",
+      "translation": "Ibn Saʿd states that Sulaymān ibn Yasār narrated from أم سلمة.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+    },
+    {
+      "id": "ibnsad-sulayman-from-maymuna-bint-al-harith",
+      "subjectId": "maymuna-bint-al-harith",
+      "objectId": "sulayman-ibn-yasar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 133,
+        "section": "Entry 719: Sulaymān ibn Yasār",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وقد روى سليمان عن زيد بن ثابت وأبي واقد الليثي وأبي هريرة وابن عمر وعبيد الله وعبد الله ابني العباس وعائشة وأم سلمة وميمونة وعروة بن الزبير",
+      "translation": "Ibn Saʿd states that Sulaymān ibn Yasār narrated from ميمونة.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+    },
+    {
+      "id": "ibnsad-sulayman-from-urwa-ibn-al-zubayr",
+      "subjectId": "urwa-ibn-al-zubayr",
+      "objectId": "sulayman-ibn-yasar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 133,
+        "section": "Entry 719: Sulaymān ibn Yasār",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وقد روى سليمان عن زيد بن ثابت وأبي واقد الليثي وأبي هريرة وابن عمر وعبيد الله وعبد الله ابني العباس وعائشة وأم سلمة وميمونة وعروة بن الزبير",
+      "translation": "Ibn Saʿd states that Sulaymān ibn Yasār narrated from عروة بن الزبير.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
     }
   ]
 }
