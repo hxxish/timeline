@@ -41,9 +41,6 @@ header h1{font-size:1.55rem;line-height:1.15}
 header>p{font-size:12px;margin:2px 0 5px}
 .toolbar{margin:5px 0 0;display:flex;align-items:center;gap:10px}
 .toolbar #q{min-width:210px}
-.zoom-tools{display:flex;align-items:center;gap:6px;margin-left:auto}
-.zoom-tools input[type=range]{width:150px;accent-color:var(--t);padding:0}
-.zoom-tools output{min-width:42px;text-align:right;font-size:12px;color:var(--mute)}
 #layout{height:calc(100dvh - 112px);min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,390px);gap:0}
 #sc{height:100%;max-height:none;min-width:0;overflow:auto;border:0;border-right:1px solid var(--line);background:var(--card);overscroll-behavior:contain;cursor:grab}
 #sc:active{cursor:grabbing}
@@ -52,13 +49,14 @@ header>p{font-size:12px;margin:2px 0 5px}
 #side>section{padding:12px 16px}
 #net{border-bottom:1px solid var(--line)}
 #net .row{align-items:center}
+.map-zoom{display:flex;gap:4px;margin-left:auto}
+.map-zoom button{padding:4px 9px;font-size:12px}
 #map{max-width:none;width:100%;min-height:240px;margin:8px auto}
 #books h2{margin-bottom:8px}
 #books .row{padding:4px 0;border-bottom:1px solid color-mix(in srgb,var(--line) 60%,transparent)}
 #books button{font-size:13px}
 @media(max-width:900px){
  #layout{grid-template-columns:minmax(0,1fr) 320px}
- .zoom-tools input[type=range]{width:100px}
 }
 @media(max-width:680px){
  body{height:auto;min-height:100dvh;overflow:auto}
@@ -67,7 +65,6 @@ header>p{font-size:12px;margin:2px 0 5px}
  #sc{height:58dvh;min-height:360px;border-right:0;border-bottom:1px solid var(--line)}
  #side{height:auto;max-height:48dvh}
  .toolbar{flex-wrap:wrap}
- .zoom-tools{margin-left:0}
  #map{min-height:190px}
 }
 </style>
@@ -76,7 +73,7 @@ header>p{font-size:12px;margin:2px 0 5px}
 <header>
 <h1>The Living Timeline</h1>
 <p>Solid line: found in a named source online, awaiting a scholar’s review. Dashed line: not yet checked. Dates and placements are unchecked.</p>
-<div class="row toolbar"><input id="q" list="names" placeholder="Search a scholar" aria-label="Search a scholar"><datalist id="names"></datalist><button id="only" aria-pressed="false">Sourced links only</button><div class="zoom-tools"><button id="out" aria-label="Zoom out">−</button><input id="zoom" type="range" min="0.45" max="2.8" step="0.05" value="1.25" aria-label="Timeline zoom"><button id="in" aria-label="Zoom in">+</button><button id="fit" title="Reset zoom">Fit</button><output id="zoom-value">125%</output></div></div>
+<div class="row toolbar"><input id="q" list="names" placeholder="Search a scholar" aria-label="Search a scholar"><datalist id="names"></datalist><button id="only" aria-pressed="false">Sourced links only</button><div class="zoom-tools"><button id="out" aria-label="Zoom out">−</button><button id="in" aria-label="Zoom in">+</button></div></div>
 </header>
 <main id="layout"><div class="scroll" id="sc"><svg id="tl" role="group" aria-label="Timeline by region and death year"></svg></div><aside id="side"><section id="net" aria-live="polite"></section><section id="books"></section></aside></main>
 <script>
@@ -252,7 +249,7 @@ const P=D.split('\n').map(l=>{const[id,n,ar,d,t]=l.split('|');return{id,n,ar,d:+
 const B=[['al-Muwatta’','malik',['al-Tamhid','abdbarr']],['Sahih al-Bukhari','bukhari',['Fath al-Bari','hajar']],['Sahih Muslim','muslim',['al-Minhaj','nawawi']],['al-‘Aqidah al-Tahawiyyah','tahawi',['Sharh','ibnabiizz']],['Bulugh al-Maram','hajar',['Subul al-Salam','sanani']]];
 const by=Object.fromEntries(P.map(p=>[p.id,p])),$=id=>document.getElementById(id);
 const LANES=['Madinah','Makkah and Yemen','Iraq','Syria','Egypt','East','West and India'];
-let z=1.25,cur='abbas',trail=[],only=false,bio=false;
+let z=1.25,nz=1,cur='abbas',trail=[],only=false,bio=false;
 const ok=(t,s)=>!!E[t+'>'+s];
 const teach=id=>by[id].t.filter(t=>!only||ok(t,id)).map(i=>by[i]);
 const studs=id=>P.filter(p=>p.t.includes(id)&&(!only||ok(id,p.id)));
@@ -282,14 +279,13 @@ function network(){
   St.forEach((p,i)=>{const[y,g]=node(p,i,St.length,240,'start','--s');nodes+=g;lines+=path(194,cy,234,y,'--s',ok(cur,p.id),.5+i*.06)});
   const ev=[...T.map(p=>[p,c]),...St.map(p=>[c,p])].filter(([a,b])=>ok(a.id,b.id)).map(([a,b])=>{const k=E[a.id+'>'+b.id],[src,q,u]=S[k];return `<div class="ev"><b>${a.n} to ${b.n}</b><br><span class="ar" lang="ar" dir="rtl">${Q[a.id+'>'+b.id]||q}</span><br><a href="${u}" target="_blank" rel="noopener">${src}</a></div>`}).join('');
   const works=B.flatMap(([w,a,[k,ka]])=>a===cur?[w]:ka===cur?[k]:[]);
-  $('net').innerHTML=`<div class="row">${trail.length?'<button id="back">Back</button>':''}<h2>${c.n}</h2><span class="ar" lang="ar" dir="rtl">${c.ar}</span><button id="prof" aria-pressed="${bio}">Profile</button></div>
+  $('net').innerHTML=`<div class="row">${trail.length?'<button id="back">Back</button>':''}<h2>${c.n}</h2><span class="ar" lang="ar" dir="rtl">${c.ar}</span><button id="prof" aria-pressed="${bio}">Profile</button><span class="map-zoom"><button id="map-out" aria-label="Zoom map out">−</button><button id="map-in" aria-label="Zoom map in">+</button><button id="map-reset" aria-label="Reset map zoom">Reset</button></span></div>
   ${bio?`<p>Died about ${c.d} AH. Placed under ${reg[cur]}. Works here: ${works.join(', ')||'none'}. Biography not written yet.</p>`:''}
   <p>Teachers on the left, students on the right.</p>
-  <svg id="map" viewBox="0 0 360 ${H}" role="group" aria-label="Teachers and students of ${c.n}">${lines}<circle cx="180" cy="${cy}" r="14" fill="var(--ink)" data-p="${cur}"/>${nodes}<text x="180" y="${cy+32}" text-anchor="middle" style="font-weight:700">${c.n}</text></svg>
+  <svg id="map" viewBox="${(360-360/nz)/2} ${(H-H/nz)/2} ${360/nz} ${H/nz}" role="group" aria-label="Teachers and students of ${c.n}">${lines}<circle cx="180" cy="${cy}" r="14" fill="var(--ink)" data-p="${cur}"/>${nodes}<text x="180" y="${cy+32}" text-anchor="middle" style="font-weight:700">${c.n}</text></svg>
   <h3>Sources for these links</h3>${ev||'<p>No sourced link for this scholar yet.</p>'}`;
 }
-function syncZoom(){ $('zoom').value=z; $('zoom-value').textContent=Math.round(z*100)+'%'; }
-function draw(move=true){timeline();network();syncZoom();if(move){const s=$('sc'),p=by[cur];s.scrollTo({left:p.x-s.clientWidth/2,top:p.y-s.clientHeight/2,behavior:'smooth'})}}
+function draw(move=true){timeline();network();if(move){const s=$('sc'),p=by[cur];s.scrollTo({left:p.x-s.clientWidth/2,top:p.y-s.clientHeight/2,behavior:'smooth'})}}
 function pick(id){if(id===cur){bio=!bio;network();return}trail.push(cur);cur=id;bio=false;draw()}
 $('books').innerHTML='<h2>Books and commentaries</h2>'+B.map(([w,a,[c,ca]])=>`<div class="row"><button data-p="${a}">${w}</button><span>explained by</span><button data-p="${ca}">${c}, ${by[ca].n}</button></div>`).join('');
 $('names').innerHTML=P.map(p=>`<option value="${p.n}">${p.ar}</option>`).join('');
@@ -301,12 +297,13 @@ document.addEventListener('click',e=>{const n=e.target.closest('[data-p]');
   else if(e.target.id==='only'){only=!only;e.target.setAttribute('aria-pressed',only);draw(false)}
   else if(e.target.id==='in'){z=Math.min(2.8,z*1.2);draw(false)}
   else if(e.target.id==='out'){z=Math.max(.45,z/1.2);draw(false)}
-  else if(e.target.id==='fit'){z=1.25;draw(false)}});
+  else if(e.target.id==='map-in'){nz=Math.min(3.5,nz*1.2);network()}
+  else if(e.target.id==='map-out'){nz=Math.max(1,nz/1.2);network()}
+  else if(e.target.id==='map-reset'){nz=1;network()}});
 document.addEventListener('keydown',e=>{const g=e.target.closest('g[data-p]');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(g.dataset.p)}});
 
-// Map-style zoom: slider, wheel around cursor, and native drag/trackpad scrolling.
-$('zoom').addEventListener('input',e=>{const old=z;z=+e.target.value;const s=$('sc'),cx=s.scrollLeft+s.clientWidth/2,cy=s.scrollTop+s.clientHeight/2;timeline();network();syncZoom();s.scrollLeft=cx*(z/old)-s.clientWidth/2;s.scrollTop=cy*(z/old)-s.clientHeight/2});
-$('sc').addEventListener('wheel',e=>{if(e.ctrlKey||e.metaKey||Math.abs(e.deltaY)>Math.abs(e.deltaX)){e.preventDefault();const s=$('sc'),rect=s.getBoundingClientRect(),px=e.clientX-rect.left,py=e.clientY-rect.top,old=z;z=Math.max(.45,Math.min(2.8,z*(e.deltaY<0?1.08:1/1.08)));timeline();network();syncZoom();s.scrollLeft=(s.scrollLeft+px)*(z/old)-px;s.scrollTop=(s.scrollTop+py)*(z/old)-py}},{passive:false});
+// Timeline scale remains controlled only by its original + / − buttons.
+// The separate map controls magnify the teacher/student viewBox without changing its layout size.
 draw();
 </script>
 </body>
