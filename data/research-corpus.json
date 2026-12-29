@@ -1832,6 +1832,105 @@
           "notes": "Named in Ibn Saʿd's second class of the Medinan Successors. Individual identity should be checked against the cross-references printed with the entry."
         }
       ]
+    },
+    {
+      "id": "jubayr-ibn-mutim",
+      "names": [
+        {
+          "value": "جبير بن مطعم",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-abi-hatim-jarh"
+        },
+        {
+          "value": "Jubayr ibn Muṭʿim",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-abi-hatim-jarh"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 8,
+            "page": 451,
+            "section": "Ibn Abi Hatim's entry for Nafi ibn Jubayr",
+            "digitalUrl": "https://dhadproject.org/books/ibn-abi-hatim-razi-jarh-wa-tadil/258"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named as a source in the entry for Nafi ibn Jubayr. Generation/identity needs separate verification."
+        }
+      ]
+    },
+    {
+      "id": "uthman-ibn-abi-al-as",
+      "names": [
+        {
+          "value": "عثمان بن أبي العاص",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-abi-hatim-jarh"
+        },
+        {
+          "value": "ʿUthmān ibn Abī al-ʿĀṣ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-abi-hatim-jarh"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 8,
+            "page": 451,
+            "section": "Ibn Abi Hatim's entry for Nafi ibn Jubayr",
+            "digitalUrl": "https://dhadproject.org/books/ibn-abi-hatim-razi-jarh-wa-tadil/258"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named as a source in the entry for Nafi ibn Jubayr. Generation/identity needs separate verification."
+        }
+      ]
+    },
+    {
+      "id": "bishr-ibn-suhaym",
+      "names": [
+        {
+          "value": "بشر بن سحيم",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-abi-hatim-jarh"
+        },
+        {
+          "value": "Bishr ibn Suhaym",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-abi-hatim-jarh"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "evidence": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 8,
+            "page": 451,
+            "section": "Ibn Abi Hatim's entry for Nafi ibn Jubayr",
+            "digitalUrl": "https://dhadproject.org/books/ibn-abi-hatim-razi-jarh-wa-tadil/258"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named as a source in the entry for Nafi ibn Jubayr. Generation/identity needs separate verification."
+        }
+      ]
     }
   ],
   "claims": [
@@ -2602,7 +2701,22 @@
       "wordingType": "direct",
       "status": "transcribed",
       "confidence": "high",
-      "reviewNotes": "Direct statement in Ibn Saʿd. Relationship is recorded in the direction stated by the Arabic wording. Independent cross-check remains pending."
+      "reviewNotes": "Direct statement in Ibn Saʿd. Relationship is recorded in the direction stated by the Arabic wording. Independent cross-check remains pending.",
+      "corroborations": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 3,
+            "page": 212,
+            "section": "Entry 930: Ḥamza ibn ʿAbd Allāh ibn ʿUmar",
+            "digitalUrl": "https://babelmadina.com/livre/s_jarh/841"
+          },
+          "arabicText": "حمزة بن عبد الله بن عمر بن الخطاب يكنى أبا عمارة روى عن أبيه روى عنه الزهري وأخوه عبد الله والحارث بن عبد الرحمن وصفوان بن سليم وعبيد الله ابن أبي جعفر",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "Ibn Abī Ḥātim independently confirms that al-Zuhrī narrated from Ḥamza."
+        }
+      ]
     },
     {
       "id": "ibnsad-nafi-from-abu-hurayra",
@@ -2621,7 +2735,22 @@
       "wordingType": "direct",
       "status": "transcribed",
       "confidence": "high",
-      "reviewNotes": "Direct statement in Ibn Saʿd. Relationship is recorded in the direction stated by the Arabic wording. Independent cross-check remains pending."
+      "reviewNotes": "Direct statement in Ibn Saʿd. Relationship is recorded in the direction stated by the Arabic wording. Independent cross-check remains pending.",
+      "corroborations": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 8,
+            "page": 451,
+            "section": "Entry 2069: Nāfiʿ ibn Jubayr",
+            "digitalUrl": "https://dhadproject.org/books/ibn-abi-hatim-razi-jarh-wa-tadil/258"
+          },
+          "arabicText": "روى عن أبيه وبشر بن سحيم وعثمان بن أبي العاص وأبي هريرة وابن عباس",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "Ibn Abī Ḥātim independently lists Abū Hurayra among Nāfiʿ's sources."
+        }
+      ]
     },
     {
       "id": "ibnsad-abu-bakr-from-abu-masud",
@@ -2716,7 +2845,117 @@
       "wordingType": "direct",
       "status": "transcribed",
       "confidence": "high",
-      "reviewNotes": "Direct statement in Ibn Saʿd. Relationship is recorded in the direction stated by the Arabic wording. Independent cross-check remains pending."
+      "reviewNotes": "Direct statement in Ibn Saʿd. Relationship is recorded in the direction stated by the Arabic wording. Independent cross-check remains pending.",
+      "corroborations": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 8,
+            "page": 225,
+            "section": "Entry 1011: al-Mughīra ibn ʿAbd al-Raḥmān",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/2170/p/3332"
+          },
+          "arabicText": "روى عن أبيه روى عنه مالك بن أنس ومحمد بن إسحاق",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "This confirms the same transmitter's identity and his narration from his father, but does not independently confirm the Abān al-Maghāzī link."
+        }
+      ]
+    },
+    {
+      "id": "ibnabi-hatim-nafi-from-father",
+      "subjectId": "jubayr-ibn-mutim",
+      "objectId": "nafi-ibn-jubayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 451,
+        "section": "Entry 2069: Nāfiʿ ibn Jubayr",
+        "digitalUrl": "https://dhadproject.org/books/ibn-abi-hatim-razi-jarh-wa-tadil/258"
+      },
+      "arabicText": "روى عن أبيه وبشر بن سحيم وعثمان بن أبي العاص وأبي هريرة وابن عباس",
+      "translation": "Ibn Abī Ḥātim lists Nafiʿ as narrating from his father, Jubayr ibn Muṭʿim.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct wording in Ibn Abī Ḥātim. This is an independent rijāl cross-check of the earlier Ibn Saʿd extraction or an additional relationship found in the later source."
+    },
+    {
+      "id": "ibnabi-hatim-nafi-from-bishr",
+      "subjectId": "bishr-ibn-suhaym",
+      "objectId": "nafi-ibn-jubayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 451,
+        "section": "Entry 2069: Nāfiʿ ibn Jubayr",
+        "digitalUrl": "https://dhadproject.org/books/ibn-abi-hatim-razi-jarh-wa-tadil/258"
+      },
+      "arabicText": "روى عن أبيه وبشر بن سحيم وعثمان بن أبي العاص وأبي هريرة وابن عباس",
+      "translation": "Ibn Abī Ḥātim lists Nafiʿ as narrating from Bishr ibn Suhaym.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct wording in Ibn Abī Ḥātim. This is an independent rijāl cross-check of the earlier Ibn Saʿd extraction or an additional relationship found in the later source."
+    },
+    {
+      "id": "ibnabi-hatim-nafi-from-uthman-ibn-abi-al-as",
+      "subjectId": "uthman-ibn-abi-al-as",
+      "objectId": "nafi-ibn-jubayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 451,
+        "section": "Entry 2069: Nāfiʿ ibn Jubayr",
+        "digitalUrl": "https://dhadproject.org/books/ibn-abi-hatim-razi-jarh-wa-tadil/258"
+      },
+      "arabicText": "روى عن أبيه وبشر بن سحيم وعثمان بن أبي العاص وأبي هريرة وابن عباس",
+      "translation": "Ibn Abī Ḥātim lists Nafiʿ as narrating from ʿUthmān ibn Abī al-ʿĀṣ.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct wording in Ibn Abī Ḥātim. This is an independent rijāl cross-check of the earlier Ibn Saʿd extraction or an additional relationship found in the later source."
+    },
+    {
+      "id": "ibnabi-hatim-nafi-from-ibn-abbas",
+      "subjectId": "abdullah-ibn-abbas",
+      "objectId": "nafi-ibn-jubayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 451,
+        "section": "Entry 2069: Nāfiʿ ibn Jubayr",
+        "digitalUrl": "https://dhadproject.org/books/ibn-abi-hatim-razi-jarh-wa-tadil/258"
+      },
+      "arabicText": "روى عن أبيه وبشر بن سحيم وعثمان بن أبي العاص وأبي هريرة وابن عباس",
+      "translation": "Ibn Abī Ḥātim lists Nafiʿ as narrating from ʿAbd Allāh ibn ʿAbbās.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct wording in Ibn Abī Ḥātim. This is an independent rijāl cross-check of the earlier Ibn Saʿd extraction or an additional relationship found in the later source."
+    },
+    {
+      "id": "ibnabi-hatim-mughira-from-father",
+      "subjectId": "abdurrahman-ibn-al-harith-ibn-hisham",
+      "objectId": "mughira-ibn-abdurrahman",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 225,
+        "section": "Entry 1011: al-Mughira ibn ʿAbd al-Raḥmān",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/2170/p/3332"
+      },
+      "arabicText": "مغيرة بن عبد الرحمن بن الحارث بن هشام ... روى عن أبيه",
+      "translation": "Ibn Abī Ḥātim states that al-Mughīra ibn ʿAbd al-Raḥmān narrated from his father.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct wording in Ibn Abī Ḥātim. This is an independent rijāl cross-check of the earlier Ibn Saʿd extraction or an additional relationship found in the later source."
     }
   ]
 }
