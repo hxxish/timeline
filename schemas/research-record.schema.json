@@ -378,6 +378,53 @@
         },
         "reviewedBy": {
           "type": "string"
+        },
+        "corroborations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "sourceId",
+              "locator",
+              "status"
+            ],
+            "properties": {
+              "sourceId": {
+                "type": "string"
+              },
+              "locator": {
+                "$ref": "#/$defs/locator"
+              },
+              "arabicText": {
+                "type": "string"
+              },
+              "translation": {
+                "type": "string"
+              },
+              "wordingType": {
+                "enum": [
+                  "direct",
+                  "quoted_by_later_author",
+                  "paraphrase",
+                  "not_transcribed"
+                ]
+              },
+              "status": {
+                "enum": [
+                  "unreviewed",
+                  "source_located",
+                  "transcribed",
+                  "cross_checked",
+                  "reviewed",
+                  "disputed",
+                  "rejected"
+                ]
+              },
+              "notes": {
+                "type": "string"
+              }
+            }
+          }
         }
       }
     },
