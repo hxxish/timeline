@@ -15769,6 +15769,798 @@
           "notes": "Individual entry or explicitly named relative in Ibn Saʿd's Meccan section. Arabic transcription and independent corroboration remain pending."
         }
       ]
+    },
+    {
+      "id": "abdullah-ibn-khalid-asid",
+      "names": [
+        {
+          "value": "عبد الله بن خالد بن أسيد بن أبي العيص بن أمية بن عبد شمس بن عبد مناف",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Khālid ibn Asīd",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "23–24",
+            "section": "Second class of the people of Mecca; Entry 1545",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan second-class section. Full identity, Arabic transcription, and independent corroboration remain pending where noted."
+        }
+      ]
+    },
+    {
+      "id": "abdurrahman-ibn-abdullah-ibn-sabit",
+      "names": [
+        {
+          "value": "عبد الرحمن بن عبد الله بن عبد الرحمن بن سابط بن أبي حميضة بن عمرو بن أهيب بن حذافة بن جمح",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Raḥmān ibn ʿAbd Allāh ibn ʿAbd al-Raḥmān ibn Sābiṭ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "24",
+            "section": "Second class of the people of Mecca; Entry 1546",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan second-class section. Full identity, Arabic transcription, and independent corroboration remain pending where noted."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-ubaydullah-abi-mulayka",
+      "names": [
+        {
+          "value": "عبد الله بن عبيد الله بن عبد الله بن أبي مليكة بن عبد الله بن جدعان",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn ʿUbayd Allāh ibn ʿAbd Allāh ibn Abī Mulayka",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "24",
+            "section": "Second class of the people of Mecca; Entry 1547; identity requires comparison with the well-known Ibn Abī Mulayka",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan second-class section. Full identity, Arabic transcription, and independent corroboration remain pending where noted."
+        }
+      ]
+    },
+    {
+      "id": "abu-bakr-ibn-ubaydullah-abi-mulayka",
+      "names": [
+        {
+          "value": "أبو بكر بن عبيد الله بن عبد الله بن أبي مليكة بن عبد الله بن جدعان",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Bakr ibn ʿUbayd Allāh ibn ʿAbd Allāh ibn Abī Mulayka",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "25",
+            "section": "Second class of the people of Mecca; Entry 1548",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan second-class section. Full identity, Arabic transcription, and independent corroboration remain pending where noted."
+        }
+      ]
+    },
+    {
+      "id": "abu-zayd-father-ubaydullah",
+      "names": [
+        {
+          "value": "أبو زيد",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Zayd, father of ʿUbayd Allāh ibn Abī Zayd",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "25",
+            "section": "Second class of the people of Mecca; Entry 1549; personal name not supplied",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan second-class section. Full identity, Arabic transcription, and independent corroboration remain pending where noted."
+        }
+      ]
+    },
+    {
+      "id": "abu-najih-yasar",
+      "names": [
+        {
+          "value": "أبو نجيح (يسار)",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Najīḥ, named Yasār",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "25",
+            "section": "Second class of the people of Mecca; Entry 1550",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan second-class section. Full identity, Arabic transcription, and independent corroboration remain pending where noted."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-ubayd-ibn-umayr",
+      "names": [
+        {
+          "value": "عبد الله بن عبيد بن عمير بن قتادة الليثي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn ʿUbayd ibn ʿUmayr al-Laythī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "25",
+            "section": "Second class of the people of Mecca; Entry 1551",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan second-class section. Full identity, Arabic transcription, and independent corroboration remain pending where noted."
+        }
+      ]
+    },
+    {
+      "id": "amr-ibn-abdullah-safwan",
+      "names": [
+        {
+          "value": "عمرو بن عبد الله بن صفوان بن أمية بن خلف بن وهب بن حذافة بن جمح",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAmr ibn ʿAbd Allāh ibn Ṣafwān",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "25",
+            "section": "Second class of the people of Mecca; Entry 1552",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan second-class section. Full identity, Arabic transcription, and independent corroboration remain pending where noted."
+        }
+      ]
+    },
+    {
+      "id": "safwan-ibn-abdullah-umayya",
+      "names": [
+        {
+          "value": "صفوان بن عبد الله بن صفوان بن أمية بن خلف بن وهب بن حذافة بن جمح",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ṣafwān ibn ʿAbd Allāh ibn Ṣafwān",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "25–26",
+            "section": "Second class of the people of Mecca; Entry 1553",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan second-class section. Full identity, Arabic transcription, and independent corroboration remain pending where noted."
+        }
+      ]
+    },
+    {
+      "id": "yahya-ibn-hakim-safwan",
+      "names": [
+        {
+          "value": "يحيى بن حكيم بن صفوان بن أمية بن خلف",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Yaḥyā ibn Ḥakīm ibn Ṣafwān",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "26",
+            "section": "Second class of the people of Mecca; Entry 1554",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan second-class section. Full identity, Arabic transcription, and independent corroboration remain pending where noted."
+        }
+      ]
+    },
+    {
+      "id": "ikrima-ibn-khalid",
+      "names": [
+        {
+          "value": "عكرمة بن خالد بن العاص بن هشام بن المغيرة بن عبد الله بن عمر بن مخزوم",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿIkrima ibn Khālid ibn al-ʿĀṣ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "26",
+            "section": "Second class of the people of Mecca; Entry 1555",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan second-class section. Full identity, Arabic transcription, and independent corroboration remain pending where noted."
+        }
+      ]
+    },
+    {
+      "id": "muhammad-ibn-abbad",
+      "names": [
+        {
+          "value": "محمد بن عباد بن جعفر بن رفاعة بن أمية بن عابد بن عبد الله بن عمر بن مخزوم",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn ʿAbbād ibn Jaʿfar",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "26",
+            "section": "Second class of the people of Mecca; Entry 1556",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan second-class section. Full identity, Arabic transcription, and independent corroboration remain pending where noted."
+        }
+      ]
+    },
+    {
+      "id": "hisham-ibn-yahya",
+      "names": [
+        {
+          "value": "هشام بن يحيى بن هشام بن العاص بن هشام بن المغيرة بن عبد الله بن عمر بن مخزوم",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Hishām ibn Yaḥyā ibn Hishām",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "26",
+            "section": "Second class of the people of Mecca; Entry 1557",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan second-class section. Full identity, Arabic transcription, and independent corroboration remain pending where noted."
+        }
+      ]
+    },
+    {
+      "id": "musafih-ibn-abdullah",
+      "names": [
+        {
+          "value": "مسافع بن عبد الله بن شيبة بن عثمان بن أبي طلحة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Musāfiʿ ibn ʿAbd Allāh (the elder)",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "26",
+            "section": "Second class of the people of Mecca; Entry 1558",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan second-class section. Full identity, Arabic transcription, and independent corroboration remain pending where noted."
+        }
+      ]
+    },
+    {
+      "id": "abd-al-hamid-ibn-jubayr",
+      "names": [
+        {
+          "value": "عبد الحميد بن جبير بن شيبة بن عثمان بن أبي طلحة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Ḥamīd ibn Jubayr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "27",
+            "section": "Second class of the people of Mecca; Entry 1559",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan second-class section. Full identity, Arabic transcription, and independent corroboration remain pending where noted."
+        }
+      ]
+    },
+    {
+      "id": "abdurrahman-ibn-tariq",
+      "names": [
+        {
+          "value": "عبد الرحمن بن طارق بن علقمة بن غنم بن خالد بن عريج بن جذيمة بن سعد بن عوف بن الحارث بن عبد مناة بن كنانة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Raḥmān ibn Ṭāriq",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "27",
+            "section": "Second class of the people of Mecca; Entry 1560",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan second-class section. Full identity, Arabic transcription, and independent corroboration remain pending where noted."
+        }
+      ]
+    },
+    {
+      "id": "nafi-ibn-sarjis",
+      "names": [
+        {
+          "value": "نافع بن سرجس",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Nāfiʿ ibn Sarjis",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "27",
+            "section": "Second class of the people of Mecca; Entry 1561",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan second-class section. Full identity, Arabic transcription, and independent corroboration remain pending where noted."
+        }
+      ]
+    },
+    {
+      "id": "muslim-ibn-yannaq",
+      "names": [
+        {
+          "value": "مسلم بن يناق",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muslim ibn Yannāq",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "27",
+            "section": "Second class of the people of Mecca; Entry 1562",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan second-class section. Full identity, Arabic transcription, and independent corroboration remain pending where noted."
+        }
+      ]
+    },
+    {
+      "id": "iyas-ibn-khalifa",
+      "names": [
+        {
+          "value": "إياس بن خليفة البكري",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Iyās ibn Khalīfa al-Bakrī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "27",
+            "section": "Second class of the people of Mecca; Entry 1563",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan second-class section. Full identity, Arabic transcription, and independent corroboration remain pending where noted."
+        }
+      ]
+    },
+    {
+      "id": "abdurrahman-ibn-mutim-abu-minhal",
+      "names": [
+        {
+          "value": "عبد الرحمن بن مطعم",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Raḥmān ibn Muṭʿim (Abū al-Minhāl)",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "27",
+            "section": "Second class of the people of Mecca; Entry 1564",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan second-class section. Full identity, Arabic transcription, and independent corroboration remain pending where noted."
+        }
+      ]
+    },
+    {
+      "id": "misda-abu-yahya-al-araj",
+      "names": [
+        {
+          "value": "مصدع",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Miṣdaʿ (Abū Yaḥyā al-Aʿraj)",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "27",
+            "section": "Second class of the people of Mecca; Entry 1565",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan second-class section. Full identity, Arabic transcription, and independent corroboration remain pending where noted."
+        }
+      ]
+    },
+    {
+      "id": "saib-ibn-farrukh",
+      "names": [
+        {
+          "value": "السائب بن فروخ",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Sāʾib ibn Farrūkh (Abū al-ʿAbbās, the poet)",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "27",
+            "section": "Second class of the people of Mecca; Entry 1566",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan second-class section. Full identity, Arabic transcription, and independent corroboration remain pending where noted."
+        }
+      ]
+    },
+    {
+      "id": "ata-ibn-mina",
+      "names": [
+        {
+          "value": "عطاء بن مينا",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAṭāʾ ibn Mīnā",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "27",
+            "section": "Second class of the people of Mecca; Entry 1567",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan second-class section. Full identity, Arabic transcription, and independent corroboration remain pending where noted."
+        }
+      ]
+    },
+    {
+      "id": "ubaydullah-ibn-abi-zayd",
+      "names": [
+        {
+          "value": "عبيد الله بن أبي زيد",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUbayd Allāh ibn Abī Zayd",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "25",
+            "section": "Second class of the people of Mecca; Named as the son of Abū Zayd in entry 1549",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan second-class section. Full identity, Arabic transcription, and independent corroboration remain pending where noted."
+        }
+      ]
     }
   ],
   "claims": [
@@ -23621,6 +24413,114 @@
       "status": "source_located",
       "confidence": "high",
       "reviewNotes": "Explicit transmission chain in Ibn Saʿd's entry for ʿAṭāʾ; do not infer that every report in the entry represents a continuous student relationship. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-abu-bakr-siddiq-from-abu-bakr-ubaydullah",
+      "subjectId": "abu-bakr-al-siddiq",
+      "objectId": "abu-bakr-ibn-ubaydullah-abi-mulayka",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "25",
+        "section": "Second class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "Abū Bakr ibn ʿUbayd Allāh is said to have narrated from Abū Bakr.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "medium",
+      "reviewNotes": "The source says simply 'from Abū Bakr'; identifying this as Abū Bakr al-Ṣiddīq is plausible in context but requires checking the Arabic edition and parallel rijāl sources. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-abu-zayd-to-ubaydullah-son",
+      "subjectId": "abu-zayd-father-ubaydullah",
+      "objectId": "ubaydullah-ibn-abi-zayd",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "25",
+        "section": "Second class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "The son of Abū Zayd, identified as ʿUbayd Allāh ibn Abī Zayd, narrated from him.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "The entry explicitly states that his son narrated from him. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-amr-ibn-dinar-from-amr-abdullah",
+      "subjectId": "amr-ibn-abdullah-safwan",
+      "objectId": "amr-ibn-dinar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "25",
+        "section": "Second class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "ʿAmr ibn Dīnār narrated from ʿAmr ibn ʿAbd Allāh ibn Ṣafwān.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit student list in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-zuhri-from-amr-abdullah",
+      "subjectId": "amr-ibn-abdullah-safwan",
+      "objectId": "al-zuhri",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "25",
+        "section": "Second class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "Al-Zuhrī narrated from ʿAmr ibn ʿAbd Allāh ibn Ṣafwān.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit student list in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-zuhri-from-safwan-abdullah",
+      "subjectId": "safwan-ibn-abdullah-umayya",
+      "objectId": "al-zuhri",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "25–26",
+        "section": "Second class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "Al-Zuhrī narrated from Ṣafwān ibn ʿAbd Allāh.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit statement in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-ibn-jurayj-from-abd-al-hamid-jubayr",
+      "subjectId": "abd-al-hamid-ibn-jubayr",
+      "objectId": "abd-al-malik-ibn-abd-al-aziz-ibn-jurayj",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "27",
+        "section": "Second class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "Ibn Jurayj narrated from ʿAbd al-Ḥamīd ibn Jubayr.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit student list in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
     }
   ]
 }
