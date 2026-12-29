@@ -88,3 +88,60 @@ button:focus-visible,input:focus-visible{outline:2px solid #6f91ad;outline-offse
 .details-bottom{margin-top:auto;padding-top:12px;font-size:8px;line-height:1.5;color:#9aa4aa;border-top:1px solid #edf0f2}
 @media(max-width:900px){.workspace{grid-template-columns:minmax(0,1fr) 270px;padding:10px;gap:10px}.topbar{padding:0 15px}.brand,.top-tools{min-width:190px}.search{width:175px}.legend{gap:9px;font-size:8px}}
 @media(max-width:650px){.topbar{height:66px;flex-basis:66px;padding:0 10px}.brand{min-width:0}.brand-mark{width:32px;height:32px}.brand strong{font-size:8px}.brand span{font-size:7px}.top-title{display:none}.top-tools{min-width:0;flex:1}.search{width:min(190px,calc(100vw - 150px))}.workspace{display:flex;flex-direction:column;padding:8px;gap:8px}.timeline-card{flex:1;min-height:45vh}.details-card{flex:0 0 38vh}.timeline-toolbar{padding:0 10px}.legend{overflow-x:auto;white-space:nowrap;padding:0 10px}.timeline-footer{font-size:7px;padding:0 8px}.timeline-footer span:last-child{display:none}}
+
+
+/* Compact, colorful presentation inspired by the supplied HTML reference */
+:root{font-family:'Alegreya Sans','DM Sans',Arial,sans-serif;color:#17233f;background:#e8edec}
+body,.app-shell{background:#e8edec;color:#17233f}
+.topbar{height:62px;flex-basis:62px;padding:0 20px;background:#fbfcfc;border-color:#cbd4d3}
+.brand-mark{border-color:#b9c9c6;color:#0f7c6c;background:#f0f6f4;border-radius:50%}
+.brand strong{color:#17233f}.brand span{color:#66717d}
+.top-title h1{font:700 20px Amiri,Georgia,serif;color:#17233f}
+.top-title span{color:#0f7c6c}
+.search{background:#fff;border-color:#c5cece}
+.workspace{padding:9px 12px 12px;gap:10px}
+.timeline-card,.details-card{border-color:#c5cece;border-radius:7px;box-shadow:0 2px 7px #17233f0a}
+.timeline-toolbar{height:45px;flex-basis:45px;padding:0 13px}
+.timeline-toolbar>div:first-child strong{font:700 15px Amiri,Georgia,serif;color:#17233f}
+.timeline-toolbar>div:first-child span{font-size:8px;margin-top:1px;color:#687386}
+.timeline-actions button{height:26px;color:#536076}
+.timeline-actions button.active,.timeline-actions button:hover{background:#e1f0ed;color:#0f7c6c}
+.legend{height:29px;flex-basis:29px;padding:0 13px;gap:14px;background:#fbfcfc;color:#566076}
+.legend-current{background:#0f7c6c}.legend-teacher{background:#a35f00}.legend-student{background:#6f88ad}.legend-line{background:#0f7c6c}
+.timeline-viewport{background-color:#fbfcfc;background-image:linear-gradient(#e8edec 1px,transparent 1px),linear-gradient(90deg,#e8edec 1px,transparent 1px);background-size:28px 28px}
+.region-fill{fill:#f0f6f4}.region-fill-alt{fill:#fbf5e9}
+.region-name{font:700 12px Amiri,Georgia,serif;fill:#43566b}
+.year-line{stroke:#d5dfdc;stroke-dasharray:2 5}.year-text{fill:#7d8793}
+.person-node circle{fill:#7e9aa5;stroke:#fbfcfc;stroke-width:1.8;transition:fill .2s, r .2s}
+.person-node text{font:11px 'Alegreya Sans',sans-serif;fill:#26364d;stroke:#fbfcfc;stroke-width:3.5px}
+.person-node.is-current circle{fill:#0f7c6c;stroke:#b9e2d9;stroke-width:3;animation:select-ring .75s ease-out}
+.person-node.is-current text{fill:#075b50;font-weight:700}
+.person-node.is-related circle{fill:#a35f00;stroke:#f4dfb9;stroke-width:2.5}
+.person-node.is-related text{fill:#754600;font-weight:700}
+.timeline-link{stroke:#a7b8b4;stroke-width:1.5;stroke-dasharray:5 4;opacity:.6}
+.timeline-link.link-active{stroke:#0f7c6c;stroke-width:2.4;stroke-dasharray:1;stroke-dashoffset:1;animation:draw-link .55s ease-out forwards;opacity:.95}
+.timeline-footer{height:27px;flex-basis:27px;background:#fbfcfc;color:#687386}
+.details-card{padding:11px 13px 9px;background:#fbfcfc}
+.details-heading span{color:#0f7c6c}
+.close-btn{background:#eef3f2}
+.profile-initial{width:42px;height:42px;margin:5px auto 5px;background:#e3f0ec;border-color:#b9d8cf;color:#0f7c6c;font-size:27px}
+.details-card h2{font:700 17px Amiri,Georgia,serif;color:#17233f}
+.arabic-name{font-size:22px;color:#0f7c6c;margin-top:0}
+.profile-meta{margin:1px 0 5px;color:#66717d}
+.period-chip{margin-bottom:7px;border-color:#d9dfdc;background:#f1f5f3;color:#566076;padding:3px 7px}
+.notice{padding:6px 8px;margin-bottom:7px;background:#f2f6f4;border-color:#dbe6e1}
+.notice strong{color:#0f6e60}.notice p{margin-top:2px;line-height:1.3}
+.connections-section{padding-top:7px}
+.section-title{margin-bottom:3px}
+.connection-row{padding:4px 3px;gap:7px}
+.connection-avatar{width:22px;height:22px;background:#e1efeb;color:#0f7c6c}
+.student-avatar{background:#f7ecd9;color:#965800}
+.connection-row b{font-size:10px}.connection-row small{font-size:8px}
+.empty-state{margin:4px 2px 6px}
+.works-section p{margin:4px 0}
+.details-bottom{padding-top:7px}
+@keyframes select-ring{0%{filter:drop-shadow(0 0 0 #0f7c6c00)}45%{filter:drop-shadow(0 0 7px #0f7c6c99)}100%{filter:drop-shadow(0 0 0 #0f7c6c00)}}
+@keyframes draw-link{to{stroke-dashoffset:0}}
+@media(max-width:900px){.workspace{padding:7px;gap:7px}.topbar{padding:0 12px}}
+@media(max-width:650px){.topbar{height:58px;flex-basis:58px}.workspace{padding:6px}.timeline-toolbar{height:40px;flex-basis:40px}.timeline-footer{height:24px;flex-basis:24px}.details-card{flex-basis:35vh}}
+@media(prefers-reduced-motion:reduce){.person-node.is-current circle,.timeline-link.link-active{animation:none}}
