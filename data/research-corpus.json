@@ -8307,6 +8307,19 @@
           "status": "source_located",
           "wordingType": "not_transcribed",
           "notes": "Individual biography in Ibn Saʿd's fourth-class Medinan section; verify exact printed page and any homonym issues."
+        },
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 8,
+            "page": 98,
+            "section": "Entry 421",
+            "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+          },
+          "status": "cross_checked",
+          "wordingType": "direct",
+          "arabicText": "روى عن جابر وابن عمر وأميمة بنت رقيقة وعبد الله بن الزبير وأسماء ابنة أبي بكر وسفينة وأبي رافع روى عنه الزهري وعمرو بن دينار وهشام بن عروة وأيوب السختياني وأبو حازم سلمة بن دينار ومالك وابن جريج والثوري وشعبة ومعمر وعبد العزيز الماجشون وأبو عوانة",
+          "notes": "Ibn Abī Ḥātim supplies a substantial independent teacher/student list and states that Muḥammad ibn al-Munkadir was trustworthy."
         }
       ],
       "notes": "Prominent Medinan Successor known for worship and narration; this Ibn Saʿd passage gives devotional reports but no complete teacher list. Teacher/student links will be added only from explicit rijāl entries."
@@ -8701,6 +8714,402 @@
           "status": "source_located",
           "wordingType": "not_transcribed",
           "notes": "Individual biography in Ibn Saʿd's fourth-class Medinan section; verify exact printed page and any homonym issues."
+        }
+      ]
+    },
+    {
+      "id": "umayma-bint-ruqayqa",
+      "names": [
+        {
+          "value": "أميمة بنت رقيقة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-abi-hatim-jarh"
+        },
+        {
+          "value": "Umayma bint Ruqayqa",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-abi-hatim-jarh"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 8,
+            "page": 98,
+            "section": "Entry 421: Muḥammad ibn al-Munkadir",
+            "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in the cited biographical entry; identity with similarly named narrators must be checked before merging."
+        }
+      ]
+    },
+    {
+      "id": "safina-mawla-rasul",
+      "names": [
+        {
+          "value": "سفينة مولى رسول الله",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-abi-hatim-jarh"
+        },
+        {
+          "value": "Safīna, freedman of the Messenger of Allah",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-abi-hatim-jarh"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 8,
+            "page": 98,
+            "section": "Entry 421: Muḥammad ibn al-Munkadir",
+            "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in the cited biographical entry; identity with similarly named narrators must be checked before merging."
+        }
+      ]
+    },
+    {
+      "id": "asma-bint-abi-bakr",
+      "names": [
+        {
+          "value": "أسماء بنت أبي بكر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-abi-hatim-jarh"
+        },
+        {
+          "value": "Asmāʾ bint Abī Bakr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-abi-hatim-jarh"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 8,
+            "page": 98,
+            "section": "Entry 421: Muḥammad ibn al-Munkadir",
+            "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in the cited biographical entry; identity with similarly named narrators must be checked before merging."
+        }
+      ]
+    },
+    {
+      "id": "hisham-ibn-urwa",
+      "names": [
+        {
+          "value": "هشام بن عروة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-abi-hatim-jarh"
+        },
+        {
+          "value": "Hishām ibn ʿUrwa",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-abi-hatim-jarh"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 8,
+            "page": 98,
+            "section": "Entry 421: Muḥammad ibn al-Munkadir",
+            "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in the cited biographical entry; identity with similarly named narrators must be checked before merging."
+        }
+      ]
+    },
+    {
+      "id": "abu-hazim-salama-ibn-dinar",
+      "names": [
+        {
+          "value": "أبو حازم سلمة بن دينار",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-abi-hatim-jarh"
+        },
+        {
+          "value": "Abū Ḥāzim Salama ibn Dīnār",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-abi-hatim-jarh"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 8,
+            "page": 98,
+            "section": "Entry 421: Muḥammad ibn al-Munkadir",
+            "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in the cited biographical entry; identity with similarly named narrators must be checked before merging."
+        }
+      ]
+    },
+    {
+      "id": "sufyan-al-thawri",
+      "names": [
+        {
+          "value": "سفيان الثوري",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-abi-hatim-jarh"
+        },
+        {
+          "value": "Sufyān al-Thawrī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-abi-hatim-jarh"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 8,
+            "page": 98,
+            "section": "Entry 421: Muḥammad ibn al-Munkadir",
+            "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in the cited biographical entry; identity with similarly named narrators must be checked before merging."
+        }
+      ]
+    },
+    {
+      "id": "shuba-ibn-al-hajjaj",
+      "names": [
+        {
+          "value": "شعبة بن الحجاج",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-abi-hatim-jarh"
+        },
+        {
+          "value": "Shuʿba ibn al-Ḥajjāj",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-abi-hatim-jarh"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 8,
+            "page": 98,
+            "section": "Entry 421: Muḥammad ibn al-Munkadir",
+            "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in the cited biographical entry; identity with similarly named narrators must be checked before merging."
+        }
+      ]
+    },
+    {
+      "id": "mamar-ibn-rashid",
+      "names": [
+        {
+          "value": "معمر بن راشد",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-abi-hatim-jarh"
+        },
+        {
+          "value": "Maʿmar ibn Rāshid",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-abi-hatim-jarh"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 8,
+            "page": 98,
+            "section": "Entry 421: Muḥammad ibn al-Munkadir",
+            "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in the cited biographical entry; identity with similarly named narrators must be checked before merging."
+        }
+      ]
+    },
+    {
+      "id": "abd-al-aziz-al-majishun",
+      "names": [
+        {
+          "value": "عبد العزيز الماجشون",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-abi-hatim-jarh"
+        },
+        {
+          "value": "ʿAbd al-ʿAzīz al-Mājishūn",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-abi-hatim-jarh"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 8,
+            "page": 98,
+            "section": "Entry 421: Muḥammad ibn al-Munkadir",
+            "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in the cited biographical entry; identity with similarly named narrators must be checked before merging."
+        }
+      ]
+    },
+    {
+      "id": "abu-awana-al-waddah",
+      "names": [
+        {
+          "value": "أبو عوانة الوضاح",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-abi-hatim-jarh"
+        },
+        {
+          "value": "Abū ʿAwāna al-Waḍḍāḥ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-abi-hatim-jarh"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 8,
+            "page": 98,
+            "section": "Entry 421: Muḥammad ibn al-Munkadir",
+            "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in the cited biographical entry; identity with similarly named narrators must be checked before merging."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-waqid",
+      "names": [
+        {
+          "value": "عبد الله بن واقد بن عبد الله بن عمر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Wāqid ibn ʿAbd Allāh ibn ʿUmar",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 367,
+            "section": "Entry 1091: ʿAbd Allāh ibn Wāqid",
+            "digitalUrl": "https://www.masaha.org/book/view/2058/page/367"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in the cited biographical entry; identity with similarly named narrators must be checked before merging."
+        }
+      ]
+    },
+    {
+      "id": "usama-ibn-zayd-medina",
+      "names": [
+        {
+          "value": "أسامة بن زيد",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-abi-hatim-jarh"
+        },
+        {
+          "value": "Usāma ibn Zayd (Medinan transmitter; not the Companion)",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-abi-hatim-jarh"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "evidence": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 8,
+            "page": 98,
+            "section": "Entry 421: Muḥammad ibn al-Munkadir",
+            "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in the cited biographical entry; identity with similarly named narrators must be checked before merging."
         }
       ]
     }
@@ -13617,6 +14026,424 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "Ibn Saʿd explicitly records both meeting and narration from Ibn ʿUmar."
+    },
+    {
+      "id": "ibnabi-hatim-munkadir-from-jabir-ibn-abdullah",
+      "subjectId": "jabir-ibn-abdullah",
+      "objectId": "muhammad-ibn-al-munkadir",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 98,
+        "section": "Entry 421: Muḥammad ibn al-Munkadir",
+        "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+      },
+      "arabicText": "روى عن جابر وابن عمر وأميمة بنت رقيقة وعبد الله بن الزبير وأسماء ابنة أبي بكر وسفينة وأبي رافع",
+      "translation": "Muḥammad ibn al-Munkadir narrated from جابر.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct narrator/source or student list in Ibn Abī Ḥātim. This is an independent rijāl cross-check and expansion beyond Ibn Saʿd's short biography."
+    },
+    {
+      "id": "ibnabi-hatim-munkadir-from-abdullah-ibn-umar",
+      "subjectId": "abdullah-ibn-umar",
+      "objectId": "muhammad-ibn-al-munkadir",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 98,
+        "section": "Entry 421: Muḥammad ibn al-Munkadir",
+        "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+      },
+      "arabicText": "روى عن جابر وابن عمر وأميمة بنت رقيقة وعبد الله بن الزبير وأسماء ابنة أبي بكر وسفينة وأبي رافع",
+      "translation": "Muḥammad ibn al-Munkadir narrated from ابن عمر.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct narrator/source or student list in Ibn Abī Ḥātim. This is an independent rijāl cross-check and expansion beyond Ibn Saʿd's short biography."
+    },
+    {
+      "id": "ibnabi-hatim-munkadir-from-umayma-bint-ruqayqa",
+      "subjectId": "umayma-bint-ruqayqa",
+      "objectId": "muhammad-ibn-al-munkadir",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 98,
+        "section": "Entry 421: Muḥammad ibn al-Munkadir",
+        "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+      },
+      "arabicText": "روى عن جابر وابن عمر وأميمة بنت رقيقة وعبد الله بن الزبير وأسماء ابنة أبي بكر وسفينة وأبي رافع",
+      "translation": "Muḥammad ibn al-Munkadir narrated from أميمة بنت رقيقة.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct narrator/source or student list in Ibn Abī Ḥātim. This is an independent rijāl cross-check and expansion beyond Ibn Saʿd's short biography."
+    },
+    {
+      "id": "ibnabi-hatim-munkadir-from-abdullah-ibn-al-zubayr",
+      "subjectId": "abdullah-ibn-al-zubayr",
+      "objectId": "muhammad-ibn-al-munkadir",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 98,
+        "section": "Entry 421: Muḥammad ibn al-Munkadir",
+        "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+      },
+      "arabicText": "روى عن جابر وابن عمر وأميمة بنت رقيقة وعبد الله بن الزبير وأسماء ابنة أبي بكر وسفينة وأبي رافع",
+      "translation": "Muḥammad ibn al-Munkadir narrated from عبد الله بن الزبير.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct narrator/source or student list in Ibn Abī Ḥātim. This is an independent rijāl cross-check and expansion beyond Ibn Saʿd's short biography."
+    },
+    {
+      "id": "ibnabi-hatim-munkadir-from-asma-bint-abi-bakr",
+      "subjectId": "asma-bint-abi-bakr",
+      "objectId": "muhammad-ibn-al-munkadir",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 98,
+        "section": "Entry 421: Muḥammad ibn al-Munkadir",
+        "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+      },
+      "arabicText": "روى عن جابر وابن عمر وأميمة بنت رقيقة وعبد الله بن الزبير وأسماء ابنة أبي بكر وسفينة وأبي رافع",
+      "translation": "Muḥammad ibn al-Munkadir narrated from أسماء بنت أبي بكر.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct narrator/source or student list in Ibn Abī Ḥātim. This is an independent rijāl cross-check and expansion beyond Ibn Saʿd's short biography."
+    },
+    {
+      "id": "ibnabi-hatim-munkadir-from-safina-mawla-rasul",
+      "subjectId": "safina-mawla-rasul",
+      "objectId": "muhammad-ibn-al-munkadir",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 98,
+        "section": "Entry 421: Muḥammad ibn al-Munkadir",
+        "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+      },
+      "arabicText": "روى عن جابر وابن عمر وأميمة بنت رقيقة وعبد الله بن الزبير وأسماء ابنة أبي بكر وسفينة وأبي رافع",
+      "translation": "Muḥammad ibn al-Munkadir narrated from سفينة.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct narrator/source or student list in Ibn Abī Ḥātim. This is an independent rijāl cross-check and expansion beyond Ibn Saʿd's short biography."
+    },
+    {
+      "id": "ibnabi-hatim-munkadir-from-abu-rafi",
+      "subjectId": "abu-rafi",
+      "objectId": "muhammad-ibn-al-munkadir",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 98,
+        "section": "Entry 421: Muḥammad ibn al-Munkadir",
+        "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+      },
+      "arabicText": "روى عن جابر وابن عمر وأميمة بنت رقيقة وعبد الله بن الزبير وأسماء ابنة أبي بكر وسفينة وأبي رافع",
+      "translation": "Muḥammad ibn al-Munkadir narrated from أبو رافع.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct narrator/source or student list in Ibn Abī Ḥātim. This is an independent rijāl cross-check and expansion beyond Ibn Saʿd's short biography."
+    },
+    {
+      "id": "ibnabi-hatim-al-zuhri-from-munkadir",
+      "subjectId": "muhammad-ibn-al-munkadir",
+      "objectId": "al-zuhri",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 98,
+        "section": "Entry 421: Muḥammad ibn al-Munkadir",
+        "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+      },
+      "arabicText": "روى عنه الزهري وعمرو بن دينار وهشام بن عروة وأيوب السختياني وأبو حازم سلمة بن دينار ومالك وابن جريج والثوري وشعبة ومعمر وعبد العزيز الماجشون وأبو عوانة",
+      "translation": "الزهري narrated from Muḥammad ibn al-Munkadir.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct narrator/source or student list in Ibn Abī Ḥātim. This is an independent rijāl cross-check and expansion beyond Ibn Saʿd's short biography."
+    },
+    {
+      "id": "ibnabi-hatim-amr-ibn-dinar-from-munkadir",
+      "subjectId": "muhammad-ibn-al-munkadir",
+      "objectId": "amr-ibn-dinar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 98,
+        "section": "Entry 421: Muḥammad ibn al-Munkadir",
+        "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+      },
+      "arabicText": "روى عنه الزهري وعمرو بن دينار وهشام بن عروة وأيوب السختياني وأبو حازم سلمة بن دينار ومالك وابن جريج والثوري وشعبة ومعمر وعبد العزيز الماجشون وأبو عوانة",
+      "translation": "عمرو بن دينار narrated from Muḥammad ibn al-Munkadir.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct narrator/source or student list in Ibn Abī Ḥātim. This is an independent rijāl cross-check and expansion beyond Ibn Saʿd's short biography."
+    },
+    {
+      "id": "ibnabi-hatim-hisham-ibn-urwa-from-munkadir",
+      "subjectId": "muhammad-ibn-al-munkadir",
+      "objectId": "hisham-ibn-urwa",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 98,
+        "section": "Entry 421: Muḥammad ibn al-Munkadir",
+        "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+      },
+      "arabicText": "روى عنه الزهري وعمرو بن دينار وهشام بن عروة وأيوب السختياني وأبو حازم سلمة بن دينار ومالك وابن جريج والثوري وشعبة ومعمر وعبد العزيز الماجشون وأبو عوانة",
+      "translation": "هشام بن عروة narrated from Muḥammad ibn al-Munkadir.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct narrator/source or student list in Ibn Abī Ḥātim. This is an independent rijāl cross-check and expansion beyond Ibn Saʿd's short biography."
+    },
+    {
+      "id": "ibnabi-hatim-ayyub-al-sakhtiyani-from-munkadir",
+      "subjectId": "muhammad-ibn-al-munkadir",
+      "objectId": "ayyub-al-sakhtiyani",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 98,
+        "section": "Entry 421: Muḥammad ibn al-Munkadir",
+        "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+      },
+      "arabicText": "روى عنه الزهري وعمرو بن دينار وهشام بن عروة وأيوب السختياني وأبو حازم سلمة بن دينار ومالك وابن جريج والثوري وشعبة ومعمر وعبد العزيز الماجشون وأبو عوانة",
+      "translation": "أيوب السختياني narrated from Muḥammad ibn al-Munkadir.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct narrator/source or student list in Ibn Abī Ḥātim. This is an independent rijāl cross-check and expansion beyond Ibn Saʿd's short biography."
+    },
+    {
+      "id": "ibnabi-hatim-abu-hazim-salama-ibn-dinar-from-munkadir",
+      "subjectId": "muhammad-ibn-al-munkadir",
+      "objectId": "abu-hazim-salama-ibn-dinar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 98,
+        "section": "Entry 421: Muḥammad ibn al-Munkadir",
+        "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+      },
+      "arabicText": "روى عنه الزهري وعمرو بن دينار وهشام بن عروة وأيوب السختياني وأبو حازم سلمة بن دينار ومالك وابن جريج والثوري وشعبة ومعمر وعبد العزيز الماجشون وأبو عوانة",
+      "translation": "أبو حازم سلمة بن دينار narrated from Muḥammad ibn al-Munkadir.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct narrator/source or student list in Ibn Abī Ḥātim. This is an independent rijāl cross-check and expansion beyond Ibn Saʿd's short biography."
+    },
+    {
+      "id": "ibnabi-hatim-malik-ibn-anas-from-munkadir",
+      "subjectId": "muhammad-ibn-al-munkadir",
+      "objectId": "malik-ibn-anas",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 98,
+        "section": "Entry 421: Muḥammad ibn al-Munkadir",
+        "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+      },
+      "arabicText": "روى عنه الزهري وعمرو بن دينار وهشام بن عروة وأيوب السختياني وأبو حازم سلمة بن دينار ومالك وابن جريج والثوري وشعبة ومعمر وعبد العزيز الماجشون وأبو عوانة",
+      "translation": "مالك narrated from Muḥammad ibn al-Munkadir.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct narrator/source or student list in Ibn Abī Ḥātim. This is an independent rijāl cross-check and expansion beyond Ibn Saʿd's short biography."
+    },
+    {
+      "id": "ibnabi-hatim-abd-al-malik-ibn-abd-al-aziz-ibn-jurayj-from-munkadir",
+      "subjectId": "muhammad-ibn-al-munkadir",
+      "objectId": "abd-al-malik-ibn-abd-al-aziz-ibn-jurayj",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 98,
+        "section": "Entry 421: Muḥammad ibn al-Munkadir",
+        "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+      },
+      "arabicText": "روى عنه الزهري وعمرو بن دينار وهشام بن عروة وأيوب السختياني وأبو حازم سلمة بن دينار ومالك وابن جريج والثوري وشعبة ومعمر وعبد العزيز الماجشون وأبو عوانة",
+      "translation": "ابن جريج narrated from Muḥammad ibn al-Munkadir.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct narrator/source or student list in Ibn Abī Ḥātim. This is an independent rijāl cross-check and expansion beyond Ibn Saʿd's short biography."
+    },
+    {
+      "id": "ibnabi-hatim-sufyan-al-thawri-from-munkadir",
+      "subjectId": "muhammad-ibn-al-munkadir",
+      "objectId": "sufyan-al-thawri",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 98,
+        "section": "Entry 421: Muḥammad ibn al-Munkadir",
+        "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+      },
+      "arabicText": "روى عنه الزهري وعمرو بن دينار وهشام بن عروة وأيوب السختياني وأبو حازم سلمة بن دينار ومالك وابن جريج والثوري وشعبة ومعمر وعبد العزيز الماجشون وأبو عوانة",
+      "translation": "الثوري narrated from Muḥammad ibn al-Munkadir.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct narrator/source or student list in Ibn Abī Ḥātim. This is an independent rijāl cross-check and expansion beyond Ibn Saʿd's short biography."
+    },
+    {
+      "id": "ibnabi-hatim-shuba-ibn-al-hajjaj-from-munkadir",
+      "subjectId": "muhammad-ibn-al-munkadir",
+      "objectId": "shuba-ibn-al-hajjaj",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 98,
+        "section": "Entry 421: Muḥammad ibn al-Munkadir",
+        "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+      },
+      "arabicText": "روى عنه الزهري وعمرو بن دينار وهشام بن عروة وأيوب السختياني وأبو حازم سلمة بن دينار ومالك وابن جريج والثوري وشعبة ومعمر وعبد العزيز الماجشون وأبو عوانة",
+      "translation": "شعبة narrated from Muḥammad ibn al-Munkadir.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct narrator/source or student list in Ibn Abī Ḥātim. This is an independent rijāl cross-check and expansion beyond Ibn Saʿd's short biography."
+    },
+    {
+      "id": "ibnabi-hatim-mamar-ibn-rashid-from-munkadir",
+      "subjectId": "muhammad-ibn-al-munkadir",
+      "objectId": "mamar-ibn-rashid",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 98,
+        "section": "Entry 421: Muḥammad ibn al-Munkadir",
+        "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+      },
+      "arabicText": "روى عنه الزهري وعمرو بن دينار وهشام بن عروة وأيوب السختياني وأبو حازم سلمة بن دينار ومالك وابن جريج والثوري وشعبة ومعمر وعبد العزيز الماجشون وأبو عوانة",
+      "translation": "معمر narrated from Muḥammad ibn al-Munkadir.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct narrator/source or student list in Ibn Abī Ḥātim. This is an independent rijāl cross-check and expansion beyond Ibn Saʿd's short biography."
+    },
+    {
+      "id": "ibnabi-hatim-abd-al-aziz-al-majishun-from-munkadir",
+      "subjectId": "muhammad-ibn-al-munkadir",
+      "objectId": "abd-al-aziz-al-majishun",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 98,
+        "section": "Entry 421: Muḥammad ibn al-Munkadir",
+        "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+      },
+      "arabicText": "روى عنه الزهري وعمرو بن دينار وهشام بن عروة وأيوب السختياني وأبو حازم سلمة بن دينار ومالك وابن جريج والثوري وشعبة ومعمر وعبد العزيز الماجشون وأبو عوانة",
+      "translation": "عبد العزيز الماجشون narrated from Muḥammad ibn al-Munkadir.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct narrator/source or student list in Ibn Abī Ḥātim. This is an independent rijāl cross-check and expansion beyond Ibn Saʿd's short biography."
+    },
+    {
+      "id": "ibnabi-hatim-abu-awana-al-waddah-from-munkadir",
+      "subjectId": "muhammad-ibn-al-munkadir",
+      "objectId": "abu-awana-al-waddah",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 98,
+        "section": "Entry 421: Muḥammad ibn al-Munkadir",
+        "digitalUrl": "https://babelmadina.com/livre/s_jarh/2357"
+      },
+      "arabicText": "روى عنه الزهري وعمرو بن دينار وهشام بن عروة وأيوب السختياني وأبو حازم سلمة بن دينار ومالك وابن جريج والثوري وشعبة ومعمر وعبد العزيز الماجشون وأبو عوانة",
+      "translation": "أبو عوانة narrated from Muḥammad ibn al-Munkadir.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct narrator/source or student list in Ibn Abī Ḥātim. This is an independent rijāl cross-check and expansion beyond Ibn Saʿd's short biography."
+    },
+    {
+      "id": "ibnsad-abdullah-waqid-from-ibn-umar",
+      "subjectId": "abdullah-ibn-umar",
+      "objectId": "abdullah-ibn-waqid",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 367,
+        "section": "Entry 1091: ʿAbd Allāh ibn Wāqid",
+        "digitalUrl": "https://www.masaha.org/book/view/2058/page/367"
+      },
+      "arabicText": "روى عن ابن عمر وحدث عنه يحيى بن سعيد وأسامة بن زيد",
+      "translation": "ʿAbd Allāh ibn Wāqid narrated from ʿAbd Allāh ibn ʿUmar.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit teacher/source statement in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-yahya-from-abdullah-waqid",
+      "subjectId": "abdullah-ibn-waqid",
+      "objectId": "yahya-ibn-said-al-ansari",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 367,
+        "section": "Entry 1091: ʿAbd Allāh ibn Wāqid",
+        "digitalUrl": "https://www.masaha.org/book/view/2058/page/367"
+      },
+      "arabicText": "حدث عنه يحيى بن سعيد وأسامة بن زيد",
+      "translation": "Yaḥyā ibn Saʿīd al-Anṣārī narrated from ʿAbd Allāh ibn Wāqid.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "The name Usāma ibn Zayd is not identified as the famous Companion Usāma ibn Zayd ibn Ḥāritha; kept as a separate unresolved Medinan transmitter."
+    },
+    {
+      "id": "ibnsad-usama-from-abdullah-waqid",
+      "subjectId": "abdullah-ibn-waqid",
+      "objectId": "usama-ibn-zayd-medina",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 367,
+        "section": "Entry 1091: ʿAbd Allāh ibn Wāqid",
+        "digitalUrl": "https://www.masaha.org/book/view/2058/page/367"
+      },
+      "arabicText": "حدث عنه يحيى بن سعيد وأسامة بن زيد",
+      "translation": "Usāma ibn Zayd (the Medinan transmitter) narrated from ʿAbd Allāh ibn Wāqid.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "medium",
+      "reviewNotes": "The name Usāma ibn Zayd is not identified as the famous Companion Usāma ibn Zayd ibn Ḥāritha; kept as a separate unresolved Medinan transmitter."
     }
   ]
 }
