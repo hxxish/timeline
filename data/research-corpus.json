@@ -49,7 +49,8 @@
       "title": "al-Thiqat",
       "deathAH": 354,
       "sourceType": "rijal",
-      "notes": "Biographical and reliability notices; attribute judgements to Ibn Hibban."
+      "notes": "Ibn Hibban, al-Thiqat, vol. 5, p. 561 (digital text locator): identifies Abū Murra as mawla of Umm Hāniʾ, also called mawla of ʿAqīl, and lists ʿUthmān and Abū Hurayra among his sources.",
+      "url": "https://qurangallery.com/maktabah/book/5816/p/1942"
     },
     {
       "id": "mizzi-tahdhib-kamal",
@@ -2164,19 +2165,25 @@
       ]
     },
     {
-      "id": "abu-murra-mawla-aqil",
+      "id": "abu-murra-mawla-umm-hani",
       "names": [
+        {
+          "value": "أبو مرة مولى أم هانئ بنت أبي طالب",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-hibban-thiqat"
+        },
         {
           "value": "أبو مرة مولى عقيل بن أبي طالب",
           "language": "ar",
-          "kind": "personal",
+          "kind": "variant",
           "sourceId": "ibn-sad-tabaqat"
         },
         {
-          "value": "Abū Murra, freedman of ʿAqīl ibn Abī Ṭālib",
+          "value": "Abū Murra, mawla of Umm Hāniʾ (also called mawla of ʿAqīl)",
           "language": "en",
           "kind": "normalized",
-          "sourceId": "ibn-sad-tabaqat"
+          "sourceId": "ibn-hibban-thiqat"
         }
       ],
       "generation": "tabii",
@@ -2194,7 +2201,8 @@
           "wordingType": "direct",
           "notes": "Named in Ibn Saʿd's entries on printed page 134; individual name and role should be compared with the cited parallel rijāl references."
         }
-      ]
+      ],
+      "notes": "Identity clarification: Ibn Saʿd explains that he was actually a mawla of Umm Hāniʾ bint Abī Ṭālib, but he regularly kept company with ʿAqīl and was therefore attributed to ʿAqīl. Preserve both labels as source variants; do not treat them as two people."
     },
     {
       "id": "abu-waqid-al-laythi",
@@ -3328,7 +3336,22 @@
       "wordingType": "direct",
       "status": "transcribed",
       "confidence": "high",
-      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Cross-checks in Khalīfa ibn Khayyāṭ, al-Bukhārī and Ibn Abī Ḥātim remain pending."
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Cross-checks in Khalīfa ibn Khayyāṭ, al-Bukhārī and Ibn Abī Ḥātim remain pending.",
+      "corroborations": [
+        {
+          "sourceId": "bukhari-tarikh-kabir",
+          "locator": {
+            "volume": 7,
+            "page": 140,
+            "section": "Entry 634: Farāfiṣa ibn ʿUmayr",
+            "digitalUrl": "https://babelmadina.com/livre/s_tarikhkabir/1216"
+          },
+          "arabicText": "فرافصة بن عمير الحنفي يعد في أهل المدينة رأى عثمان روى عنه القاسم بن محمد وعبد الله بن أبي بكر",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "Al-Bukhārī confirms Farāfiṣa saw ʿUthmān; this corroborates encounter, not by itself the specific narration link recorded by Ibn Saʿd."
+        }
+      ]
     },
     {
       "id": "ibnsad-qabisa-from-uthman",
@@ -3352,7 +3375,7 @@
     {
       "id": "ibnsad-abu-murra-from-uthman",
       "subjectId": "uthman-ibn-affan",
-      "objectId": "abu-murra-mawla-aqil",
+      "objectId": "abu-murra-mawla-umm-hani",
       "relationType": "narrated_from",
       "sourceId": "ibn-sad-tabaqat",
       "locator": {
@@ -3366,12 +3389,27 @@
       "wordingType": "direct",
       "status": "transcribed",
       "confidence": "high",
-      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Cross-checks in Khalīfa ibn Khayyāṭ, al-Bukhārī and Ibn Abī Ḥātim remain pending."
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Cross-checks in Khalīfa ibn Khayyāṭ, al-Bukhārī and Ibn Abī Ḥātim remain pending.",
+      "corroborations": [
+        {
+          "sourceId": "ibn-hibban-thiqat",
+          "locator": {
+            "volume": 5,
+            "page": 561,
+            "section": "Abū Murra, mawla of Umm Hāniʾ",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/5816/p/1942"
+          },
+          "arabicText": "أبو مرة مولى أم هانئ بنت أبي طالب الذي يقال له مولى عقيل يروي عن عثمان بن عفان وأبي هريرة",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "Ibn Ḥibbān confirms the identity clarification and independently lists ʿUthmān and Abū Hurayra."
+        }
+      ]
     },
     {
       "id": "ibnsad-abu-murra-from-abu-hurayra",
       "subjectId": "abu-hurayra",
-      "objectId": "abu-murra-mawla-aqil",
+      "objectId": "abu-murra-mawla-umm-hani",
       "relationType": "narrated_from",
       "sourceId": "ibn-sad-tabaqat",
       "locator": {
@@ -3385,12 +3423,27 @@
       "wordingType": "direct",
       "status": "transcribed",
       "confidence": "high",
-      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Cross-checks in Khalīfa ibn Khayyāṭ, al-Bukhārī and Ibn Abī Ḥātim remain pending."
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Cross-checks in Khalīfa ibn Khayyāṭ, al-Bukhārī and Ibn Abī Ḥātim remain pending.",
+      "corroborations": [
+        {
+          "sourceId": "ibn-hibban-thiqat",
+          "locator": {
+            "volume": 5,
+            "page": 561,
+            "section": "Abū Murra, mawla of Umm Hāniʾ",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/5816/p/1942"
+          },
+          "arabicText": "أبو مرة مولى أم هانئ بنت أبي طالب الذي يقال له مولى عقيل يروي عن عثمان بن عفان وأبي هريرة",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "Ibn Ḥibbān confirms the identity clarification and independently lists ʿUthmān and Abū Hurayra."
+        }
+      ]
     },
     {
       "id": "ibnsad-abu-murra-from-abu-waqid",
       "subjectId": "abu-waqid-al-laythi",
-      "objectId": "abu-murra-mawla-aqil",
+      "objectId": "abu-murra-mawla-umm-hani",
       "relationType": "narrated_from",
       "sourceId": "ibn-sad-tabaqat",
       "locator": {
@@ -3404,7 +3457,7 @@
       "wordingType": "direct",
       "status": "transcribed",
       "confidence": "high",
-      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Cross-checks in Khalīfa ibn Khayyāṭ, al-Bukhārī and Ibn Abī Ḥātim remain pending."
+      "reviewNotes": "Ibn Saʿd explicitly lists Abū Wāqid. A later rijāl compilation (al-Kalābādhī, al-Hidāya wa-l-Irshād) also lists Abū Wāqid among his sources; exact edition/page still to be added. Identity clarified as mawla of Umm Hāniʾ, also attributed to ʿAqīl."
     }
   ]
 }
