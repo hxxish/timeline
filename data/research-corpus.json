@@ -6,7 +6,7 @@
     "atba_al_tabii"
   ],
   "status": "source_extraction_in_progress",
-  "note": "Ibn Saʿd's first class of Medinan Successors has now yielded the extensive ʿAṭāʾ ibn Yasār and Sulaymān ibn Yasār teacher lists. These lists are transcribed from the individual biographies, not inferred from the class heading. Date variants are preserved separately.",
+  "note": "Extraction has expanded into Ibn Saʿd's third class of Medinan Successors (beginning vol. 5 p. 239). These records are from the supplementary continuation of the edition; do not conflate its manuscript-supplement pagination with other printed editions.",
   "sources": [
     {
       "id": "ibn-sad-tabaqat",
@@ -3602,6 +3602,350 @@
           "notes": "Named in Ibn Ḥajar's later synthesis as a source for Abū Bakr ibn Sulaymān."
         }
       ]
+    },
+    {
+      "id": "ali-ibn-abdullah-ibn-abbas",
+      "names": [
+        {
+          "value": "علي بن عبد الله بن عباس",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAlī ibn ʿAbd Allāh ibn ʿAbbās",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 239,
+            "section": "Third class of the Medinan Successors, ali-ibn-abdullah-ibn-abbas",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/618"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Listed in Ibn Saʿd's third class of Medinan Successors; the individual biography should be cross-checked before treating the person as a verified scholar."
+        }
+      ],
+      "death": [
+        {
+          "value": 118,
+          "calendar": "AH",
+          "precision": "reported",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": 117,
+          "calendar": "AH",
+          "precision": "reported",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ]
+    },
+    {
+      "id": "abbas-ibn-abdullah-ibn-abbas",
+      "names": [
+        {
+          "value": "العباس بن عبد الله بن عباس",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-ʿAbbās ibn ʿAbd Allāh ibn ʿAbbās",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 242,
+            "section": "Third class of the Medinan Successors, abbas-ibn-abdullah-ibn-abbas",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/618"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Listed in Ibn Saʿd's third class of Medinan Successors; the individual biography should be cross-checked before treating the person as a verified scholar."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-ubaydullah-ibn-abbas",
+      "names": [
+        {
+          "value": "عبد الله بن عبيد الله بن عباس",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn ʿUbayd Allāh ibn ʿAbbās",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 241,
+            "section": "Third class of the Medinan Successors, abdullah-ibn-ubaydullah-ibn-abbas",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/618"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Listed in Ibn Saʿd's third class of Medinan Successors; the individual biography should be cross-checked before treating the person as a verified scholar."
+        }
+      ]
+    },
+    {
+      "id": "abbas-ibn-ubaydullah-ibn-abbas",
+      "names": [
+        {
+          "value": "العباس بن عبيد الله بن عباس",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-ʿAbbās ibn ʿUbayd Allāh ibn ʿAbbās",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 241,
+            "section": "Third class of the Medinan Successors, abbas-ibn-ubaydullah-ibn-abbas",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/618"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Listed in Ibn Saʿd's third class of Medinan Successors; the individual biography should be cross-checked before treating the person as a verified scholar."
+        }
+      ]
+    },
+    {
+      "id": "jafar-ibn-tammam-ibn-abbas",
+      "names": [
+        {
+          "value": "جعفر بن تمام بن عباس",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Jaʿfar ibn Tammām ibn ʿAbbās",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 242,
+            "section": "Third class of the Medinan Successors, jafar-ibn-tammam-ibn-abbas",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/618"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Listed in Ibn Saʿd's third class of Medinan Successors; the individual biography should be cross-checked before treating the person as a verified scholar."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-mabad-ibn-abbas",
+      "names": [
+        {
+          "value": "عبد الله بن معبد بن عباس",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Maʿbad ibn ʿAbbās",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 242,
+            "section": "Third class of the Medinan Successors, abdullah-ibn-mabad-ibn-abbas",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/618"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Listed in Ibn Saʿd's third class of Medinan Successors; the individual biography should be cross-checked before treating the person as a verified scholar."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-abdullah-ibn-al-harith",
+      "names": [
+        {
+          "value": "عبد الله بن عبد الله بن الحارث بن نوفل",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn ʿAbd Allāh ibn al-Ḥārith ibn Nawfal",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 242,
+            "section": "Third class of the Medinan Successors, abdullah-ibn-abdullah-ibn-al-harith",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/618"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Listed in Ibn Saʿd's third class of Medinan Successors; the individual biography should be cross-checked before treating the person as a verified scholar."
+        }
+      ]
+    },
+    {
+      "id": "ishaq-ibn-abdullah-ibn-al-harith",
+      "names": [
+        {
+          "value": "إسحاق بن عبد الله بن الحارث بن نوفل",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Isḥāq ibn ʿAbd Allāh ibn al-Ḥārith ibn Nawfal",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 242,
+            "section": "Third class of the Medinan Successors, ishaq-ibn-abdullah-ibn-al-harith",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/618"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Listed in Ibn Saʿd's third class of Medinan Successors; the individual biography should be cross-checked before treating the person as a verified scholar."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-tawus",
+      "names": [
+        {
+          "value": "عبد الله بن طاووس",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Ṭāwūs",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 242,
+            "section": "Third class of the Medinan Successors, abdullah-ibn-tawus",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/618"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Listed in Ibn Saʿd's third class of Medinan Successors; the individual biography should be cross-checked before treating the person as a verified scholar."
+        }
+      ]
+    },
+    {
+      "id": "husayn-ibn-abdullah-ibn-ubaydullah-ibn-abbas",
+      "names": [
+        {
+          "value": "حسين بن عبد الله بن عبيد الله بن عباس",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ḥusayn ibn ʿAbd Allāh ibn ʿUbayd Allāh ibn ʿAbbās",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 242,
+            "section": "Third class of the Medinan Successors, husayn-ibn-abdullah-ibn-ubaydullah-ibn-abbas",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/618"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Listed in Ibn Saʿd's third class of Medinan Successors; the individual biography should be cross-checked before treating the person as a verified scholar."
+        }
+      ]
     }
   ],
   "claims": [
@@ -6171,6 +6515,82 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "Later synthesis in Tahdhīb al-Tahdhīb. Keep this separate from Ibn Saʿd's earlier list, which explicitly names Saʿd ibn Abī Waqqāṣ; no contradiction is inferred from omissions."
+    },
+    {
+      "id": "ibnsad-ali-abbas-to-abdullah-tawus",
+      "subjectId": "ali-ibn-abdullah-ibn-abbas",
+      "objectId": "abdullah-ibn-tawus",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 240,
+        "section": "Third class of the Medinan Successors",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/618"
+      },
+      "arabicText": "وقد روى عنه عبد الله بن طاووس",
+      "translation": "ʿAbd Allāh ibn Ṭāwūs narrated from ʿAlī ibn ʿAbd Allāh ibn ʿAbbās.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator-source statement in Ibn Saʿd's third-class section. Preserve the source's exact direction."
+    },
+    {
+      "id": "ibnsad-ibn-abbas-from-abdullah-ibn-abbas",
+      "subjectId": "abdullah-ibn-abbas",
+      "objectId": "abdullah-ibn-ubaydullah-ibn-abbas",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 241,
+        "section": "Third class of the Medinan Successors",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/618"
+      },
+      "arabicText": "وقد روى عبد الله بن عبيد الله عن عبد الله بن عباس سمعه",
+      "translation": "ʿAbd Allāh ibn ʿUbayd Allāh narrated from and heard ʿAbd Allāh ibn ʿAbbās.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator-source statement in Ibn Saʿd's third-class section. Preserve the source's exact direction."
+    },
+    {
+      "id": "ibnsad-husayn-from-abdullah-ubaydullah",
+      "subjectId": "abdullah-ibn-ubaydullah-ibn-abbas",
+      "objectId": "husayn-ibn-abdullah-ibn-ubaydullah-ibn-abbas",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 241,
+        "section": "Third class of the Medinan Successors",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/618"
+      },
+      "arabicText": "سمعه وروى عنه ابنه حسين بن عبد الله وغيره",
+      "translation": "His son Ḥusayn ibn ʿAbd Allāh narrated from him.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator-source statement in Ibn Saʿd's third-class section. Preserve the source's exact direction."
+    },
+    {
+      "id": "ibnsad-zuhri-from-abdullah-ibn-al-harith",
+      "subjectId": "abdullah-ibn-abdullah-ibn-al-harith",
+      "objectId": "al-zuhri",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 242,
+        "section": "Third class of the Medinan Successors",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/618"
+      },
+      "arabicText": "وقد روى الزهري عن عبد الله بن عبد الله بن الحارث بن نوفل",
+      "translation": "Al-Zuhrī narrated from ʿAbd Allāh ibn ʿAbd Allāh ibn al-Ḥārith ibn Nawfal.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator-source statement in Ibn Saʿd's third-class section. Preserve the source's exact direction."
     }
   ]
 }
