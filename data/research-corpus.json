@@ -16561,6 +16561,1738 @@
           "notes": "Named in Ibn Saʿd's Meccan second-class section. Full identity, Arabic transcription, and independent corroboration remain pending where noted."
         }
       ]
+    },
+    {
+      "id": "ummaya-ibn-abdullah",
+      "names": [
+        {
+          "value": "أمية بن عبد الله بن خالد بن أسيد بن أبي العيص بن أمية بن عبد شمس",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Umayya ibn ʿAbd Allāh ibn Khālid ibn Asīd",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "28",
+            "section": "Third class of the people of Mecca; Entry 1568",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "ibrahim-ibn-abi-khidash",
+      "names": [
+        {
+          "value": "إبراهيم بن أبي خداش بن عتبة بن أبي لهب بن عبد المطلب بن هاشم",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ibrāhīm ibn Abī Khidāsh",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "28",
+            "section": "Third class of the people of Mecca; Entry 1569",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "muhammad-ibn-al-murtafi",
+      "names": [
+        {
+          "value": "محمد بن المرتفع بن النضير بن الحارث بن علقمة بن كلدة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn al-Murtafiʿ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "28",
+            "section": "Third class of the people of Mecca; Entry 1570",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "ibn-al-rahin",
+      "names": [
+        {
+          "value": "ابن الرهين",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ibn al-Rahīn",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "28",
+            "section": "Third class of the people of Mecca; Entry 1571; identity given by lineage only",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "qasim-ibn-abi-bazza",
+      "names": [
+        {
+          "value": "القاسم بن أبي بزة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Qāsim ibn Abī Bazza",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "28",
+            "section": "Third class of the people of Mecca; Entry 1572",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "hasan-ibn-muslim-ibn-yannaq",
+      "names": [
+        {
+          "value": "الحسن بن مسلم بن يناق",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Ḥasan ibn Muslim ibn Yannāq",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "28–29",
+            "section": "Third class of the people of Mecca; Entry 1573",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abu-al-zubayr",
+      "names": [
+        {
+          "value": "محمد بن مسلم بن تدرس",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn Muslim ibn Tadrus (Abū al-Zubayr)",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "29–30",
+            "section": "Third class of the people of Mecca; Entry 1575",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "ubaydullah-ibn-abi-yazid",
+      "names": [
+        {
+          "value": "عبيد الله بن أبي يزيد",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUbayd Allāh ibn Abī Yazīd",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "30–31",
+            "section": "Third class of the people of Mecca; Entry 1576",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "walid-ibn-abdullah-abi-mughith",
+      "names": [
+        {
+          "value": "الوليد بن عبد الله بن أبي مغيث",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Walīd ibn ʿAbd Allāh ibn Abī Mughīth",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "31",
+            "section": "Third class of the people of Mecca; Entry 1577",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abdurrahman-ibn-ayman",
+      "names": [
+        {
+          "value": "عبد الرحمن بن أيمن",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Raḥmān ibn Ayman",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "31",
+            "section": "Third class of the people of Mecca; Entry 1578",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abdurrahman-ibn-mabad",
+      "names": [
+        {
+          "value": "عبد الرحمن بن معبد",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Raḥmān ibn Maʿbad",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "31",
+            "section": "Third class of the people of Mecca; Entry 1579",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-amr-al-qari",
+      "names": [
+        {
+          "value": "عبد الله بن عمرو القاري",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn ʿAmr al-Qārī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "31",
+            "section": "Third class of the people of Mecca; Entry 1580",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "qays-ibn-sad",
+      "names": [
+        {
+          "value": "قيس بن سعد",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Qays ibn Saʿd (Abū ʿUbayd Allāh)",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "31",
+            "section": "Third class of the people of Mecca; Entry 1581",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "sulayman-al-ahwal",
+      "names": [
+        {
+          "value": "سليمان الأحول",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Sulaymān al-Aḥwal",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "32",
+            "section": "Third class of the people of Mecca; Entry 1583",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abd-al-hamid-ibn-rafi",
+      "names": [
+        {
+          "value": "عبد الحميد بن رافع",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Ḥamīd ibn Rāfiʿ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "32",
+            "section": "Third class of the people of Mecca; Entry 1584",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "hisham-ibn-hujayr",
+      "names": [
+        {
+          "value": "هشام بن حجير",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Hishām ibn Ḥujayr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "32",
+            "section": "Third class of the people of Mecca; Entry 1585",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "ibrahim-ibn-maysara",
+      "names": [
+        {
+          "value": "إبراهيم بن ميسرة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ibrāhīm ibn Maysara",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "32",
+            "section": "Third class of the people of Mecca; Entry 1586",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abdurrahman-ibn-abdullah-abi-ammar",
+      "names": [
+        {
+          "value": "عبد الرحمن بن عبد الله بن أبي عمار",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Raḥmān ibn ʿAbd Allāh ibn Abī ʿAmmār",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "32",
+            "section": "Third class of the people of Mecca; Entry 1587",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "khallad-ibn-al-shaykh",
+      "names": [
+        {
+          "value": "خلاد بن الشيخ",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Khallād ibn al-Shaykh",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "32",
+            "section": "Third class of the people of Mecca; Entry 1588",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-kathir-al-dari",
+      "names": [
+        {
+          "value": "عبد الله بن كثير الداري",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Kathīr al-Dārī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "32",
+            "section": "Third class of the people of Mecca; Entry 1589",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "ismail-ibn-kathir",
+      "names": [
+        {
+          "value": "إسماعيل بن كثير",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ismāʿīl ibn Kathīr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "32–33",
+            "section": "Third class of the people of Mecca; Entry 1590",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "kathir-ibn-kathir",
+      "names": [
+        {
+          "value": "كثير بن كثير بن المطلب بن أبي وداعة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Kathīr ibn Kathīr ibn al-Muṭṭalib",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "33",
+            "section": "Third class of the people of Mecca; Entry 1591",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "sadiq-ibn-musa",
+      "names": [
+        {
+          "value": "صديق بن موسى بن عبد الله بن الزبير بن العوام",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ṣadīq ibn Mūsā ibn ʿAbd Allāh ibn al-Zubayr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "33",
+            "section": "Third class of the people of Mecca; Entry 1592",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "sadaqa-ibn-yasar",
+      "names": [
+        {
+          "value": "صدقة بن يسار",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ṣadaqa ibn Yasār",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "33",
+            "section": "Third class of the people of Mecca; Entry 1593",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-abd-alrahman-abi-husayn",
+      "names": [
+        {
+          "value": "عبد الله بن عبد الرحمن بن أبي حسين",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn ʿAbd al-Raḥmān ibn Abī Ḥusayn",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "33",
+            "section": "Third class of the people of Mecca; Entry 1594",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "umar-ibn-said-abi-husayn",
+      "names": [
+        {
+          "value": "عمر بن سعيد بن أبي حسين",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUmar ibn Saʿīd ibn Abī Ḥusayn",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "33",
+            "section": "Third class of the people of Mecca; Entry 1595",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "uthman-ibn-abi-sulayman",
+      "names": [
+        {
+          "value": "عثمان بن أبي سليمان بن جبير بن مطعم",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUthmān ibn Abī Sulaymān ibn Jubayr ibn Muṭʿim",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "33",
+            "section": "Third class of the people of Mecca; Entry 1596",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "humayd-ibn-qays-al-araj",
+      "names": [
+        {
+          "value": "حميد بن قيس الأعرج",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ḥumayd ibn Qays al-Aʿraj",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "33–34",
+            "section": "Third class of the people of Mecca; Entry 1597",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "umar-ibn-qays-sandal",
+      "names": [
+        {
+          "value": "عمر بن قيس (سندل)",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUmar ibn Qays (Sandal)",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "34",
+            "section": "Third class of the people of Mecca; Entry 1598",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "mansur-ibn-abd-alrahman",
+      "names": [
+        {
+          "value": "منصور بن عبد الرحمن بن طلحة بن الحارث بن طلحة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Manṣūr ibn ʿAbd al-Raḥmān ibn Ṭalḥa",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "34",
+            "section": "Third class of the people of Mecca; Entry 1599",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "said-ibn-abi-salih",
+      "names": [
+        {
+          "value": "سعيد بن أبي صالح",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Saʿīd ibn Abī Ṣāliḥ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "34",
+            "section": "Third class of the people of Mecca; Entry 1600",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-uthman-ibn-khuthaym",
+      "names": [
+        {
+          "value": "عبد الله بن عثمان بن خثيم",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn ʿUthmān ibn Khuthaym",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "34",
+            "section": "Third class of the people of Mecca; Entry 1601",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "dawud-ibn-abi-asim",
+      "names": [
+        {
+          "value": "داود بن أبي عاصم الثقفي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Dāwūd ibn Abī ʿĀṣim al-Thaqafī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "34",
+            "section": "Third class of the people of Mecca; Entry 1602",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "muzahim-ibn-abi-muzahim",
+      "names": [
+        {
+          "value": "مزاحم بن أبي مزاحم",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muzāḥim ibn Abī Muzāḥim",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "35",
+            "section": "Third class of the people of Mecca; Entry 1603",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "musab-ibn-shayba",
+      "names": [
+        {
+          "value": "مصعب بن شيبة بن جبير بن شيبة بن عثمان بن أبي طلحة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muṣʿab ibn Shayba ibn Jubayr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "35",
+            "section": "Third class of the people of Mecca; Entry 1604",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "yahya-ibn-abdullah-sayfi",
+      "names": [
+        {
+          "value": "يحيى بن عبد الله بن صيفي المخزومي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Yaḥyā ibn ʿAbd Allāh ibn Ṣayfī al-Makhzūmī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "35",
+            "section": "Third class of the people of Mecca; Entry 1605",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "wuhayb-ibn-al-ward",
+      "names": [
+        {
+          "value": "وهيب بن الورد بن أبي الورد",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Wuhayb ibn al-Ward (ʿAbd al-Wahhāb)",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "35",
+            "section": "Third class of the people of Mecca; Entry 1606",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abd-al-jabbar-ibn-al-ward",
+      "names": [
+        {
+          "value": "عبد الجبار بن الورد",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Jabbār ibn al-Ward",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "35",
+            "section": "Third class of the people of Mecca; Entry 1607",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "khalid-ibn-mudarris",
+      "names": [
+        {
+          "value": "خالد بن مضرس",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Khālid ibn Muḍarris",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "35",
+            "section": "Third class of the people of Mecca; Entry 1608",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "sulayman-freedman-banu-barasa",
+      "names": [
+        {
+          "value": "سليمان",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Sulaymān, freedman of Banū al-Barṣāʾ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "35",
+            "section": "Third class of the people of Mecca; Entry 1609; personal name not supplied",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "amr-ibn-yahya-qamitta",
+      "names": [
+        {
+          "value": "عمرو بن يحيى بن قمطة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAmr ibn Yaḥyā ibn Qamiṭṭa",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "35",
+            "section": "Third class of the people of Mecca; Entry 1610",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "yaqub-ibn-ata",
+      "names": [
+        {
+          "value": "يعقوب بن عطاء بن أبي رباح",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Yaʿqūb ibn ʿAṭāʾ ibn Abī Rabāḥ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "35",
+            "section": "Third class of the people of Mecca; Entry 1611",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-freedman-asma",
+      "names": [
+        {
+          "value": "عبد الله",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh, freedman of Asmāʾ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "35",
+            "section": "Third class of the people of Mecca; Entry 1612; identity incomplete",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abdurrahman-ibn-farrukh",
+      "names": [
+        {
+          "value": "عبد الرحمن بن فروخ",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Raḥmān ibn Farrūkh",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "35",
+            "section": "Third class of the people of Mecca; Entry 1613",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "manbuth-ibn-abi-sulayman",
+      "names": [
+        {
+          "value": "منبوذ بن أبي سليمان",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Manbūdh ibn Abī Sulaymān",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "35",
+            "section": "Third class of the people of Mecca; Entry 1614",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "wardan-makki",
+      "names": [
+        {
+          "value": "وردان",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Wardān, the goldsmith of Mecca",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "35",
+            "section": "Third class of the people of Mecca; Entry 1615",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "zurzur",
+      "names": [
+        {
+          "value": "زرزر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Zurzur",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "36",
+            "section": "Third class of the people of Mecca; Entry 1616",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abd-al-wahid-ibn-ayman",
+      "names": [
+        {
+          "value": "عبد الواحد بن أيمن",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Wāḥid ibn Ayman",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "36",
+            "section": "Third class of the people of Mecca; Entry 1617",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "muhammad-ibn-sharik",
+      "names": [
+        {
+          "value": "محمد بن شريك",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn Sharīk",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the third class of Mecca; this class label is retained but generation assignment is deliberately left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "36",
+            "section": "Third class of the people of Mecca; Entry 1618",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "waki-ibn-al-jarrah",
+      "names": [
+        {
+          "value": "وكيع بن الجراح",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Wakīʿ ibn al-Jarrāḥ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "other",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "36",
+            "section": "Third class of the people of Mecca; Named as a transmitter from Muḥammad ibn Sharīk in entry 1618",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "al-fadl-ibn-dukayn",
+      "names": [
+        {
+          "value": "الفضل بن دكين",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Faḍl ibn Dukayn (Abū Nuʿaym)",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "other",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "36",
+            "section": "Third class of the people of Mecca; Named as a transmitter from Muḥammad ibn Sharīk in entry 1618",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
     }
   ],
   "claims": [
@@ -24521,6 +26253,240 @@
       "status": "source_located",
       "confidence": "high",
       "reviewNotes": "Explicit student list in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-jabir-from-abu-zubayr",
+      "subjectId": "jabir-ibn-abdullah",
+      "objectId": "abu-al-zubayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "29–30",
+        "section": "Third class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "Abū al-Zubayr was among those who heard Jabir ibn ʿAbd Allāh relate hadith to them.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "The entry quotes Abū al-Zubayr describing his group attending Jabir's hadith sessions; relation recorded as narration, not merely contemporaneity. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-abu-zubayr-from-sufyan-uyayna",
+      "subjectId": "abu-al-zubayr",
+      "objectId": "sufyan-ibn-uyayna",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "30",
+        "section": "Third class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "Sufyān ibn ʿUyayna narrated from Abū al-Zubayr.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit chain: Ibn ʿUyayna from Abū al-Zubayr. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-ubaydullah-abi-yazid-from-ibn-jurayj",
+      "subjectId": "ubaydullah-ibn-abi-yazid",
+      "objectId": "abd-al-malik-ibn-abd-al-aziz-ibn-jurayj",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "30–31",
+        "section": "Third class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "Ibn Jurayj narrated from ʿUbayd Allāh ibn Abī Yazīd.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Ibn Saʿd explicitly lists Ibn Jurayj among those who narrated from him. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-ubaydullah-abi-yazid-from-sufyan",
+      "subjectId": "ubaydullah-ibn-abi-yazid",
+      "objectId": "sufyan-ibn-uyayna",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "30–31",
+        "section": "Third class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "Sufyān ibn ʿUyayna narrated from ʿUbayd Allāh ibn Abī Yazīd.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Ibn Saʿd explicitly lists Sufyān ibn ʿUyayna among those who narrated from him. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-sufyan-heard-ubaydullah-abi-yazid",
+      "subjectId": "ubaydullah-ibn-abi-yazid",
+      "objectId": "sufyan-ibn-uyayna",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "30–31",
+        "section": "Third class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "Sufyān ibn ʿUyayna says that he heard hadiths directly from ʿUbayd Allāh ibn Abī Yazīd.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "The narrative explicitly describes Sufyān hearing hadith from him; this is retained separately from the general narration claim. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-sufyan-thawri-from-abd-al-hamid-rafi",
+      "subjectId": "sufyan-al-thawri",
+      "objectId": "abd-al-hamid-ibn-rafi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "32",
+        "section": "Third class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "ʿAbd al-Ḥamīd ibn Rāfiʿ narrated from Sufyān al-Thawrī.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit statement in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-sufyan-uyayna-from-kathir-kathir",
+      "subjectId": "kathir-ibn-kathir",
+      "objectId": "sufyan-ibn-uyayna",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "33",
+        "section": "Third class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "Sufyān ibn ʿUyayna saw Kathīr ibn Kathīr and narrated from him.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit statement in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-ibn-mubarak-from-wuhayb-ward",
+      "subjectId": "wuhayb-ibn-al-ward",
+      "objectId": "abdullah-ibn-al-mubarak",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "35",
+        "section": "Third class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "ʿAbd Allāh ibn al-Mubārak narrated from Wuhayb ibn al-Ward.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit student list in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-ibn-uyayna-from-manbuth",
+      "subjectId": "manbuth-ibn-abi-sulayman",
+      "objectId": "sufyan-ibn-uyayna",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "35",
+        "section": "Third class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "Ibn ʿUyayna narrated from Manbūdh ibn Abī Sulaymān.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit statement in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-sufyan-uyayna-from-wardan",
+      "subjectId": "wardan-makki",
+      "objectId": "sufyan-ibn-uyayna",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "35",
+        "section": "Third class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "Sufyān ibn ʿUyayna narrated from Wardān.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit statement in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-mujahid-read-humayd",
+      "subjectId": "mujahid-ibn-jabr",
+      "objectId": "humayd-ibn-qays-al-araj",
+      "relationType": "read_to",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "33–34",
+        "section": "Third class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "Ḥumayd al-Aʿraj had recited before Mujāhid.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "The wording indicates Qurʾānic recitation before Mujāhid; it is classified as read_to. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-waki-from-muhammad-sharik",
+      "subjectId": "muhammad-ibn-sharik",
+      "objectId": "waki-ibn-al-jarrah",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "36",
+        "section": "Third class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "Wakīʿ ibn al-Jarrāḥ narrated from Muḥammad ibn Sharīk.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit statement in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-abu-nuaym-from-muhammad-sharik",
+      "subjectId": "muhammad-ibn-sharik",
+      "objectId": "al-fadl-ibn-dukayn",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "36",
+        "section": "Third class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "Abū Nuʿaym al-Faḍl ibn Dukayn narrated from Muḥammad ibn Sharīk.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit statement in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
     }
   ]
 }
