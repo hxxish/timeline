@@ -83,6 +83,15 @@
       "deathAH": 852,
       "sourceType": "rijal",
       "notes": "Later narrator synthesis; use as a finding aid and cross-check, not as a substitute for recording the earlier source cited."
+    },
+    {
+      "id": "ibn-asakir-tarikh-dimashq",
+      "author": "Ibn ʿAsākir",
+      "title": "Tārīkh Madīnat Dimashq",
+      "deathAH": 571,
+      "sourceType": "history",
+      "url": "https://demshqhis.blogspot.com/2022/06/14-15.html",
+      "notes": "Later historical compilation. Use as a route to earlier reports and preserve its chain/attribution; do not treat every report as independently verified."
     }
   ],
   "people": [
@@ -8048,6 +8057,17 @@
           "status": "source_located",
           "wordingType": "not_transcribed",
           "notes": "Named in Ibn Saʿd's third-class Medinan section."
+        },
+        {
+          "sourceId": "ibn-asakir-tarikh-dimashq",
+          "locator": {
+            "section": "Report of Ziyād ibn Mīnā's narration",
+            "digitalUrl": "https://demshqhis.blogspot.com/2022/06/14-15.html"
+          },
+          "status": "source_located",
+          "wordingType": "direct",
+          "arabicText": "عن زياد بن مينا عن أبي سعد بن أبي فضالة وكانت له صحبة",
+          "notes": "Later source preserves an additional teacher/source link to Abū Saʿd ibn Abī Faḍāla."
         }
       ]
     },
@@ -8114,6 +8134,38 @@
           "status": "source_located",
           "wordingType": "not_transcribed",
           "notes": "Named in Ibn Saʿd's third-class Medinan section."
+        }
+      ]
+    },
+    {
+      "id": "abu-sad-ibn-abi-fadala",
+      "names": [
+        {
+          "value": "أبو سعد بن أبي فضالة الأنصاري",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-asakir-tarikh-dimashq"
+        },
+        {
+          "value": "Abū Saʿd ibn Abī Faḍāla al-Anṣārī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-asakir-tarikh-dimashq"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "probable",
+      "evidence": [
+        {
+          "sourceId": "ibn-asakir-tarikh-dimashq",
+          "locator": {
+            "section": "Report of Ziyād ibn Mīnā's narration",
+            "digitalUrl": "https://demshqhis.blogspot.com/2022/06/14-15.html"
+          },
+          "status": "source_located",
+          "wordingType": "direct",
+          "arabicText": "عن زياد بن مينا عن أبي سعد بن أبي فضالة وكانت له صحبة",
+          "notes": "Ibn ʿAsākir's quoted report explicitly describes Abū Saʿd ibn Abī Faḍāla as a Companion. Confirm identity in al-Isāba and earlier sources."
         }
       ]
     }
@@ -12725,6 +12777,23 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "Explicit student statement in Ibn Saʿd."
+    },
+    {
+      "id": "ibn-asakir-ziyad-from-abu-sad",
+      "subjectId": "abu-sad-ibn-abi-fadala",
+      "objectId": "ziyad-ibn-mina",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-asakir-tarikh-dimashq",
+      "locator": {
+        "section": "Report of Ziyād ibn Mīnā's narration",
+        "digitalUrl": "https://demshqhis.blogspot.com/2022/06/14-15.html"
+      },
+      "arabicText": "عن زياد بن مينا عن أبي سعد بن أبي فضالة وكانت له صحبة",
+      "translation": "The report gives Ziyād ibn Mīnā narrating from Abū Saʿd ibn Abī Faḍāla, who is described as a Companion.",
+      "wordingType": "direct",
+      "status": "source_located",
+      "confidence": "medium",
+      "reviewNotes": "Later source quoting an earlier transmission route. The original source and exact edition/page still need recovery."
     }
   ]
 }
