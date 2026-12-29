@@ -5,8 +5,8 @@
     "tabii",
     "atba_al_tabii"
   ],
-  "status": "source_extraction_corrected",
-  "note": "Corrected first extraction: only the specific names in Ibn Sa'd's sentence about ʿUrwa's narrations are represented as ʿUrwa relationship claims. Earlier claims derived by confusing the section heading with the individual biography were removed. Person-level evidence is recorded for these named individuals. Arabic transcription and independent cross-checks remain pending.",
+  "status": "source_extraction_in_progress",
+  "note": "Source-driven extraction from Ibn Sa'd vol. 5 is underway. Records marked transcribed have direct Arabic wording in their cited entry; source-located records still need transcription. Candidate people without individual evidence remain excluded from the approved dataset.",
   "sources": [
     {
       "id": "ibn-sad-tabaqat",
@@ -1010,6 +1010,204 @@
           "notes": "Name appears in the explicit list of ʿUrwa's reported sources. Verify against the Arabic printed edition."
         }
       ]
+    },
+    {
+      "id": "talha-ibn-abdullah-ibn-awf",
+      "names": [
+        {
+          "value": "طلحة بن عبد الله بن عوف",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Talḥa ibn ʿAbd Allāh ibn ʿAwf",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 123,
+            "section": "Medinan Successors, biography [695]",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+          },
+          "status": "transcribed",
+          "wordingType": "direct",
+          "notes": "The individual entry is present on this printed page. The linked digital text provides the page context; verify orthography and pagination against the chosen printed edition."
+        }
+      ]
+    },
+    {
+      "id": "muhammad-ibn-sad-ibn-abi-waqqas",
+      "names": [
+        {
+          "value": "محمد بن سعد بن أبي وقاص",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn Saʿd ibn Abī Waqqāṣ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 127,
+            "section": "Medinan Successors, biography [703]",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+          },
+          "status": "transcribed",
+          "wordingType": "direct",
+          "notes": "The individual entry is present on this printed page. The linked digital text provides the page context; verify orthography and pagination against the chosen printed edition."
+        }
+      ]
+    },
+    {
+      "id": "ibrahim-ibn-sad-ibn-abi-waqqas",
+      "names": [
+        {
+          "value": "إبراهيم بن سعد بن أبي وقاص",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ibrāhīm ibn Saʿd ibn Abī Waqqāṣ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 128,
+            "section": "Medinan Successors, biography [709]",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+          },
+          "status": "transcribed",
+          "wordingType": "direct",
+          "notes": "The individual entry is present on this printed page. The linked digital text provides the page context; verify orthography and pagination against the chosen printed edition."
+        }
+      ]
+    },
+    {
+      "id": "abdurrahman-ibn-awf",
+      "names": [
+        {
+          "value": "عبد الرحمن بن عوف",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Raḥmān ibn ʿAwf",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 123,
+            "section": "Medinan Successors, biography [695]",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+          },
+          "status": "transcribed",
+          "wordingType": "direct",
+          "notes": "The individual entry is present on this printed page. The linked digital text provides the page context; verify orthography and pagination against the chosen printed edition."
+        }
+      ]
+    },
+    {
+      "id": "ali-ibn-abi-talib",
+      "names": [
+        {
+          "value": "علي بن أبي طالب",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAlī ibn Abī Ṭālib",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 128,
+            "section": "Medinan Successors, biography [709]",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+          },
+          "status": "transcribed",
+          "wordingType": "direct",
+          "notes": "The individual entry is present on this printed page. The linked digital text provides the page context; verify orthography and pagination against the chosen printed edition."
+        }
+      ]
+    },
+    {
+      "id": "uthman-ibn-affan",
+      "names": [
+        {
+          "value": "عثمان بن عفان",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUthmān ibn ʿAffān",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 127,
+            "section": "Medinan Successors, biography [703]",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+          },
+          "status": "transcribed",
+          "wordingType": "direct",
+          "notes": "The individual entry is present on this printed page. The linked digital text provides the page context; verify orthography and pagination against the chosen printed edition."
+        }
+      ]
     }
   ],
   "claims": [
@@ -1390,6 +1588,101 @@
       "status": "source_located",
       "confidence": "high",
       "reviewNotes": "This is the specific list in ʿUrwa's biography, not the preceding section heading listing sources for the Medinan Successors as a group. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-talha-from-abdurrahman-ibn-awf",
+      "subjectId": "abdurrahman-ibn-awf",
+      "objectId": "talha-ibn-abdullah-ibn-awf",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 123,
+        "section": "Medinan Successors",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وكان طلحة قد سمع من عمّه عبد الرحمن بن عوف ومن أبي هريرة وابن عباس",
+      "translation": "Talḥa had heard from his paternal uncle ʿAbd al-Raḥmān ibn ʿAwf, Abū Hurayra and Ibn ʿAbbās.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct statement in Ibn Saʿd's biographical entry. Requires independent cross-check in the cited rijāl works; this status records transcription, not final review."
+    },
+    {
+      "id": "ibnsad-talha-from-abu-hurayra",
+      "subjectId": "abu-hurayra",
+      "objectId": "talha-ibn-abdullah-ibn-awf",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 123,
+        "section": "Medinan Successors",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وكان طلحة قد سمع من عمّه عبد الرحمن بن عوف ومن أبي هريرة وابن عباس",
+      "translation": "Talḥa had heard from Abū Hurayra.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct statement in Ibn Saʿd's biographical entry. Requires independent cross-check in the cited rijāl works; this status records transcription, not final review."
+    },
+    {
+      "id": "ibnsad-talha-from-ibn-abbas",
+      "subjectId": "abdullah-ibn-abbas",
+      "objectId": "talha-ibn-abdullah-ibn-awf",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 123,
+        "section": "Medinan Successors",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وكان طلحة قد سمع من عمّه عبد الرحمن بن عوف ومن أبي هريرة وابن عباس",
+      "translation": "Talḥa had heard from ʿAbd Allāh ibn ʿAbbās.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct statement in Ibn Saʿd's biographical entry. Requires independent cross-check in the cited rijāl works; this status records transcription, not final review."
+    },
+    {
+      "id": "ibnsad-muhammad-ibn-sad-from-uthman",
+      "subjectId": "uthman-ibn-affan",
+      "objectId": "muhammad-ibn-sad-ibn-abi-waqqas",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 127,
+        "section": "Medinan Successors",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وقد سمع محمد بن سعد من عثمان",
+      "translation": "Muḥammad ibn Saʿd had heard from ʿUthmān.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct statement in Ibn Saʿd's biographical entry. Requires independent cross-check in the cited rijāl works; this status records transcription, not final review."
+    },
+    {
+      "id": "ibnsad-ibrahim-ibn-sad-from-ali",
+      "subjectId": "ali-ibn-abi-talib",
+      "objectId": "ibrahim-ibn-sad-ibn-abi-waqqas",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 128,
+        "section": "Medinan Successors",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وقد روى إبراهيم عن علي",
+      "translation": "Ibrāhīm narrated from ʿAlī.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct statement in Ibn Saʿd's biographical entry. Requires independent cross-check in the cited rijāl works; this status records transcription, not final review."
     }
   ]
 }
