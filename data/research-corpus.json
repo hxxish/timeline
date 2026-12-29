@@ -5911,6 +5911,19 @@
           "status": "source_located",
           "wordingType": "not_transcribed",
           "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
+        },
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 8,
+            "page": 452,
+            "section": "Entry 2070",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/2170/p/3554"
+          },
+          "status": "cross_checked",
+          "wordingType": "direct",
+          "arabicText": "روى عن ابن عمر وأبي سعيد الخدري وأبي هريرة وعائشة روى عنه الزهري ومالك بن أنس وأيوب السختياني وعبيد الله بن عمر",
+          "notes": "Ibn Abī Ḥātim independently confirms four sources and four students for Nāfiʿ."
         }
       ],
       "death": [
@@ -7230,6 +7243,171 @@
           "status": "source_located",
           "wordingType": "not_transcribed",
           "notes": "Named as a transmitter from Saʿīd al-Maqburī; exact identity requires checking."
+        }
+      ]
+    },
+    {
+      "id": "ayyub-al-sakhtiyani",
+      "names": [
+        {
+          "value": "أيوب السختياني",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-abi-hatim-jarh"
+        },
+        {
+          "value": "Ayyūb al-Sakhtiyānī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-abi-hatim-jarh"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 8,
+            "page": 452,
+            "section": "Entry 2070: Nāfiʿ mawla ʿAbd Allāh ibn ʿUmar",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/2170/p/3554"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Abī Ḥātim's entry for Nāfiʿ; identities with common names require cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "ubaydullah-ibn-umar-al-umari",
+      "names": [
+        {
+          "value": "عبيد الله بن عمر العمري",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-abi-hatim-jarh"
+        },
+        {
+          "value": "ʿUbayd Allāh ibn ʿUmar al-ʿUmarī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-abi-hatim-jarh"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 8,
+            "page": 452,
+            "section": "Entry 2070: Nāfiʿ mawla ʿAbd Allāh ibn ʿUmar",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/2170/p/3554"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Abī Ḥātim's entry for Nāfiʿ; identities with common names require cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-nafi-mawla-ibn-umar",
+      "names": [
+        {
+          "value": "عبد الله بن نافع مولى ابن عمر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-abi-hatim-jarh"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Nāfiʿ, freedman of Ibn ʿUmar",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-abi-hatim-jarh"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 8,
+            "page": 452,
+            "section": "Entry 2070: Nāfiʿ mawla ʿAbd Allāh ibn ʿUmar",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/2170/p/3554"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Abī Ḥātim's entry for Nāfiʿ; identities with common names require cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "ibn-abi-fudayk",
+      "names": [
+        {
+          "value": "محمد بن إسماعيل بن أبي فديك",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-abi-hatim-jarh"
+        },
+        {
+          "value": "Muḥammad ibn Ismāʿīl ibn Abī Fudayk",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-abi-hatim-jarh"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 8,
+            "page": 452,
+            "section": "Entry 2070: Nāfiʿ mawla ʿAbd Allāh ibn ʿUmar",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/2170/p/3554"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Abī Ḥātim's entry for Nāfiʿ; identities with common names require cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "abu-bakr-al-hanafi",
+      "names": [
+        {
+          "value": "أبو بكر الحنفي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-abi-hatim-jarh"
+        },
+        {
+          "value": "Abū Bakr al-Ḥanafī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-abi-hatim-jarh"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "evidence": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 8,
+            "page": 452,
+            "section": "Entry 2070: Nāfiʿ mawla ʿAbd Allāh ibn ʿUmar",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/2170/p/3554"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Abī Ḥātim's entry for Nāfiʿ; identities with common names require cross-checking."
         }
       ]
     }
@@ -10659,7 +10837,22 @@
       "wordingType": "direct",
       "status": "transcribed",
       "confidence": "high",
-      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification.",
+      "corroborations": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 8,
+            "page": 452,
+            "section": "Entry 2070",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/2170/p/3554"
+          },
+          "arabicText": "روى عن ابن عمر وأبي سعيد الخدري وأبي هريرة وعائشة",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "Ibn Abī Ḥātim independently includes this Companion in Nāfiʿ's sources."
+        }
+      ]
     },
     {
       "id": "ibnsad-nafi-mawla-from-abu-hurayra",
@@ -10678,7 +10871,22 @@
       "wordingType": "direct",
       "status": "transcribed",
       "confidence": "high",
-      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification.",
+      "corroborations": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 8,
+            "page": 452,
+            "section": "Entry 2070",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/2170/p/3554"
+          },
+          "arabicText": "روى عن ابن عمر وأبي سعيد الخدري وأبي هريرة وعائشة",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "Ibn Abī Ḥātim independently includes this Companion in Nāfiʿ's sources."
+        }
+      ]
     },
     {
       "id": "ibnsad-nafi-mawla-from-rabi-bint-muawwidh",
@@ -11526,6 +11734,177 @@
       "status": "transcribed",
       "confidence": "low",
       "reviewNotes": "Direct student list in Ibn Abī Ḥātim. ʿAbd al-Raḥmān ibn Isḥāq remains unresolved pending identity matching."
+    },
+    {
+      "id": "ibnabi-hatim-nafi-from-abu-said",
+      "subjectId": "abu-said-al-khudri",
+      "objectId": "nafi-mawla-ibn-umar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 452,
+        "section": "Entry 2070: Nāfiʿ mawla ʿAbd Allāh ibn ʿUmar",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/2170/p/3554"
+      },
+      "arabicText": "روى عن ابن عمر وأبي سعيد الخدري وأبي هريرة وعائشة روى عنه الزهري ومالك بن أنس وأيوب السختياني وعبيد الله بن عمر",
+      "translation": "Ibn Abī Ḥātim lists Abū Saʿīd al-Khudrī among Nāfiʿ's sources.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct teacher/student list in Ibn Abī Ḥātim. Links to ʿĀʾisha and Abū Saʿīd are additions to Ibn Saʿd's list; do not infer direct audition beyond the source's wording."
+    },
+    {
+      "id": "ibnabi-hatim-nafi-from-aisha",
+      "subjectId": "aisha-bint-abi-bakr",
+      "objectId": "nafi-mawla-ibn-umar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 452,
+        "section": "Entry 2070: Nāfiʿ mawla ʿAbd Allāh ibn ʿUmar",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/2170/p/3554"
+      },
+      "arabicText": "روى عن ابن عمر وأبي سعيد الخدري وأبي هريرة وعائشة روى عنه الزهري ومالك بن أنس وأيوب السختياني وعبيد الله بن عمر",
+      "translation": "Ibn Abī Ḥātim lists ʿĀʾisha among Nāfiʿ's sources.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct teacher/student list in Ibn Abī Ḥātim. Links to ʿĀʾisha and Abū Saʿīd are additions to Ibn Saʿd's list; do not infer direct audition beyond the source's wording."
+    },
+    {
+      "id": "ibnabi-hatim-zuhri-from-nafi",
+      "subjectId": "nafi-mawla-ibn-umar",
+      "objectId": "al-zuhri",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 452,
+        "section": "Entry 2070: Nāfiʿ mawla ʿAbd Allāh ibn ʿUmar",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/2170/p/3554"
+      },
+      "arabicText": "روى عن ابن عمر وأبي سعيد الخدري وأبي هريرة وعائشة روى عنه الزهري ومالك بن أنس وأيوب السختياني وعبيد الله بن عمر",
+      "translation": "Al-Zuhrī narrated from Nāfiʿ, the freedman of Ibn ʿUmar.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct teacher/student list in Ibn Abī Ḥātim. Links to ʿĀʾisha and Abū Saʿīd are additions to Ibn Saʿd's list; do not infer direct audition beyond the source's wording."
+    },
+    {
+      "id": "ibnabi-hatim-malik-from-nafi",
+      "subjectId": "nafi-mawla-ibn-umar",
+      "objectId": "malik-ibn-anas",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 452,
+        "section": "Entry 2070: Nāfiʿ mawla ʿAbd Allāh ibn ʿUmar",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/2170/p/3554"
+      },
+      "arabicText": "روى عن ابن عمر وأبي سعيد الخدري وأبي هريرة وعائشة روى عنه الزهري ومالك بن أنس وأيوب السختياني وعبيد الله بن عمر",
+      "translation": "Mālik ibn Anas narrated from Nāfiʿ, the freedman of Ibn ʿUmar.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct teacher/student list in Ibn Abī Ḥātim. Links to ʿĀʾisha and Abū Saʿīd are additions to Ibn Saʿd's list; do not infer direct audition beyond the source's wording."
+    },
+    {
+      "id": "ibnabi-hatim-ayyub-from-nafi",
+      "subjectId": "nafi-mawla-ibn-umar",
+      "objectId": "ayyub-al-sakhtiyani",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 452,
+        "section": "Entry 2070: Nāfiʿ mawla ʿAbd Allāh ibn ʿUmar",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/2170/p/3554"
+      },
+      "arabicText": "روى عن ابن عمر وأبي سعيد الخدري وأبي هريرة وعائشة روى عنه الزهري ومالك بن أنس وأيوب السختياني وعبيد الله بن عمر",
+      "translation": "Ayyūb al-Sakhtiyānī narrated from Nāfiʿ, the freedman of Ibn ʿUmar.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct teacher/student list in Ibn Abī Ḥātim. Links to ʿĀʾisha and Abū Saʿīd are additions to Ibn Saʿd's list; do not infer direct audition beyond the source's wording."
+    },
+    {
+      "id": "ibnabi-hatim-ubaydullah-from-nafi",
+      "subjectId": "nafi-mawla-ibn-umar",
+      "objectId": "ubaydullah-ibn-umar-al-umari",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 452,
+        "section": "Entry 2070: Nāfiʿ mawla ʿAbd Allāh ibn ʿUmar",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/2170/p/3554"
+      },
+      "arabicText": "روى عن ابن عمر وأبي سعيد الخدري وأبي هريرة وعائشة روى عنه الزهري ومالك بن أنس وأيوب السختياني وعبيد الله بن عمر",
+      "translation": "ʿUbayd Allāh ibn ʿUmar narrated from Nāfiʿ, the freedman of Ibn ʿUmar.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct teacher/student list in Ibn Abī Ḥātim. Links to ʿĀʾisha and Abū Saʿīd are additions to Ibn Saʿd's list; do not infer direct audition beyond the source's wording."
+    },
+    {
+      "id": "ibnabi-hatim-abdullah-from-nafi",
+      "subjectId": "nafi-mawla-ibn-umar",
+      "objectId": "abdullah-ibn-nafi-mawla-ibn-umar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 452,
+        "section": "Entry 2070: Nāfiʿ mawla ʿAbd Allāh ibn ʿUmar",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/2170/p/3554"
+      },
+      "arabicText": "روى عن ابن عمر وأبي سعيد الخدري وأبي هريرة وعائشة روى عنه الزهري ومالك بن أنس وأيوب السختياني وعبيد الله بن عمر",
+      "translation": "ʿAbd Allāh ibn Nāfiʿ narrated from his father, Nāfiʿ.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct teacher/student list in Ibn Abī Ḥātim. Links to ʿĀʾisha and Abū Saʿīd are additions to Ibn Saʿd's list; do not infer direct audition beyond the source's wording."
+    },
+    {
+      "id": "ibnabi-hatim-abu-bakr-from-abdullah-nafi",
+      "subjectId": "abdullah-ibn-nafi-mawla-ibn-umar",
+      "objectId": "abu-bakr-al-hanafi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 452,
+        "section": "Entry 2070: Nāfiʿ mawla ʿAbd Allāh ibn ʿUmar",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/2170/p/3554"
+      },
+      "arabicText": "روى عن ابن عمر وأبي سعيد الخدري وأبي هريرة وعائشة روى عنه الزهري ومالك بن أنس وأيوب السختياني وعبيد الله بن عمر",
+      "translation": "Abū Bakr al-Ḥanafī narrated from ʿAbd Allāh ibn Nāfiʿ.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "low",
+      "reviewNotes": "Direct teacher/student list in Ibn Abī Ḥātim. Links to ʿĀʾisha and Abū Saʿīd are additions to Ibn Saʿd's list; do not infer direct audition beyond the source's wording."
+    },
+    {
+      "id": "ibnabi-hatim-ibn-abi-fudayk-from-abdullah-nafi",
+      "subjectId": "abdullah-ibn-nafi-mawla-ibn-umar",
+      "objectId": "ibn-abi-fudayk",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 452,
+        "section": "Entry 2070: Nāfiʿ mawla ʿAbd Allāh ibn ʿUmar",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/2170/p/3554"
+      },
+      "arabicText": "روى عن ابن عمر وأبي سعيد الخدري وأبي هريرة وعائشة روى عنه الزهري ومالك بن أنس وأيوب السختياني وعبيد الله بن عمر",
+      "translation": "Ibn Abī Fudayk narrated from ʿAbd Allāh ibn Nāfiʿ.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct teacher/student list in Ibn Abī Ḥātim. Links to ʿĀʾisha and Abū Saʿīd are additions to Ibn Saʿd's list; do not infer direct audition beyond the source's wording."
     }
   ]
 }
