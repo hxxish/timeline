@@ -30,7 +30,7 @@ function App() {
   const connected = new Set([current.id, ...teachers.map((p) => p.id), ...students.map((p) => p.id)])
   const layout = useMemo(() => {
     const points: Record<string, { x: number; y: number }> = {}
-    let y = 58
+    let y = 42
     regions.forEach(([region, ids]) => {
       const members = scholars.filter((p) => ids.split(' ').includes(p.id)).sort((a, b) => a.death - b.death)
       const rows: number[] = []
@@ -38,10 +38,10 @@ function App() {
         const x = xFor(p.death, zoom)
         let row = 0
         while (rows[row] !== undefined && rows[row] > x - 22) row++
-        rows[row] = x + Math.max(88, p.name.length * 5.3 + 28)
-        points[p.id] = { x, y: y + row * 27 }
+        rows[row] = x + Math.max(72, p.name.length * 4.6 + 22)
+        points[p.id] = { x, y: y + row * 19 }
       })
-      y += Math.max(1, rows.length) * 27 + 48
+      y += Math.max(1, rows.length) * 19 + 26
     })
     return { points, height: y + 20, width: xFor(1450, zoom) + 220 }
   }, [zoom])
