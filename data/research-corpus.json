@@ -8017,6 +8017,105 @@
           "notes": "Individual entry in Ibn Saʿd. The source gives genealogy and biographical remarks; no teacher/student link is inferred where none is stated."
         }
       ]
+    },
+    {
+      "id": "ziyad-ibn-mina",
+      "names": [
+        {
+          "value": "زياد بن مينا مولى أشجع",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ziyād ibn Mīnā, freedman of Ashjaʿ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 238,
+            "section": "Entry 971: Ziyād ibn Mīnā",
+            "digitalUrl": "https://khzanah.com/books/1686/text/ar/159"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section."
+        }
+      ]
+    },
+    {
+      "id": "said-ibn-mina",
+      "names": [
+        {
+          "value": "سعيد بن مينا",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Saʿīd ibn Mīnā",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 238,
+            "section": "Entry 972: Saʿīd ibn Mīnā",
+            "digitalUrl": "https://khzanah.com/books/1686/text/ar/159"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section."
+        }
+      ]
+    },
+    {
+      "id": "abd-al-hamid-ibn-jafar",
+      "names": [
+        {
+          "value": "عبد الحميد بن جعفر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Ḥamīd ibn Jaʿfar",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 238,
+            "section": "Entry 972: Saʿīd ibn Mīnā",
+            "digitalUrl": "https://khzanah.com/books/1686/text/ar/159"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section."
+        }
+      ]
     }
   ],
   "claims": [
@@ -12607,6 +12706,25 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "The wording is 'I saw'; this records sighting/encounter only and is not a teacher-student link."
+    },
+    {
+      "id": "ibnsad-abd-al-hamid-from-ziyad-mina",
+      "subjectId": "ziyad-ibn-mina",
+      "objectId": "abd-al-hamid-ibn-jafar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 238,
+        "section": "Entry 971: Ziyād ibn Mīnā",
+        "digitalUrl": "https://khzanah.com/books/1686/text/ar/159"
+      },
+      "arabicText": "زياد بن مينا مولى لأشجع روى عنه عبد الحميد بن جعفر",
+      "translation": "ʿAbd al-Ḥamīd ibn Jaʿfar narrated from Ziyād ibn Mīnā.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit student statement in Ibn Saʿd."
     }
   ]
 }
