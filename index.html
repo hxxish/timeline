@@ -8,8 +8,6 @@
 <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--bg:#e8edec;--card:#fbfcfc;--ink:#17233f;--mute:#566076;--line:#b9c2c3;--t:#0f7c6c;--s:#a35f00;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1729;--card:#19233d;--ink:#e8ebf2;--mute:#9ea9c0;--line:#35436a;--t:#52cdb8;--s:#f0b447}}
-:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1729;--card:#19233d;--ink:#e8ebf2;--mute:#9ea9c0;--line:#35436a;--t:#52cdb8;--s:#f0b447}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 "Alegreya Sans",system-ui,sans-serif}
 header,section{padding:12px 16px}
@@ -37,7 +35,7 @@ g[data-p]{cursor:pointer;transition:opacity .3s}.dim{opacity:.22}
 :root{color-scheme:light}
 body{height:100dvh;overflow:hidden}
 header{height:112px;flex:0 0 112px;padding:9px 18px 8px;background:var(--bg);border-bottom:1px solid var(--line)}
-header h1{font-size:1.55rem;line-height:1.15}
+header h1{font-size:1.55rem;line-height:1.15}.build-tag{font:11px/1.2 "Alegreya Sans",system-ui,sans-serif;color:var(--mute);vertical-align:middle;margin-left:8px;font-weight:400}
 header>p{font-size:12px;margin:2px 0 5px}
 .toolbar{margin:5px 0 0;display:flex;align-items:center;gap:10px}
 .toolbar #q{min-width:210px}
@@ -75,7 +73,7 @@ header>p{font-size:12px;margin:2px 0 5px}
 </head>
 <body>
 <header>
-<h1>The Living Timeline</h1>
+<h1>The Living Timeline <span class="build-tag">Updated · 30 Dec 2026</span></h1>
 <p>Solid line: found in a named source online, awaiting a scholar’s review. Dashed line: not yet checked. Dates and placements are unchecked.</p>
 <div class="row toolbar"><input id="q" list="names" placeholder="Search a scholar" aria-label="Search a scholar"><datalist id="names"></datalist><button id="only" aria-pressed="false">Sourced links only</button><div class="zoom-tools"><button id="out" aria-label="Zoom out">−</button><button id="in" aria-label="Zoom in">+</button></div></div>
 </header>
@@ -475,7 +473,7 @@ function bindNetworkGestures(){
 function draw(move=true){timeline();network();if(move){const s=$('sc'),p=by[cur];s.scrollTo({left:p.x-s.clientWidth/2,top:p.y-s.clientHeight/2,behavior:'smooth'})}}
 function pick(id){if(id===cur){bio=!bio;network();return}trail.push(cur);cur=id;bio=false;draw()}
 $('books').innerHTML='<h2>Books and commentaries</h2>'+B.map(([w,a,[c,ca]])=>`<div class="row"><button data-p="${a}">${w}</button><span>explained by</span><button data-p="${ca}">${c}, ${by[ca].n}</button></div>`).join('');
-$('names').innerHTML=P.map(p=>`<option value="${p.n}">${p.ar}</option>`).join('');
+$('names').innerHTML=P.map(p=>`<option value="${p.n}">${p.ar}</option>`).join('')+'<option value="Muhammed ibn Abdul Wahhab">محمد بن عبد الوهاب</option>';
 const searchAliases={'muhammed ibn abdul wahhab':'ibnabdwahhab','muhammad ibn abdul wahhab':'ibnabdwahhab','ibn abdul wahhab':'ibnabdwahhab','abdul wahhab':'ibnabdwahhab'};
 $('q').addEventListener('change',e=>{const v=e.target.value.trim().toLowerCase(),alias=searchAliases[v],f=(alias&&by[alias])||(v&&(P.find(p=>p.n.toLowerCase()===v)||P.find(p=>p.n.toLowerCase().includes(v)||p.ar.includes(v))));if(f){if(f.id!==cur)pick(f.id);e.target.value=''}});
 document.addEventListener('click',e=>{const n=e.target.closest('[data-p]');
