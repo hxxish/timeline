@@ -2744,7 +2744,7 @@
         }
       ],
       "generation": "tabii",
-      "identityStatus": "identified",
+      "identityStatus": "probable",
       "evidence": [
         {
           "sourceId": "ibn-sad-tabaqat",
@@ -2758,7 +2758,8 @@
           "wordingType": "not_transcribed",
           "notes": "Specific individual biography or source-list mention; verify against the chosen printed edition."
         }
-      ]
+      ],
+      "notes": "Identity not fully resolved. Ibn Saʿd lists a Walīd ibn Abī al-Walīd who heard from ʿUthmān ibn ʿAffān. Ibn Abī Ḥātim has a same-named Walīd, mawla of ʿAbd Allāh ibn ʿUmar (also said mawla of the family of ʿUthmān), with a different teacher list. Keep these notices separate until a classical source explicitly equates them."
     },
     {
       "id": "abdullah-ibn-utba-ibn-masud",
@@ -4718,7 +4719,22 @@
       "wordingType": "direct",
       "status": "transcribed",
       "confidence": "high",
-      "reviewNotes": "Explicit source statement. Keep ʿAbd Allāh ibn ʿUtba ibn Masʿūd distinct from the different ʿAbd Allāh ibn ʿUtba ibn Ghazwān listed in the second-class section."
+      "reviewNotes": "Explicit source statement. Keep ʿAbd Allāh ibn ʿUtba ibn Masʿūd distinct from the different ʿAbd Allāh ibn ʿUtba ibn Ghazwān listed in the second-class section.",
+      "corroborations": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 5,
+            "page": 124,
+            "section": "Entry 569: ʿAbd Allāh ibn ʿUtba ibn Masʿūd",
+            "digitalUrl": "https://upload.wikimedia.org/wikisource/ar/3/39/%D8%A7%D9%84%D8%AC%D8%B1%D8%AD_%D9%88%D8%A7%D9%84%D8%AA%D8%B9%D8%AF%D9%8A%D9%845.pdf#page=125"
+          },
+          "arabicText": "عبد الله بن عقبة بن مسعود الهذلي والد عبيد الله روى عن عمر",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "Ibn Abī Ḥātim independently records this Ibn ʿUtba as narrating from ʿUmar. Note the variant in the patronymic spelling in the digital text; the identity is established by the full context."
+        }
+      ]
     },
     {
       "id": "ibnsad-abdullah-utba-from-ibn-masud",
