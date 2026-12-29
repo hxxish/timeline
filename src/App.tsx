@@ -1,8 +1,8 @@
 import { useMemo, useState } from 'react'
 import {
   Search, ZoomIn, ZoomOut, Maximize2, Network, BookOpen, Users, Clock3,
-  ArrowLeft, ArrowRight, X, ExternalLink, PanelRightOpen, Sparkles,
-  GitBranch, Compass, Library, CircleHelp, Menu, Sun, Moon
+  ArrowLeft, ArrowRight, X, ExternalLink, PanelRightOpen,
+  GitBranch, Compass, Library, CircleHelp, Menu
 } from 'lucide-react'
 import { scholarRows, evidenceMap, sourceRecords, quoteRecords, regionGroups, bookRecords } from './data'
 import './App.css'
@@ -18,7 +18,7 @@ const knownLinks = Object.keys(evidenceMap)
 const books = bookRecords as [string,string,[string,string]][]
 const regionNames = regions.map(([name])=>name)
 const periodFor = (d:number) => d < 100 ? '1st century AH' : d < 200 ? '2nd century AH' : d < 300 ? '3rd century AH' : d < 400 ? '4th century AH' : d < 500 ? '5th century AH' : d < 600 ? '6th century AH' : d < 700 ? '7th century AH' : d < 800 ? '8th century AH' : d < 900 ? '9th century AH' : d < 1000 ? '10th century AH' : d < 1100 ? '11th century AH' : d < 1200 ? '12th century AH' : d < 1300 ? '13th century AH' : '14th–15th century AH'
-const xFor = (d:number, zoom:number) => (60 + zoom * (d <= 300 ? d*10 : 3000+(d-300)*1.8))
+const xFor = (d:number, zoom:number) => (48 + zoom * d * 1.12)
 const linkKey = (teacher:string, student:string) => teacher+'>'+student
 const evidenceKey = (teacher:string, student:string) => evidenceMap[linkKey(teacher,student)] as string | undefined
 const sourceFor = (teacher:string, student:string) => {
@@ -38,40 +38,37 @@ function App() {
   const [showProfile,setShowProfile]=useState(false)
   const [showRelations,setShowRelations]=useState(true)
   const [mobileMenu,setMobileMenu]=useState(false)
-  const [theme,setTheme]=useState<'dark'|'light'>('dark')
   const current=scholarById[selected] ?? scholars[0]
   const teachers=useMemo(()=>validTeachers(current).filter(p=>!onlySourced||evidenceKey(p.id,current.id)),[current,onlySourced])
   const students=useMemo(()=>validStudents(current).filter(p=>!onlySourced||evidenceKey(current.id,p.id)),[current,onlySourced])
   const filtered=useMemo(()=>scholars.filter(p=>!query || p.name.toLowerCase().includes(query.toLowerCase()) || p.arabic.includes(query)),[query])
   const positions=useMemo(()=>{
     const out:Record<string,{x:number;y:number}>={}
-    let top=58
+    let top=34
     for(const region of regionNames){
       const rows:number[]=[]
       const members=scholars.filter(p=>p.region===region).sort((a,b)=>a.death-b.death)
       for(const p of members){
         const x=xFor(p.death,zoom)
         let row=0
-        while((rows[row]??-Infinity)>x-20) row++
-        rows[row]=x+Math.max(95,p.name.length*7.2+35)
-        out[p.id]={x,y:top+45+row*34}
+        while((rows[row]??-Infinity)>x-12) row++
+        rows[row]=x+Math.max(74,p.name.length*5.2+22)
+        out[p.id]={x,y:top+30+row*25}
       }
-      top+=54+Math.max(1,rows.length)*34
+      top+=42+Math.max(1,rows.length)*25
     }
     return {nodes:out,height:top+30,width:xFor(1470,zoom)+140}
   },[zoom])
   const filteredIds=new Set(filtered.map(p=>p.id))
   const connectedIds=new Set([selected,...teachers.map(p=>p.id),...students.map(p=>p.id)])
   const selectPerson=(id:string)=>{
-    if(id===selected){setShowProfile(v=>!v);return}
-    setTrail(t=>[...t,selected]);setSelected(id);setShowProfile(false);setView('network')
+    if(id!==selected)setTrail(t=>[...t,selected]);setSelected(id);setShowProfile(true);setView('network')
   }
-  const goBack=()=>{const prev=trail[trail.length-1];if(prev){setTrail(t=>t.slice(0,-1));setSelected(prev);setShowProfile(false);setView('network')}}
+  const goBack=()=>{const prev=trail[trail.length-1];if(prev){setTrail(t=>t.slice(0,-1));setSelected(prev);setShowProfile(true);setView('network')}}
   const works=books.flatMap(([title,author,[commentary,commentator]])=>author===selected?[title]:commentator===selected?[commentary]:[])
   const sourcedCount=knownLinks.length
   const visibleLinks=scholars.flatMap(student=>student.teachers.filter(id=>scholarById[id]).map(teacher=>({teacher,student:student.id})))
-  const themeClass=theme==='light'?'light-theme':''
-  return <div className={`app-shell ${themeClass}`}>
+  return <div className="app-shell light-theme">
     <aside className={`sidebar ${mobileMenu?'sidebar-open':''}`}>
       <div className="brand"><div className="brand-mark"><span>م</span></div><div><div className="brand-name">THE LIVING TIMELINE</div><div className="brand-sub">ISLAMIC SCHOLARSHIP</div></div></div>
       <div className="side-rule"/><div className="side-label">EXPLORE</div>
@@ -81,7 +78,6 @@ function App() {
       <div className="side-rule second"/><div className="side-label">DISPLAY</div>
       <button className="nav-item" onClick={()=>setShowRelations(v=>!v)}><GitBranch size={17}/> Relationship lines <span className="nav-toggle">{showRelations?'On':'Off'}</span></button>
       <button className="nav-item" onClick={()=>setOnlySourced(v=>!v)}><CircleHelp size={17}/> Sourced links only <span className="nav-toggle">{onlySourced?'On':'Off'}</span></button>
-      <button className="nav-item" onClick={()=>setTheme(t=>t==='dark'?'light':'dark')}>{theme==='dark'?<Sun size={17}/>:<Moon size={17}/>} {theme==='dark'?'Light appearance':'Dark appearance'}</button>
       <div className="side-bottom"><div className="side-note"><Sparkles size={15}/><span>Built around evidence.<br/>Designed for discovery.</span></div><div className="version">DATASET PREVIEW <span>·</span> 166 PEOPLE</div></div>
     </aside>
     {mobileMenu&&<button className="mobile-scrim" onClick={()=>setMobileMenu(false)} aria-label="Close menu"/>}
