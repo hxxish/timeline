@@ -6052,6 +6052,19 @@
           "status": "source_located",
           "wordingType": "not_transcribed",
           "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
+        },
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 4,
+            "page": 57,
+            "section": "Entry 251: Saʿīd ibn Abī Saʿīd al-Maqburī",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/2170/p/1598"
+          },
+          "status": "cross_checked",
+          "wordingType": "direct",
+          "arabicText": "سعيد بن أبي سعيد المقبري واسم أبي سعيد كيسان ينسب إلى مقبرة روى عن أبي هريرة وابن عمر روى عنه مالك بن أنس وابن أبي ذئب وعبد الرحمن بن إسحاق",
+          "notes": "Ibn Abī Ḥātim independently confirms his name, two of his teachers, and three of his students. He records Aḥmad's assessment 'ليس به بأس', Abū Ḥātim's 'صدوق', and Abū Zurʿa's 'مدني ثقة'."
         }
       ],
       "death": [
@@ -7151,6 +7164,72 @@
           "status": "source_located",
           "wordingType": "not_transcribed",
           "notes": "Named in Ibn Saʿd's third-class section; uncertain identities remain provisional."
+        }
+      ]
+    },
+    {
+      "id": "muhammad-ibn-abd-al-rahman-ibn-abi-dhib",
+      "names": [
+        {
+          "value": "محمد بن عبد الرحمن بن أبي ذئب",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-abi-hatim-jarh"
+        },
+        {
+          "value": "Muḥammad ibn ʿAbd al-Raḥmān ibn Abī Dhiʾb",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-abi-hatim-jarh"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 4,
+            "page": 57,
+            "section": "Entry 251: Saʿīd ibn Abī Saʿīd al-Maqburī",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/2170/p/1598"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named as a transmitter from Saʿīd al-Maqburī; exact identity requires checking."
+        }
+      ]
+    },
+    {
+      "id": "abdurrahman-ibn-ishaq-unknown",
+      "names": [
+        {
+          "value": "عبد الرحمن بن إسحاق",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-abi-hatim-jarh"
+        },
+        {
+          "value": "ʿAbd al-Raḥmān ibn Isḥāq (identity unresolved)",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-abi-hatim-jarh"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "evidence": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 4,
+            "page": 57,
+            "section": "Entry 251: Saʿīd ibn Abī Saʿīd al-Maqburī",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/2170/p/1598"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named as a transmitter from Saʿīd al-Maqburī; exact identity requires checking."
         }
       ]
     }
@@ -10789,7 +10868,22 @@
       "wordingType": "direct",
       "status": "transcribed",
       "confidence": "high",
-      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification.",
+      "corroborations": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 4,
+            "page": 57,
+            "section": "Entry 251",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/2170/p/1598"
+          },
+          "arabicText": "روى عن أبي هريرة وابن عمر",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "Ibn Abī Ḥātim independently lists this Companion among Saʿīd al-Maqburī's sources."
+        }
+      ]
     },
     {
       "id": "ibnsad-said-maqburi-from-abu-said-al-khudri",
@@ -10827,7 +10921,22 @@
       "wordingType": "direct",
       "status": "transcribed",
       "confidence": "high",
-      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification.",
+      "corroborations": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 4,
+            "page": 57,
+            "section": "Entry 251",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/2170/p/1598"
+          },
+          "arabicText": "روى عن أبي هريرة وابن عمر",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "Ibn Abī Ḥātim independently lists this Companion among Saʿīd al-Maqburī's sources."
+        }
+      ]
     },
     {
       "id": "ibnsad-said-maqburi-from-abdurrahman-ibn-abi-said-al-khudri",
@@ -11360,6 +11469,63 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "Explicit narrator relationship in Ibn Saʿd's third-class section. Any unresolved homonym remains separate."
+    },
+    {
+      "id": "ibnabi-hatim-said-maqburi-to-malik",
+      "subjectId": "said-abi-said-al-maqburi",
+      "objectId": "malik-ibn-anas",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 4,
+        "page": 57,
+        "section": "Entry 251: Saʿīd ibn Abī Saʿīd al-Maqburī",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/2170/p/1598"
+      },
+      "arabicText": "روى عنه مالك بن أنس وابن أبي ذئب وعبد الرحمن بن إسحاق",
+      "translation": "Ibn Abī Ḥātim lists Mālik ibn Anas among those who narrated from Saʿīd al-Maqburī.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct student list in Ibn Abī Ḥātim. ʿAbd al-Raḥmān ibn Isḥāq remains unresolved pending identity matching."
+    },
+    {
+      "id": "ibnabi-hatim-said-maqburi-to-ibn-abi-dhib",
+      "subjectId": "said-abi-said-al-maqburi",
+      "objectId": "muhammad-ibn-abd-al-rahman-ibn-abi-dhib",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 4,
+        "page": 57,
+        "section": "Entry 251: Saʿīd ibn Abī Saʿīd al-Maqburī",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/2170/p/1598"
+      },
+      "arabicText": "روى عنه مالك بن أنس وابن أبي ذئب وعبد الرحمن بن إسحاق",
+      "translation": "Ibn Abī Ḥātim lists Ibn Abī Dhiʾb among those who narrated from Saʿīd al-Maqburī.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct student list in Ibn Abī Ḥātim. ʿAbd al-Raḥmān ibn Isḥāq remains unresolved pending identity matching."
+    },
+    {
+      "id": "ibnabi-hatim-said-maqburi-to-abdurrahman-ishaq",
+      "subjectId": "said-abi-said-al-maqburi",
+      "objectId": "abdurrahman-ibn-ishaq-unknown",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 4,
+        "page": 57,
+        "section": "Entry 251: Saʿīd ibn Abī Saʿīd al-Maqburī",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/2170/p/1598"
+      },
+      "arabicText": "روى عنه مالك بن أنس وابن أبي ذئب وعبد الرحمن بن إسحاق",
+      "translation": "Ibn Abī Ḥātim lists ʿAbd al-Raḥmān ibn Isḥāq among those who narrated from Saʿīd al-Maqburī.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "low",
+      "reviewNotes": "Direct student list in Ibn Abī Ḥātim. ʿAbd al-Raḥmān ibn Isḥāq remains unresolved pending identity matching."
     }
   ]
 }
