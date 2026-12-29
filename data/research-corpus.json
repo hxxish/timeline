@@ -7642,6 +7642,247 @@
           "notes": "Individual entry in Ibn Saʿd's third-class Medinan section. Where no transmitter links are recorded, do not infer any."
         }
       ]
+    },
+    {
+      "id": "muhammad-ibn-ibrahim-ibn-al-harith-al-taymi",
+      "names": [
+        {
+          "value": "محمد بن إبراهيم بن الحارث التيمي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn Ibrāhīm ibn al-Ḥārith al-Taymī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 328,
+            "section": "Third class of the Medinan Successors, entry muhammad-ibn-ibrahim-ibn-al-harith-al-taymi",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/634"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class Medinan section. Biographical details and any scholarly role should be checked against parallel sources."
+        }
+      ],
+      "death": [
+        {
+          "value": 120,
+          "calendar": "AH",
+          "precision": "reported",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "notes": "Ibn Saʿd describes him as reliable and prolific in hadith; he died in Medina in 120 AH."
+    },
+    {
+      "id": "musa-ibn-muhammad-ibn-ibrahim",
+      "names": [
+        {
+          "value": "موسى بن محمد بن إبراهيم بن الحارث التيمي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Mūsā ibn Muḥammad ibn Ibrāhīm ibn al-Ḥārith al-Taymī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 328,
+            "section": "Third class of the Medinan Successors, entry musa-ibn-muhammad-ibn-ibrahim",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/634"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class Medinan section. Biographical details and any scholarly role should be checked against parallel sources."
+        }
+      ],
+      "notes": "Ibn Saʿd describes him as a faqih and hadith transmitter; his father transmitted a report describing having seen Saʿd ibn Abī Waqqāṣ and Ibn ʿUmar."
+    },
+    {
+      "id": "yazid-ibn-talha-ibn-yazid",
+      "names": [
+        {
+          "value": "يزيد بن طلحة بن يزيد بن ركانة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Yazīd ibn Ṭalḥa ibn Yazīd ibn Rukāna",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 328,
+            "section": "Third class of the Medinan Successors, entry yazid-ibn-talha-ibn-yazid",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/634"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class Medinan section. Biographical details and any scholarly role should be checked against parallel sources."
+        }
+      ]
+    },
+    {
+      "id": "muhammad-ibn-talha-ibn-yazid",
+      "names": [
+        {
+          "value": "محمد بن طلحة بن يزيد بن ركانة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn Ṭalḥa ibn Yazīd ibn Rukāna",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 328,
+            "section": "Third class of the Medinan Successors, entry muhammad-ibn-talha-ibn-yazid",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/634"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class Medinan section. Biographical details and any scholarly role should be checked against parallel sources."
+        }
+      ]
+    },
+    {
+      "id": "abu-ubayda-ibn-abdullah-ibn-zamaa",
+      "names": [
+        {
+          "value": "أبو عبيدة بن عبد الله بن زمعة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū ʿUbayda ibn ʿAbd Allāh ibn Zamʿa",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 328,
+            "section": "Third class of the Medinan Successors, entry abu-ubayda-ibn-abdullah-ibn-zamaa",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/634"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class Medinan section. Biographical details and any scholarly role should be checked against parallel sources."
+        }
+      ]
+    },
+    {
+      "id": "wahb-ibn-abdullah-ibn-zamaa",
+      "names": [
+        {
+          "value": "وهب بن عبد الله بن زمعة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Wahb ibn ʿAbd Allāh ibn Zamʿa",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 328,
+            "section": "Third class of the Medinan Successors, entry wahb-ibn-abdullah-ibn-zamaa",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/634"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class Medinan section. Biographical details and any scholarly role should be checked against parallel sources."
+        }
+      ]
+    },
+    {
+      "id": "yazid-ibn-abdullah-ibn-zamaa",
+      "names": [
+        {
+          "value": "يزيد بن عبد الله بن زمعة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Yazīd ibn ʿAbd Allāh ibn Zamʿa",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 328,
+            "section": "Third class of the Medinan Successors, entry yazid-ibn-abdullah-ibn-zamaa",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/634"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class Medinan section. Biographical details and any scholarly role should be checked against parallel sources."
+        }
+      ]
     }
   ],
   "claims": [
@@ -12175,6 +12416,63 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "Explicit narrator/student statement in Ibn Saʿd's third-class section."
+    },
+    {
+      "id": "ibnsad-musa-from-father-muhammad-ibrahim",
+      "subjectId": "muhammad-ibn-ibrahim-ibn-al-harith-al-taymi",
+      "objectId": "musa-ibn-muhammad-ibn-ibrahim",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 328,
+        "section": "Entry 998: Muḥammad ibn Ibrāhīm ibn al-Ḥārith al-Taymī",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/634"
+      },
+      "arabicText": "حدثنا موسى بن محمد بن إبراهيم بن الحارث التيمي عن أبيه قال رأيت سعد بن أبي وقاص وابن عمر",
+      "translation": "Mūsā ibn Muḥammad narrated from his father, Muḥammad ibn Ibrāhīm.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit transmission from father to son in the report's chain."
+    },
+    {
+      "id": "ibnsad-muhammad-ibrahim-met-sad",
+      "subjectId": "muhammad-ibn-ibrahim-ibn-al-harith-al-taymi",
+      "objectId": "sad-ibn-abi-waqqas",
+      "relationType": "met",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 328,
+        "section": "Entry 998: Muḥammad ibn Ibrāhīm ibn al-Ḥārith al-Taymī",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/634"
+      },
+      "arabicText": "عن أبيه قال رأيت سعد بن أبي وقاص وابن عمر",
+      "translation": "Muḥammad ibn Ibrāhīm reported that he saw Saʿd ibn Abī Waqqāṣ.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "The wording is 'I saw'; this records sighting/encounter only and is not a teacher-student link."
+    },
+    {
+      "id": "ibnsad-muhammad-ibrahim-met-ibn-umar",
+      "subjectId": "muhammad-ibn-ibrahim-ibn-al-harith-al-taymi",
+      "objectId": "abdullah-ibn-umar",
+      "relationType": "met",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 328,
+        "section": "Entry 998: Muḥammad ibn Ibrāhīm ibn al-Ḥārith al-Taymī",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/634"
+      },
+      "arabicText": "عن أبيه قال رأيت سعد بن أبي وقاص وابن عمر",
+      "translation": "Muḥammad ibn Ibrāhīm reported that he saw ʿAbd Allāh ibn ʿUmar.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "The wording is 'I saw'; this records sighting/encounter only and is not a teacher-student link."
     }
   ]
 }
