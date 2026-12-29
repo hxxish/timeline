@@ -52,9 +52,10 @@ header>p{font-size:12px;margin:2px 0 5px}
 #side>section{padding:12px 16px}
 #net{border-bottom:1px solid var(--line)}
 #net .row{align-items:center}
-.map-controls{display:flex;gap:8px;justify-content:center;align-items:center;margin:8px 0 4px}
-.map-controls button{padding:6px 12px;font-size:13px}
-#map{max-width:none;width:100%;min-height:240px;margin:8px auto;cursor:grab;touch-action:none;user-select:none}#map.dragging{cursor:grabbing}
+.map-wrap{position:relative;width:100%;min-height:260px;margin:8px 0 12px;background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.map-controls{position:absolute;z-index:2;top:8px;right:8px;display:flex;gap:5px;align-items:center;margin:0;padding:4px;background:color-mix(in srgb,var(--card) 92%,transparent);border:1px solid var(--line);border-radius:8px}
+.map-controls button{padding:5px 9px;font-size:12px}
+#map{max-width:none;width:100%;min-height:240px;margin:0 auto;padding-top:36px;cursor:grab;touch-action:none;user-select:none}#map.dragging{cursor:grabbing}
 #books h2{margin-bottom:8px}
 #books .row{padding:4px 0;border-bottom:1px solid color-mix(in srgb,var(--line) 60%,transparent)}
 #books button{font-size:13px}
@@ -410,7 +411,7 @@ function network(){
   mapCy=cy; mapH=H; $('net').innerHTML=`<div class="row">${trail.length?'<button id="back">Back</button>':''}<h2>${c.n}</h2>${c.ar?`<span class="ar" lang="ar" dir="rtl">${c.ar}</span>`:""}<button id="prof" aria-pressed="${bio}">Profile</button></div>
   ${bio?`<p>Died about ${c.d} AH. Placed under ${reg[cur]}. Works here: ${works.join(', ')||'none'}. Biography not written yet.</p>`:''}
   <p>Teachers on the left, students on the right.</p>
-  <div class="map-controls"><button id="map-out">Zoom out −</button><button id="map-in">Zoom in +</button><button id="map-reset">Reset</button></div><svg id="map" viewBox="${mapCx-(360/nz)/2} ${mapCy-(H/nz)/2} ${360/nz} ${H/nz}" role="group" aria-label="Teachers and students of ${c.n}">${lines}<circle cx="180" cy="${cy}" r="14" fill="var(--ink)" data-p="${cur}"/>${nodes}<text x="180" y="${cy+32}" text-anchor="middle" style="font-weight:700">${c.n}</text></svg>
+  <div class="map-wrap"><svg id="map" viewBox="${mapCx-(360/nz)/2} ${mapCy-(H/nz)/2} ${360/nz} ${H/nz}" role="group" aria-label="Teachers and students of ${c.n}">${lines}<circle cx="180" cy="${cy}" r="14" fill="var(--ink)" data-p="${cur}"/>${nodes}<text x="180" y="${cy+32}" text-anchor="middle" style="font-weight:700">${c.n}</text></svg><div class="map-controls" aria-label="Map zoom controls"><button id="map-out" aria-label="Zoom map out">−</button><button id="map-in" aria-label="Zoom map in">+</button><button id="map-reset">Reset map</button></div></div>
   <h3>Sources for these links</h3>${ev||'<p>No sourced link for this scholar yet.</p>'}`;
   bindNetworkGestures();
 }
@@ -475,7 +476,8 @@ function draw(move=true){timeline();network();if(move){const s=$('sc'),p=by[cur]
 function pick(id){if(id===cur){bio=!bio;network();return}trail.push(cur);cur=id;bio=false;draw()}
 $('books').innerHTML='<h2>Books and commentaries</h2>'+B.map(([w,a,[c,ca]])=>`<div class="row"><button data-p="${a}">${w}</button><span>explained by</span><button data-p="${ca}">${c}, ${by[ca].n}</button></div>`).join('');
 $('names').innerHTML=P.map(p=>`<option value="${p.n}">${p.ar}</option>`).join('');
-$('q').addEventListener('change',e=>{const v=e.target.value.trim().toLowerCase(),f=v&&(P.find(p=>p.n.toLowerCase()===v)||P.find(p=>p.n.toLowerCase().includes(v)||p.ar.includes(v)));if(f){if(f.id!==cur)pick(f.id);e.target.value=''}});
+const searchAliases={'muhammed ibn abdul wahhab':'ibnabdwahhab','muhammad ibn abdul wahhab':'ibnabdwahhab','ibn abdul wahhab':'ibnabdwahhab','abdul wahhab':'ibnabdwahhab'};
+$('q').addEventListener('change',e=>{const v=e.target.value.trim().toLowerCase(),alias=searchAliases[v],f=(alias&&by[alias])||(v&&(P.find(p=>p.n.toLowerCase()===v)||P.find(p=>p.n.toLowerCase().includes(v)||p.ar.includes(v))));if(f){if(f.id!==cur)pick(f.id);e.target.value=''}});
 document.addEventListener('click',e=>{const n=e.target.closest('[data-p]');
   if(n)pick(n.dataset.p);
   else if(e.target.id==='back'){cur=trail.pop();bio=false;draw()}
