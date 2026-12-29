@@ -8308,7 +8308,8 @@
           "wordingType": "not_transcribed",
           "notes": "Individual biography in Ibn Saʿd's fourth-class Medinan section; verify exact printed page and any homonym issues."
         }
-      ]
+      ],
+      "notes": "Prominent Medinan Successor known for worship and narration; this Ibn Saʿd passage gives devotional reports but no complete teacher list. Teacher/student links will be added only from explicit rijāl entries."
     },
     {
       "id": "abu-bakr-ibn-al-munkadir",
@@ -8436,7 +8437,16 @@
           "wordingType": "not_transcribed",
           "notes": "Individual biography in Ibn Saʿd's fourth-class Medinan section; verify exact printed page and any homonym issues."
         }
-      ]
+      ],
+      "death": [
+        {
+          "value": 127,
+          "calendar": "AH",
+          "precision": "reported",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "notes": "Ibn Saʿd describes him as trustworthy and prolific in hadith, and records his service as judge in Medina."
     },
     {
       "id": "abd-al-malik-ibn-abi-bakr",
@@ -13589,6 +13599,24 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "Explicit narrator-source direction in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-ibn-umar-from-abdullah-muslim-shihab",
+      "subjectId": "abdullah-ibn-umar",
+      "objectId": "abdullah-ibn-muslim-ibn-ubaydullah",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Entry 1066: ʿAbd Allāh ibn Muslim ibn ʿUbayd Allāh ibn Shihāb",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27252"
+      },
+      "arabicText": "وقد لقي ابن عمر روى عنه وعن غيره",
+      "translation": "ʿAbd Allāh ibn Muslim met Ibn ʿUmar and narrated from him and others.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Ibn Saʿd explicitly records both meeting and narration from Ibn ʿUmar."
     }
   ]
 }
