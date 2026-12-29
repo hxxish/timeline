@@ -8342,25 +8342,6 @@
       ]
     },
     {
-      "id": "ibnabi-hatim-nafi-from-father",
-      "subjectId": "jubayr-ibn-mutim",
-      "objectId": "nafi-ibn-jubayr",
-      "relationType": "narrated_from",
-      "sourceId": "ibn-abi-hatim-jarh",
-      "locator": {
-        "volume": 8,
-        "page": 451,
-        "section": "Entry 2069: Nāfiʿ ibn Jubayr",
-        "digitalUrl": "https://dhadproject.org/books/ibn-abi-hatim-razi-jarh-wa-tadil/258"
-      },
-      "arabicText": "روى عن أبيه وبشر بن سحيم وعثمان بن أبي العاص وأبي هريرة وابن عباس",
-      "translation": "Ibn Abī Ḥātim lists Nafiʿ as narrating from his father, Jubayr ibn Muṭʿim.",
-      "wordingType": "direct",
-      "status": "transcribed",
-      "confidence": "high",
-      "reviewNotes": "Direct wording in Ibn Abī Ḥātim. This is an independent rijāl cross-check of the earlier Ibn Saʿd extraction or an additional relationship found in the later source."
-    },
-    {
       "id": "ibnabi-hatim-nafi-from-bishr",
       "subjectId": "bishr-ibn-suhaym",
       "objectId": "nafi-ibn-jubayr",
