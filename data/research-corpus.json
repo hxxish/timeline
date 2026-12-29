@@ -3183,6 +3183,18 @@
           "status": "source_located",
           "wordingType": "not_transcribed",
           "notes": "Identified in al-Bukhārī's entry as Ibn Abī ʿAtīq; verify identity and exact page against the selected edition."
+        },
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Entry 1325: Muḥammad ibn Isḥāq",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27259"
+          },
+          "status": "transcribed",
+          "wordingType": "direct",
+          "arabicText": "وكان يروي عن عاصم بن عمر بن قتادة ويزيد بن رومان ومحمد بن إبراهيم وغيرهم. ويروي عن فاطمة بنت المنذر",
+          "notes": "Ibn Saʿd records several teachers, including Fāṭima bint al-Mundhir; he identifies Ibn Isḥāq as the compiler of the Maghāzī."
         }
       ]
     },
@@ -9149,20 +9161,26 @@
       "id": "usama-ibn-zayd-medina",
       "names": [
         {
-          "value": "أسامة بن زيد",
+          "value": "أسامة بن زيد الليثي",
           "language": "ar",
           "kind": "personal",
-          "sourceId": "ibn-abi-hatim-jarh"
+          "sourceId": "ibn-sad-tabaqat"
         },
         {
-          "value": "Usāma ibn Zayd (Medinan transmitter; not the Companion)",
+          "value": "أسامة بن زيد",
+          "language": "ar",
+          "kind": "variant",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Usāma ibn Zayd al-Laythī (not the Companion)",
           "language": "en",
           "kind": "normalized",
-          "sourceId": "ibn-abi-hatim-jarh"
+          "sourceId": "ibn-sad-tabaqat"
         }
       ],
-      "generation": "uncertain",
-      "identityStatus": "probable",
+      "generation": "tabii",
+      "identityStatus": "identified",
       "evidence": [
         {
           "sourceId": "ibn-abi-hatim-jarh",
@@ -9175,6 +9193,18 @@
           "status": "source_located",
           "wordingType": "not_transcribed",
           "notes": "Named in the cited biographical entry; identity with similarly named narrators must be checked before merging."
+        },
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Entry 1321: Usāma ibn Zayd al-Laythī",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27259"
+          },
+          "status": "cross_checked",
+          "wordingType": "direct",
+          "arabicText": "أسامة بن زيد الليثي مولى لهم ... وقد سمع من القاسم بن محمد وغيره",
+          "notes": "This confirms the earlier Medinan transmitter is Usāma ibn Zayd al-Laythī, a different person from the Companion Usāma ibn Zayd ibn Ḥāritha."
         }
       ]
     },
@@ -12089,6 +12119,262 @@
           "status": "source_located",
           "wordingType": "not_transcribed",
           "notes": "Individual entry in Ibn Saʿd's fifth-class Medinan section; unresolved names are kept distinct."
+        }
+      ]
+    },
+    {
+      "id": "dahhak-ibn-uthman",
+      "names": [
+        {
+          "value": "الضحاك بن عثمان بن عبد الله بن خالد بن حزام",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Ḍaḥḥāk ibn ʿUthmān ibn ʿAbd Allāh ibn Khālid ibn Ḥizām",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fifth class of the Medinan Successors, dahhak-ibn-uthman",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27259"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's fifth-class Medinan section."
+        }
+      ]
+    },
+    {
+      "id": "jariya-ibn-abi-imran",
+      "names": [
+        {
+          "value": "جارية بن أبي عمران",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Jāriya ibn Abī ʿImrān",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fifth class of the Medinan Successors, jariya-ibn-abi-imran",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27259"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's fifth-class Medinan section."
+        }
+      ]
+    },
+    {
+      "id": "asim-ibn-umar-ibn-qatada",
+      "names": [
+        {
+          "value": "عاصم بن عمر بن قتادة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿĀṣim ibn ʿUmar ibn Qatāda",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fifth class of the Medinan Successors, asim-ibn-umar-ibn-qatada",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27259"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's fifth-class Medinan section."
+        }
+      ]
+    },
+    {
+      "id": "yazid-ibn-ruman",
+      "names": [
+        {
+          "value": "يزيد بن رومان",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Yazīd ibn Rūmān",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fifth class of the Medinan Successors, yazid-ibn-ruman",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27259"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's fifth-class Medinan section."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-wahb-al-misri",
+      "names": [
+        {
+          "value": "عبد الله بن وهب المصري",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Wahb al-Miṣrī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fifth class of the Medinan Successors, abdullah-ibn-wahb-al-misri",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27259"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's fifth-class Medinan section."
+        }
+      ]
+    },
+    {
+      "id": "humayd-ibn-ziyad-al-kharrat",
+      "names": [
+        {
+          "value": "حميد بن زياد الخراط",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ḥumayd ibn Ziyād al-Kharrāṭ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fifth class of the Medinan Successors, humayd-ibn-ziyad-al-kharrat",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27259"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's fifth-class Medinan section."
+        }
+      ]
+    },
+    {
+      "id": "muhammad-ibn-abi-humayd-al-zurqi",
+      "names": [
+        {
+          "value": "محمد بن أبي حميد الزرقي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn Abī Ḥumayd al-Zurqī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fifth class of the Medinan Successors, muhammad-ibn-abi-humayd-al-zurqi",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27259"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's fifth-class Medinan section."
+        }
+      ]
+    },
+    {
+      "id": "khalid-ibn-abi-bakr",
+      "names": [
+        {
+          "value": "خالد بن أبي بكر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Khālid ibn Abī Bakr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fifth class of the Medinan Successors, khalid-ibn-abi-bakr",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27259"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's fifth-class Medinan section."
         }
       ]
     }
@@ -18863,6 +19149,222 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "Explicit narrator relationship in Ibn Saʿd; identity of common names remains provisional."
+    },
+    {
+      "id": "ibnsad-ibn-abi-dhib-from-musa-muhammad",
+      "subjectId": "musa-ibn-muhammad-ibn-ibrahim",
+      "objectId": "muhammad-ibn-abd-al-rahman-ibn-abi-dhib",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fifth class of the Medinan Successors, entries 1319–1331",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27259"
+      },
+      "arabicText": "وقد روى عنه ابن أبي ذئب وغيره",
+      "translation": "Ibn Abī Dhiʾb narrated from Mūsā ibn Muḥammad ibn Ibrāhīm.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-thawri-from-dahhak",
+      "subjectId": "dahhak-ibn-uthman",
+      "objectId": "sufyan-al-thawri",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fifth class of the Medinan Successors, entries 1319–1331",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27259"
+      },
+      "arabicText": "وروى عنه الثوري وابن أبي فديك وغيرهما",
+      "translation": "Sufyān al-Thawrī narrated from al-Ḍaḥḥāk ibn ʿUthmān.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-ibn-abi-fudayk-from-dahhak",
+      "subjectId": "dahhak-ibn-uthman",
+      "objectId": "ibn-abi-fudayk",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fifth class of the Medinan Successors, entries 1319–1331",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27259"
+      },
+      "arabicText": "وروى عنه الثوري وابن أبي فديك وغيرهما",
+      "translation": "Ibn Abī Fudayk narrated from al-Ḍaḥḥāk ibn ʿUthmān.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-abu-usama-from-walid-kathir",
+      "subjectId": "al-walid-ibn-kathir",
+      "objectId": "abu-usama-hammad-ibn-usama",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fifth class of the Medinan Successors, entries 1319–1331",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27259"
+      },
+      "arabicText": "وقد روى عنه أبو أسامة وغيره من الكوفيين",
+      "translation": "Abū Usāma narrated from al-Walīd ibn Kathīr.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-hushaym-from-abd-hamid",
+      "subjectId": "abd-al-hamid-ibn-jafar",
+      "objectId": "hushaym-ibn-bashir",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fifth class of the Medinan Successors, entries 1319–1331",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27259"
+      },
+      "arabicText": "وقد روى عنه هشيم وغيره",
+      "translation": "Hushaym narrated from ʿAbd al-Ḥamīd ibn Jaʿfar.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-ibn-ishaq-from-asim-qatada",
+      "subjectId": "asim-ibn-umar-ibn-qatada",
+      "objectId": "muhammad-ibn-ishaq",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fifth class of the Medinan Successors, entries 1319–1331",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27259"
+      },
+      "arabicText": "وكان يروي عن عاصم بن عمر بن قتادة ويزيد بن رومان ومحمد بن إبراهيم وغيرهم. ويروي عن فاطمة بنت المنذر",
+      "translation": "Muḥammad ibn Isḥāq narrated from ʿĀṣim ibn ʿUmar ibn Qatāda.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-ibn-ishaq-from-yazid-ruman",
+      "subjectId": "yazid-ibn-ruman",
+      "objectId": "muhammad-ibn-ishaq",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fifth class of the Medinan Successors, entries 1319–1331",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27259"
+      },
+      "arabicText": "وكان يروي عن عاصم بن عمر بن قتادة ويزيد بن رومان ومحمد بن إبراهيم وغيرهم. ويروي عن فاطمة بنت المنذر",
+      "translation": "Muḥammad ibn Isḥāq narrated from Yazīd ibn Rūmān.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-ibn-ishaq-from-muhammad-ibrahim",
+      "subjectId": "muhammad-ibn-ibrahim-ibn-al-harith-al-taymi",
+      "objectId": "muhammad-ibn-ishaq",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fifth class of the Medinan Successors, entries 1319–1331",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27259"
+      },
+      "arabicText": "وكان يروي عن عاصم بن عمر بن قتادة ويزيد بن رومان ومحمد بن إبراهيم وغيرهم. ويروي عن فاطمة بنت المنذر",
+      "translation": "Muḥammad ibn Isḥāq narrated from Muḥammad ibn Ibrāhīm.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-ibn-ishaq-from-fatima-mundhir",
+      "subjectId": "fatima-bint-al-mundhir",
+      "objectId": "muhammad-ibn-ishaq",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fifth class of the Medinan Successors, entries 1319–1331",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27259"
+      },
+      "arabicText": "ويروي عن فاطمة بنت المنذر",
+      "translation": "Muḥammad ibn Isḥāq narrated from Fāṭima bint al-Mundhir.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-abdullah-wahb-from-humayd-ziyad",
+      "subjectId": "humayd-ibn-ziyad-al-kharrat",
+      "objectId": "abdullah-ibn-wahb-al-misri",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fifth class of the Medinan Successors, entries 1319–1331",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27259"
+      },
+      "arabicText": "روى عنه عبد الله بن وهب وابن أبي فديك وغيرهما",
+      "translation": "ʿAbd Allāh ibn Wahb narrated from Ḥumayd ibn Ziyād.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-ibn-abi-fudayk-from-humayd-ziyad",
+      "subjectId": "humayd-ibn-ziyad-al-kharrat",
+      "objectId": "ibn-abi-fudayk",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fifth class of the Medinan Successors, entries 1319–1331",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27259"
+      },
+      "arabicText": "روى عنه عبد الله بن وهب وابن أبي فديك وغيرهما",
+      "translation": "Ibn Abī Fudayk narrated from Ḥumayd ibn Ziyād.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-malik-met-jariya",
+      "subjectId": "malik-ibn-anas",
+      "objectId": "jariya-ibn-abi-imran",
+      "relationType": "met",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fifth class of the Medinan Successors, entries 1319–1331",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27259"
+      },
+      "arabicText": "قال: ورأيت مالكا دخل المسجد فانتهى إلى جارية فسلم عليه",
+      "translation": "Ibn Saʿd reports that Mālik entered the mosque and greeted Jāriya.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "The source reports a greeting/encounter, not a teacher-student relationship."
     }
   ]
 }
