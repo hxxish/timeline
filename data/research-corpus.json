@@ -16271,6 +16271,636 @@
       "status": "rejected",
       "confidence": "high",
       "reviewNotes": "Negative evidence: do not draw a father-to-son hadith transmission edge on this basis."
+    },
+    {
+      "id": "ibnsad-umar-urwa-from-urwa",
+      "subjectId": "urwa-ibn-al-zubayr",
+      "objectId": "umar-ibn-abdullah-ibn-urwa",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "روى عن عروة بن الزبير والقاسم بن محمد",
+      "translation": "ʿUmar ibn ʿAbd Allāh narrated from ʿUrwa ibn al-Zubayr.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-umar-urwa-from-qasim",
+      "subjectId": "al-qasim-ibn-muhammad",
+      "objectId": "umar-ibn-abdullah-ibn-urwa",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "روى عن عروة بن الزبير والقاسم بن محمد",
+      "translation": "ʿUmar ibn ʿAbd Allāh narrated from al-Qāsim ibn Muḥammad.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-ibn-jurayj-from-umar-urwa",
+      "subjectId": "umar-ibn-abdullah-ibn-urwa",
+      "objectId": "abd-al-malik-ibn-abd-al-aziz-ibn-jurayj",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "وروى عنه ابن جريج",
+      "translation": "Ibn Jurayj narrated from ʿUmar ibn ʿAbd Allāh.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-yahya-abbad-to-abdullah-abi-bakr",
+      "subjectId": "yahya-ibn-abbad-ibn-abdullah-zubayr",
+      "objectId": "abdullah-ibn-abi-bakr-ibn-amr-hazm",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "وروى عنه عبد الله بن أبي بكر بن حزم ومحمد بن إسحاق",
+      "translation": "ʿAbd Allāh ibn Abī Bakr ibn Ḥazm narrated from Yaḥyā ibn ʿAbbād.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-ibn-ishaq-from-yahya-abbad",
+      "subjectId": "yahya-ibn-abbad-ibn-abdullah-zubayr",
+      "objectId": "muhammad-ibn-ishaq",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "وروى عنه عبد الله بن أبي بكر بن حزم ومحمد بن إسحاق",
+      "translation": "Muḥammad ibn Isḥāq narrated from Yaḥyā ibn ʿAbbād.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-zuhri-from-salama-abi-salama",
+      "subjectId": "salama-ibn-abi-salama-ibn-abdurrahman",
+      "objectId": "al-zuhri",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "وقد روى الزهري عن سلمة بن أبي سلمة",
+      "translation": "Al-Zuhrī narrated from Salama ibn Abī Salama.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-abu-awana-from-umar-abi-salama",
+      "subjectId": "umar-ibn-abi-salama-ibn-abdurrahman",
+      "objectId": "abu-awana-al-waddah",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "وروى عنه أبو عوانة وهشيم",
+      "translation": "Abū ʿAwāna narrated from ʿUmar ibn Abī Salama.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-hushaym-from-umar-abi-salama",
+      "subjectId": "umar-ibn-abi-salama-ibn-abdurrahman",
+      "objectId": "hushaym-ibn-bashir",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "وروى عنه أبو عوانة وهشيم",
+      "translation": "Hushaym narrated from ʿUmar ibn Abī Salama.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-abdurrahman-humayd-from-father",
+      "subjectId": "humayd-ibn-abdurrahman-ibn-awf",
+      "objectId": "abdurrahman-ibn-humayd-ibn-abdurrahman",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "وقد روى عن أبيه وعن سعيد بن المسيب وإبراهيم بن عبد الرحمن بن عوف والأعرج",
+      "translation": "ʿAbd al-Raḥmān ibn Ḥumayd narrated from his father, Ḥumayd ibn ʿAbd al-Raḥmān.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-abdurrahman-humayd-from-said",
+      "subjectId": "said-ibn-al-musayyab",
+      "objectId": "abdurrahman-ibn-humayd-ibn-abdurrahman",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "وقد روى عن أبيه وعن سعيد بن المسيب وإبراهيم بن عبد الرحمن بن عوف والأعرج",
+      "translation": "ʿAbd al-Raḥmān ibn Ḥumayd narrated from Saʿīd ibn al-Musayyab.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-abdurrahman-humayd-from-ibrahim",
+      "subjectId": "ibrahim-ibn-abdurrahman-ibn-awf",
+      "objectId": "abdurrahman-ibn-humayd-ibn-abdurrahman",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "وقد روى عن أبيه وعن سعيد بن المسيب وإبراهيم بن عبد الرحمن بن عوف والأعرج",
+      "translation": "ʿAbd al-Raḥmān ibn Ḥumayd narrated from Ibrāhīm ibn ʿAbd al-Raḥmān ibn ʿAwf.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-abdurrahman-humayd-from-araj",
+      "subjectId": "abdurrahman-al-araj",
+      "objectId": "abdurrahman-ibn-humayd-ibn-abdurrahman",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "وقد روى عن أبيه وعن سعيد بن المسيب وإبراهيم بن عبد الرحمن بن عوف والأعرج",
+      "translation": "ʿAbd al-Raḥmān ibn Ḥumayd narrated from al-Aʿraj.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-mutallib-from-said-musayyib",
+      "subjectId": "said-ibn-al-musayyab",
+      "objectId": "al-muttalib-ibn-al-saaib",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "وكان المطلب ختن سعيد بن المسيب على ابنته. وروى عنه",
+      "translation": "Al-Muṭṭalib ibn al-Sāʾib narrated from his father-in-law Saʿīd ibn al-Musayyib.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-sufyan-from-kathir-mutallib",
+      "subjectId": "kathir-ibn-kathir-ibn-al-muttalib",
+      "objectId": "sufyan-ibn-uyayna",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "وقد رآه سفيان بن عيينة وروى عنه",
+      "translation": "Sufyān ibn ʿUyayna saw and narrated from Kathīr ibn Kathīr.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-malik-from-yaqub-zayd",
+      "subjectId": "yaqub-ibn-zayd-ibn-talha",
+      "objectId": "malik-ibn-anas",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "وقد روى عنه مالك بن أنس",
+      "translation": "Mālik ibn Anas narrated from Yaʿqūb ibn Zayd.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-said-from-muhammad-ali-abbas",
+      "subjectId": "said-ibn-jubayr",
+      "objectId": "muhammad-ibn-ali-ibn-abdullah-abbas",
+      "relationType": "explicit_study",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "وكان محمد بن علي بن عبد الله قد سمع أيضا وسأل سعيد بن جبير متى تقطع التلبية",
+      "translation": "Muḥammad ibn ʿAlī ibn ʿAbd Allāh sought a ruling from Saʿīd ibn Jubayr about when to stop the talbiya.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-dawud-from-father",
+      "subjectId": "abdullah-ibn-abbas",
+      "objectId": "dawud-ibn-ali-ibn-abdullah-abbas",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "وروى داود عن أبيه",
+      "translation": "Dāwūd ibn ʿAlī narrated from his father, ʿAbd Allāh ibn ʿAbbās.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-ibn-abi-layla-from-dawud",
+      "subjectId": "dawud-ibn-ali-ibn-abdullah-abbas",
+      "objectId": "muhammad-ibn-abdurrahman-ibn-abi-layla",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "وقد روى محمد بن عبد الرحمن بن أبي ليلى وغيره عن داود بن علي",
+      "translation": "Muḥammad ibn ʿAbd al-Raḥmān ibn Abī Laylā narrated from Dāwūd ibn ʿAlī.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-husayn-from-father-ubaydullah",
+      "subjectId": "abdullah-ibn-ubaydullah-ibn-abbas",
+      "objectId": "husayn-ibn-abdullah-ibn-ubaydullah-ibn-abbas",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "وقد روى عن أبيه وعن عكرمة",
+      "translation": "Ḥusayn ibn ʿAbd Allāh narrated from his father, ʿAbd Allāh ibn ʿUbayd Allāh.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-husayn-from-ikrima",
+      "subjectId": "ikrima-mawla-ibn-abbas",
+      "objectId": "husayn-ibn-abdullah-ibn-ubaydullah-ibn-abbas",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "وقد روى عن أبيه وعن عكرمة",
+      "translation": "Ḥusayn ibn ʿAbd Allāh narrated from ʿIkrima, the freedman of Ibn ʿAbbās.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-ibn-ishaq-from-husayn-abbas",
+      "subjectId": "husayn-ibn-abdullah-ibn-ubaydullah-ibn-abbas",
+      "objectId": "muhammad-ibn-ishaq",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "وروى عنه محمد بن إسحاق وابن جريج والحجاج بن أرطاة وشريك بن عبد الله وسليمان بن بلال وعبد الله بن المبارك وأبو بكر بن أبي سبرة",
+      "translation": "Muḥammad ibn Isḥāq narrated from Ḥusayn ibn ʿAbd Allāh.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-ibn-jurayj-from-husayn-abbas",
+      "subjectId": "husayn-ibn-abdullah-ibn-ubaydullah-ibn-abbas",
+      "objectId": "abd-al-malik-ibn-abd-al-aziz-ibn-jurayj",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "وروى عنه محمد بن إسحاق وابن جريج والحجاج بن أرطاة وشريك بن عبد الله وسليمان بن بلال وعبد الله بن المبارك وأبو بكر بن أبي سبرة",
+      "translation": "Ibn Jurayj narrated from Ḥusayn ibn ʿAbd Allāh.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-hajjaj-from-husayn-abbas",
+      "subjectId": "husayn-ibn-abdullah-ibn-ubaydullah-ibn-abbas",
+      "objectId": "hajjaj-ibn-artah",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "وروى عنه محمد بن إسحاق وابن جريج والحجاج بن أرطاة وشريك بن عبد الله وسليمان بن بلال وعبد الله بن المبارك وأبو بكر بن أبي سبرة",
+      "translation": "Al-Ḥajjāj ibn Arṭāh narrated from Ḥusayn ibn ʿAbd Allāh.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-sharik-from-husayn-abbas",
+      "subjectId": "husayn-ibn-abdullah-ibn-ubaydullah-ibn-abbas",
+      "objectId": "sharik-ibn-abdullah-al-nakhai",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "وروى عنه محمد بن إسحاق وابن جريج والحجاج بن أرطاة وشريك بن عبد الله وسليمان بن بلال وعبد الله بن المبارك وأبو بكر بن أبي سبرة",
+      "translation": "Sharīk ibn ʿAbd Allāh narrated from Ḥusayn ibn ʿAbd Allāh.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-sulayman-bilal-from-husayn-abbas",
+      "subjectId": "husayn-ibn-abdullah-ibn-ubaydullah-ibn-abbas",
+      "objectId": "sulayman-ibn-bilal",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "وروى عنه محمد بن إسحاق وابن جريج والحجاج بن أرطاة وشريك بن عبد الله وسليمان بن بلال وعبد الله بن المبارك وأبو بكر بن أبي سبرة",
+      "translation": "Sulaymān ibn Bilāl narrated from Ḥusayn ibn ʿAbd Allāh.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-ibn-mubarak-from-husayn-abbas",
+      "subjectId": "husayn-ibn-abdullah-ibn-ubaydullah-ibn-abbas",
+      "objectId": "abdullah-ibn-al-mubarak",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "وروى عنه محمد بن إسحاق وابن جريج والحجاج بن أرطاة وشريك بن عبد الله وسليمان بن بلال وعبد الله بن المبارك وأبو بكر بن أبي سبرة",
+      "translation": "ʿAbd Allāh ibn al-Mubārak narrated from Ḥusayn ibn ʿAbd Allāh.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-abu-bakr-sabra-from-husayn-abbas",
+      "subjectId": "husayn-ibn-abdullah-ibn-ubaydullah-ibn-abbas",
+      "objectId": "abu-bakr-ibn-abdullah-abi-sabra",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "وروى عنه محمد بن إسحاق وابن جريج والحجاج بن أرطاة وشريك بن عبد الله وسليمان بن بلال وعبد الله بن المبارك وأبو بكر بن أبي سبرة",
+      "translation": "Abū Bakr ibn Abī Sabra narrated from Ḥusayn ibn ʿAbd Allāh.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-sufyan-from-abbas-mabad",
+      "subjectId": "abbas-ibn-abdullah-ibn-mabad",
+      "objectId": "sufyan-ibn-uyayna",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "وقد روى سفيان بن عيينة عن عباس بن عبد الله بن معبد",
+      "translation": "Sufyān ibn ʿUyayna narrated from al-ʿAbbās ibn ʿAbd Allāh ibn Maʿbad.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-muhammad-umar-from-umar-ali",
+      "subjectId": "umar-ibn-ali-abi-talib",
+      "objectId": "muhammad-ibn-umar-ibn-ali-abi-talib",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "سمع من أبيه ومن علي بن حسين",
+      "translation": "Muḥammad ibn ʿUmar ibn ʿAlī heard from his father, ʿUmar ibn ʿAlī ibn Abī Ṭālib.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-muhammad-umar-from-ali-husayn",
+      "subjectId": "ali-ibn-al-husayn",
+      "objectId": "muhammad-ibn-umar-ibn-ali-abi-talib",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "سمع من أبيه ومن علي بن حسين",
+      "translation": "Muḥammad ibn ʿUmar ibn ʿAlī heard from ʿAlī ibn al-Ḥusayn.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-abdullah-aqil-from-tufayl",
+      "subjectId": "tufayl-ibn-abi",
+      "objectId": "abdullah-ibn-muhammad-ibn-aqil",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "روى عن الطفيل بن أبي وعن ربيع بنت معوذ بن عفراء وعن محمد بن الحنفية",
+      "translation": "ʿAbd Allāh ibn Muḥammad ibn ʿAqīl narrated from Ṭufayl ibn Abī.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-abdullah-aqil-from-rabia",
+      "subjectId": "rabi-bint-muawwidh",
+      "objectId": "abdullah-ibn-muhammad-ibn-aqil",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "روى عن الطفيل بن أبي وعن ربيع بنت معوذ بن عفراء وعن محمد بن الحنفية",
+      "translation": "ʿAbd Allāh ibn Muḥammad ibn ʿAqīl narrated from al-Rubayyiʿ bint Muʿawwidh.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-abdullah-aqil-from-muhammad-hanafiyya",
+      "subjectId": "muhammad-ibn-al-hanafiyya",
+      "objectId": "abdullah-ibn-muhammad-ibn-aqil",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "روى عن الطفيل بن أبي وعن ربيع بنت معوذ بن عفراء وعن محمد بن الحنفية",
+      "translation": "ʿAbd Allāh ibn Muḥammad ibn ʿAqīl narrated from Muḥammad ibn al-Ḥanafiyya.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-ibn-jurayj-from-sadiq-musa",
+      "subjectId": "sadiq-ibn-musa-ibn-abdullah-zubayr",
+      "objectId": "abd-al-malik-ibn-abd-al-aziz-ibn-jurayj",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "روى ابن جريج عن صديق بن موسى",
+      "translation": "Ibn Jurayj narrated from Ṣiddīq ibn Mūsā.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-ibn-abi-dhib-from-harith",
+      "subjectId": "al-harith-ibn-abdurrahman-abi-dhib",
+      "objectId": "muhammad-ibn-abd-al-rahman-ibn-abi-dhib",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1105–1144",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27253"
+      },
+      "arabicText": "لا نعلم أحدا روى عنه غير ابن أخته محمد بن عبد الرحمن بن أبي ذئب",
+      "translation": "Muḥammad ibn ʿAbd al-Raḥmān ibn Abī Dhiʾb was the only person Ibn Saʿd knew to have narrated from al-Ḥārith.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
     }
   ]
 }
