@@ -22794,26 +22794,6 @@
       "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text."
     },
     {
-      "id": "ubayd-ibn-umayr",
-      "names": [
-        {
-          "value": "عبيد بن عمير",
-          "language": "ar",
-          "kind": "personal",
-          "sourceId": "ibn-sad-tabaqat"
-        },
-        {
-          "value": "ʿUbayd ibn ʿUmayr",
-          "language": "en",
-          "kind": "normalized",
-          "sourceId": "ibn-sad-tabaqat"
-        }
-      ],
-      "generation": "tabii",
-      "identityStatus": "identified",
-      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text."
-    },
-    {
       "id": "abd-al-rahman-ibn-yazid",
       "names": [
         {
