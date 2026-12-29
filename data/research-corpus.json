@@ -5,8 +5,8 @@
     "tabii",
     "atba_al_tabii"
   ],
-  "status": "initial_source_extraction",
-  "note": "Initial source-located batch from Ibn Sa'd. Records are not yet cross-checked; do not publish them as reviewed. Arabic transcription and independent rijal corroboration are pending.",
+  "status": "source_extraction_corrected",
+  "note": "Corrected first extraction: only the specific names in Ibn Sa'd's sentence about ʿUrwa's narrations are represented as ʿUrwa relationship claims. Earlier claims derived by confusing the section heading with the individual biography were removed. Person-level evidence is recorded for these named individuals. Arabic transcription and independent cross-checks remain pending.",
   "sources": [
     {
       "id": "ibn-sad-tabaqat",
@@ -141,7 +141,21 @@
       ],
       "generation": "tabii",
       "identityStatus": "identified",
-      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 136,
+            "section": "Biography of ʿUrwa ibn al-Zubayr",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Biography heading and explicit narrator-source list."
+        }
+      ]
     },
     {
       "id": "umar-ibn-al-khattab",
@@ -181,7 +195,21 @@
       ],
       "generation": "sahabi",
       "identityStatus": "identified",
-      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": "136–137",
+            "section": "The second class of the Successors of Medina; ʿUrwa ibn al-Zubayr biography",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Name appears in the explicit list of ʿUrwa's reported sources. Verify against the Arabic printed edition."
+        }
+      ]
     },
     {
       "id": "abdullah-ibn-umar",
@@ -201,7 +229,21 @@
       ],
       "generation": "sahabi",
       "identityStatus": "identified",
-      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": "136–137",
+            "section": "The second class of the Successors of Medina; ʿUrwa ibn al-Zubayr biography",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Name appears in the explicit list of ʿUrwa's reported sources. Verify against the Arabic printed edition."
+        }
+      ]
     },
     {
       "id": "jabir-ibn-abdullah",
@@ -281,7 +323,21 @@
       ],
       "generation": "sahabi",
       "identityStatus": "identified",
-      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": "136–137",
+            "section": "The second class of the Successors of Medina; ʿUrwa ibn al-Zubayr biography",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Name appears in the explicit list of ʿUrwa's reported sources. Verify against the Arabic printed edition."
+        }
+      ]
     },
     {
       "id": "abu-hurayra",
@@ -301,7 +357,21 @@
       ],
       "generation": "sahabi",
       "identityStatus": "identified",
-      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": "136–137",
+            "section": "The second class of the Successors of Medina; ʿUrwa ibn al-Zubayr biography",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Name appears in the explicit list of ʿUrwa's reported sources. Verify against the Arabic printed edition."
+        }
+      ]
     },
     {
       "id": "salama-ibn-al-akwa",
@@ -341,7 +411,21 @@
       ],
       "generation": "sahabi",
       "identityStatus": "identified",
-      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": "136–137",
+            "section": "The second class of the Successors of Medina; ʿUrwa ibn al-Zubayr biography",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Name appears in the explicit list of ʿUrwa's reported sources. Verify against the Arabic printed edition."
+        }
+      ]
     },
     {
       "id": "aisha-bint-abi-bakr",
@@ -361,7 +445,21 @@
       ],
       "generation": "sahabi",
       "identityStatus": "identified",
-      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": "136–137",
+            "section": "The second class of the Successors of Medina; ʿUrwa ibn al-Zubayr biography",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Name appears in the explicit list of ʿUrwa's reported sources. Verify against the Arabic printed edition."
+        }
+      ]
     },
     {
       "id": "umm-salama",
@@ -421,7 +519,21 @@
       ],
       "generation": "sahabi",
       "identityStatus": "identified",
-      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": "136–137",
+            "section": "The second class of the Successors of Medina; ʿUrwa ibn al-Zubayr biography",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Name appears in the explicit list of ʿUrwa's reported sources. Verify against the Arabic printed edition."
+        }
+      ]
     },
     {
       "id": "abdurrahman-ibn-abd-al-qari",
@@ -441,7 +553,21 @@
       ],
       "generation": "tabii",
       "identityStatus": "identified",
-      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": "136–137",
+            "section": "The second class of the Successors of Medina; ʿUrwa ibn al-Zubayr biography",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Name appears in the explicit list of ʿUrwa's reported sources. Verify against the Arabic printed edition."
+        }
+      ]
     },
     {
       "id": "bashir-ibn-abi-masud",
@@ -461,7 +587,21 @@
       ],
       "generation": "tabii",
       "identityStatus": "identified",
-      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": "136–137",
+            "section": "The second class of the Successors of Medina; ʿUrwa ibn al-Zubayr biography",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Name appears in the explicit list of ʿUrwa's reported sources. Verify against the Arabic printed edition."
+        }
+      ]
     },
     {
       "id": "zubayd-ibn-al-salt",
@@ -481,7 +621,21 @@
       ],
       "generation": "tabii",
       "identityStatus": "identified",
-      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": "136–137",
+            "section": "The second class of the Successors of Medina; ʿUrwa ibn al-Zubayr biography",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Name appears in the explicit list of ʿUrwa's reported sources. Verify against the Arabic printed edition."
+        }
+      ]
     },
     {
       "id": "yahya-ibn-abd-al-rahman-ibn-hatib",
@@ -501,7 +655,21 @@
       ],
       "generation": "tabii",
       "identityStatus": "identified",
-      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": "136–137",
+            "section": "The second class of the Successors of Medina; ʿUrwa ibn al-Zubayr biography",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Name appears in the explicit list of ʿUrwa's reported sources. Verify against the Arabic printed edition."
+        }
+      ]
     },
     {
       "id": "jumhan",
@@ -521,10 +689,348 @@
       ],
       "generation": "tabii",
       "identityStatus": "identified",
-      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": "136–137",
+            "section": "The second class of the Successors of Medina; ʿUrwa ibn al-Zubayr biography",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Name appears in the explicit list of ʿUrwa's reported sources. Verify against the Arabic printed edition."
+        }
+      ]
+    },
+    {
+      "id": "zubayr-ibn-al-awwam",
+      "names": [
+        {
+          "value": "الزبير بن العوام",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Zubayr ibn al-ʿAwwām",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Named in Ibn Saʿd's specific list of those from whom ʿUrwa ibn al-Zubayr related (vol. 5, p. 136–137). Individual identity and generation classification still require independent cross-checking.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": "136–137",
+            "section": "The second class of the Successors of Medina; ʿUrwa ibn al-Zubayr biography",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Name appears in the explicit list of ʿUrwa's reported sources. Verify against the Arabic printed edition."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-al-arqam",
+      "names": [
+        {
+          "value": "عبد الله بن الأرقم",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn al-Arqam",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Named in Ibn Saʿd's specific list of those from whom ʿUrwa ibn al-Zubayr related (vol. 5, p. 136–137). Individual identity and generation classification still require independent cross-checking.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": "136–137",
+            "section": "The second class of the Successors of Medina; ʿUrwa ibn al-Zubayr biography",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Name appears in the explicit list of ʿUrwa's reported sources. Verify against the Arabic printed edition."
+        }
+      ]
+    },
+    {
+      "id": "abu-ayyub-al-ansari",
+      "names": [
+        {
+          "value": "أبو أيوب الأنصاري",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Ayyūb al-Anṣārī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Named in Ibn Saʿd's specific list of those from whom ʿUrwa ibn al-Zubayr related (vol. 5, p. 136–137). Individual identity and generation classification still require independent cross-checking.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": "136–137",
+            "section": "The second class of the Successors of Medina; ʿUrwa ibn al-Zubayr biography",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Name appears in the explicit list of ʿUrwa's reported sources. Verify against the Arabic printed edition."
+        }
+      ]
+    },
+    {
+      "id": "numan-ibn-bashir",
+      "names": [
+        {
+          "value": "النعمان بن بشير",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Nuʿmān ibn Bashīr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Named in Ibn Saʿd's specific list of those from whom ʿUrwa ibn al-Zubayr related (vol. 5, p. 136–137). Individual identity and generation classification still require independent cross-checking.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": "136–137",
+            "section": "The second class of the Successors of Medina; ʿUrwa ibn al-Zubayr biography",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Name appears in the explicit list of ʿUrwa's reported sources. Verify against the Arabic printed edition."
+        }
+      ]
+    },
+    {
+      "id": "muawiya-ibn-abi-sufyan",
+      "names": [
+        {
+          "value": "معاوية",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muʿāwiya ibn Abī Sufyān",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Named in Ibn Saʿd's specific list of those from whom ʿUrwa ibn al-Zubayr related (vol. 5, p. 136–137). Individual identity and generation classification still require independent cross-checking.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": "136–137",
+            "section": "The second class of the Successors of Medina; ʿUrwa ibn al-Zubayr biography",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Name appears in the explicit list of ʿUrwa's reported sources. Verify against the Arabic printed edition."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-al-zubayr",
+      "names": [
+        {
+          "value": "عبد الله بن الزبير",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn al-Zubayr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Named in Ibn Saʿd's specific list of those from whom ʿUrwa ibn al-Zubayr related (vol. 5, p. 136–137). Individual identity and generation classification still require independent cross-checking.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": "136–137",
+            "section": "The second class of the Successors of Medina; ʿUrwa ibn al-Zubayr biography",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Name appears in the explicit list of ʿUrwa's reported sources. Verify against the Arabic printed edition."
+        }
+      ]
+    },
+    {
+      "id": "miswar-ibn-makhrama",
+      "names": [
+        {
+          "value": "المسور بن مخرمة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Miswar ibn Makhrama",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Named in Ibn Saʿd's specific list of those from whom ʿUrwa ibn al-Zubayr related (vol. 5, p. 136–137). Individual identity and generation classification still require independent cross-checking.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": "136–137",
+            "section": "The second class of the Successors of Medina; ʿUrwa ibn al-Zubayr biography",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Name appears in the explicit list of ʿUrwa's reported sources. Verify against the Arabic printed edition."
+        }
+      ]
+    },
+    {
+      "id": "marwan-ibn-al-hakam",
+      "names": [
+        {
+          "value": "مروان بن الحكم",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Marwān ibn al-Ḥakam",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Named in Ibn Saʿd's specific list of those from whom ʿUrwa ibn al-Zubayr related (vol. 5, p. 136–137). Individual identity and generation classification still require independent cross-checking.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": "136–137",
+            "section": "The second class of the Successors of Medina; ʿUrwa ibn al-Zubayr biography",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Name appears in the explicit list of ʿUrwa's reported sources. Verify against the Arabic printed edition."
+        }
+      ]
+    },
+    {
+      "id": "zaynab-bint-abi-salama",
+      "names": [
+        {
+          "value": "زينب بنت أبي سلمة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Zaynab bint Abī Salama",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "notes": "Named in Ibn Saʿd's specific list of those from whom ʿUrwa ibn al-Zubayr related (vol. 5, p. 136–137). Individual identity and generation classification still require independent cross-checking.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": "136–137",
+            "section": "The second class of the Successors of Medina; ʿUrwa ibn al-Zubayr biography",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Name appears in the explicit list of ʿUrwa's reported sources. Verify against the Arabic printed edition."
+        }
+      ]
     }
   ],
   "claims": [
+    {
+      "id": "ibnsad-urwa-from-zubayr-ibn-al-awwam",
+      "subjectId": "zubayr-ibn-al-awwam",
+      "objectId": "urwa-ibn-al-zubayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": "136–137",
+        "section": "Biography of ʿUrwa ibn al-Zubayr",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+      },
+      "translation": "Ibn Saʿd explicitly lists al-Zubayr ibn al-ʿAwwām among those from whom ʿUrwa related.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "This is the specific list in ʿUrwa's biography, not the preceding section heading listing sources for the Medinan Successors as a group. Arabic transcription and independent corroboration remain pending."
+    },
     {
       "id": "ibnsad-urwa-from-zayd-ibn-thabit",
       "subjectId": "zayd-ibn-thabit",
@@ -533,15 +1039,15 @@
       "sourceId": "ibn-sad-tabaqat",
       "locator": {
         "volume": 5,
-        "page": 136,
-        "section": "The second class of the Successors of Medina",
+        "page": "136–137",
+        "section": "Biography of ʿUrwa ibn al-Zubayr",
         "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
       },
-      "translation": "Ibn Saʿd states that ʿUrwa related from Zayd ibn Thābit.",
+      "translation": "Ibn Saʿd explicitly lists Zayd ibn Thābit among those from whom ʿUrwa related.",
       "wordingType": "paraphrase",
       "status": "source_located",
       "confidence": "high",
-      "reviewNotes": "Explicit narrator-source listing in Ibn Saʿd; Arabic wording should be transcribed from the Arabic view and independently cross-checked."
+      "reviewNotes": "This is the specific list in ʿUrwa's biography, not the preceding section heading listing sources for the Medinan Successors as a group. Arabic transcription and independent corroboration remain pending."
     },
     {
       "id": "ibnsad-urwa-from-usama-ibn-zayd",
@@ -551,105 +1057,69 @@
       "sourceId": "ibn-sad-tabaqat",
       "locator": {
         "volume": 5,
-        "page": 136,
-        "section": "The second class of the Successors of Medina",
+        "page": "136–137",
+        "section": "Biography of ʿUrwa ibn al-Zubayr",
         "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
       },
-      "translation": "Ibn Saʿd includes Usāma ibn Zayd among those from whom ʿUrwa related.",
+      "translation": "Ibn Saʿd explicitly lists Usāma ibn Zayd among those from whom ʿUrwa related.",
       "wordingType": "paraphrase",
       "status": "source_located",
       "confidence": "high",
-      "reviewNotes": "Explicit narrator-source listing in Ibn Saʿd; Arabic wording and independent corroboration remain pending."
+      "reviewNotes": "This is the specific list in ʿUrwa's biography, not the preceding section heading listing sources for the Medinan Successors as a group. Arabic transcription and independent corroboration remain pending."
     },
     {
-      "id": "ibnsad-urwa-from-abdullah-ibn-umar",
-      "subjectId": "abdullah-ibn-umar",
+      "id": "ibnsad-urwa-from-abdullah-ibn-al-arqam",
+      "subjectId": "abdullah-ibn-al-arqam",
       "objectId": "urwa-ibn-al-zubayr",
       "relationType": "narrated_from",
       "sourceId": "ibn-sad-tabaqat",
       "locator": {
         "volume": 5,
-        "page": 136,
-        "section": "The second class of the Successors of Medina",
+        "page": "136–137",
+        "section": "Biography of ʿUrwa ibn al-Zubayr",
         "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
       },
-      "translation": "Ibn Saʿd includes ʿAbd Allāh ibn ʿUmar among those from whom ʿUrwa related.",
+      "translation": "Ibn Saʿd explicitly lists ʿAbd Allāh ibn al-Arqam among those from whom ʿUrwa related.",
       "wordingType": "paraphrase",
       "status": "source_located",
       "confidence": "high",
-      "reviewNotes": "Explicit narrator-source listing in Ibn Saʿd; Arabic wording and independent corroboration remain pending."
+      "reviewNotes": "This is the specific list in ʿUrwa's biography, not the preceding section heading listing sources for the Medinan Successors as a group. Arabic transcription and independent corroboration remain pending."
     },
     {
-      "id": "ibnsad-urwa-from-jabir-ibn-abdullah",
-      "subjectId": "jabir-ibn-abdullah",
+      "id": "ibnsad-urwa-from-abu-ayyub-al-ansari",
+      "subjectId": "abu-ayyub-al-ansari",
       "objectId": "urwa-ibn-al-zubayr",
       "relationType": "narrated_from",
       "sourceId": "ibn-sad-tabaqat",
       "locator": {
         "volume": 5,
-        "page": 136,
-        "section": "The second class of the Successors of Medina",
+        "page": "136–137",
+        "section": "Biography of ʿUrwa ibn al-Zubayr",
         "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
       },
-      "translation": "Ibn Saʿd includes Jābir ibn ʿAbd Allāh among those from whom ʿUrwa related.",
+      "translation": "Ibn Saʿd explicitly lists Abū Ayyūb al-Anṣārī among those from whom ʿUrwa related.",
       "wordingType": "paraphrase",
       "status": "source_located",
       "confidence": "high",
-      "reviewNotes": "Explicit narrator-source listing in Ibn Saʿd; Arabic wording and independent corroboration remain pending."
+      "reviewNotes": "This is the specific list in ʿUrwa's biography, not the preceding section heading listing sources for the Medinan Successors as a group. Arabic transcription and independent corroboration remain pending."
     },
     {
-      "id": "ibnsad-urwa-from-abu-said-al-khudri",
-      "subjectId": "abu-said-al-khudri",
+      "id": "ibnsad-urwa-from-numan-ibn-bashir",
+      "subjectId": "numan-ibn-bashir",
       "objectId": "urwa-ibn-al-zubayr",
       "relationType": "narrated_from",
       "sourceId": "ibn-sad-tabaqat",
       "locator": {
         "volume": 5,
-        "page": 136,
-        "section": "The second class of the Successors of Medina",
+        "page": "136–137",
+        "section": "Biography of ʿUrwa ibn al-Zubayr",
         "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
       },
-      "translation": "Ibn Saʿd includes Abū Saʿīd al-Khudrī among those from whom ʿUrwa related.",
+      "translation": "Ibn Saʿd explicitly lists al-Nuʿmān ibn Bashīr among those from whom ʿUrwa related.",
       "wordingType": "paraphrase",
       "status": "source_located",
       "confidence": "high",
-      "reviewNotes": "Explicit narrator-source listing in Ibn Saʿd; Arabic wording and independent corroboration remain pending."
-    },
-    {
-      "id": "ibnsad-urwa-from-rafi-ibn-khadij",
-      "subjectId": "rafi-ibn-khadij",
-      "objectId": "urwa-ibn-al-zubayr",
-      "relationType": "narrated_from",
-      "sourceId": "ibn-sad-tabaqat",
-      "locator": {
-        "volume": 5,
-        "page": 136,
-        "section": "The second class of the Successors of Medina",
-        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
-      },
-      "translation": "Ibn Saʿd includes Rāfiʿ ibn Khadīj among those from whom ʿUrwa related.",
-      "wordingType": "paraphrase",
-      "status": "source_located",
-      "confidence": "high",
-      "reviewNotes": "Explicit narrator-source listing in Ibn Saʿd; Arabic wording and independent corroboration remain pending."
-    },
-    {
-      "id": "ibnsad-urwa-from-abdullah-ibn-amr",
-      "subjectId": "abdullah-ibn-amr",
-      "objectId": "urwa-ibn-al-zubayr",
-      "relationType": "narrated_from",
-      "sourceId": "ibn-sad-tabaqat",
-      "locator": {
-        "volume": 5,
-        "page": 136,
-        "section": "The second class of the Successors of Medina",
-        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
-      },
-      "translation": "Ibn Saʿd includes ʿAbd Allāh ibn ʿAmr among those from whom ʿUrwa related.",
-      "wordingType": "paraphrase",
-      "status": "source_located",
-      "confidence": "high",
-      "reviewNotes": "Explicit narrator-source listing in Ibn Saʿd; Arabic wording and independent corroboration remain pending."
+      "reviewNotes": "This is the specific list in ʿUrwa's biography, not the preceding section heading listing sources for the Medinan Successors as a group. Arabic transcription and independent corroboration remain pending."
     },
     {
       "id": "ibnsad-urwa-from-abu-hurayra",
@@ -659,33 +1129,69 @@
       "sourceId": "ibn-sad-tabaqat",
       "locator": {
         "volume": 5,
-        "page": 136,
-        "section": "The second class of the Successors of Medina",
+        "page": "136–137",
+        "section": "Biography of ʿUrwa ibn al-Zubayr",
         "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
       },
-      "translation": "Ibn Saʿd includes Abū Hurayra among those from whom ʿUrwa related.",
+      "translation": "Ibn Saʿd explicitly lists Abū Hurayra among those from whom ʿUrwa related.",
       "wordingType": "paraphrase",
       "status": "source_located",
       "confidence": "high",
-      "reviewNotes": "Explicit narrator-source listing in Ibn Saʿd; Arabic wording and independent corroboration remain pending."
+      "reviewNotes": "This is the specific list in ʿUrwa's biography, not the preceding section heading listing sources for the Medinan Successors as a group. Arabic transcription and independent corroboration remain pending."
     },
     {
-      "id": "ibnsad-urwa-from-salama-ibn-al-akwa",
-      "subjectId": "salama-ibn-al-akwa",
+      "id": "ibnsad-urwa-from-muawiya-ibn-abi-sufyan",
+      "subjectId": "muawiya-ibn-abi-sufyan",
       "objectId": "urwa-ibn-al-zubayr",
       "relationType": "narrated_from",
       "sourceId": "ibn-sad-tabaqat",
       "locator": {
         "volume": 5,
-        "page": 136,
-        "section": "The second class of the Successors of Medina",
+        "page": "136–137",
+        "section": "Biography of ʿUrwa ibn al-Zubayr",
         "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
       },
-      "translation": "Ibn Saʿd includes Salama ibn al-Akwaʿ among those from whom ʿUrwa related.",
+      "translation": "Ibn Saʿd explicitly lists Muʿāwiya ibn Abī Sufyān among those from whom ʿUrwa related.",
       "wordingType": "paraphrase",
       "status": "source_located",
       "confidence": "high",
-      "reviewNotes": "Explicit narrator-source listing in Ibn Saʿd; Arabic wording and independent corroboration remain pending."
+      "reviewNotes": "This is the specific list in ʿUrwa's biography, not the preceding section heading listing sources for the Medinan Successors as a group. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-urwa-from-abdullah-ibn-amr",
+      "subjectId": "abdullah-ibn-amr",
+      "objectId": "urwa-ibn-al-zubayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": "136–137",
+        "section": "Biography of ʿUrwa ibn al-Zubayr",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+      },
+      "translation": "Ibn Saʿd explicitly lists ʿAbd Allāh ibn ʿAmr among those from whom ʿUrwa related.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "This is the specific list in ʿUrwa's biography, not the preceding section heading listing sources for the Medinan Successors as a group. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-urwa-from-abdullah-ibn-umar",
+      "subjectId": "abdullah-ibn-umar",
+      "objectId": "urwa-ibn-al-zubayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": "136–137",
+        "section": "Biography of ʿUrwa ibn al-Zubayr",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+      },
+      "translation": "Ibn Saʿd explicitly lists ʿAbd Allāh ibn ʿUmar among those from whom ʿUrwa related.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "This is the specific list in ʿUrwa's biography, not the preceding section heading listing sources for the Medinan Successors as a group. Arabic transcription and independent corroboration remain pending."
     },
     {
       "id": "ibnsad-urwa-from-abdullah-ibn-abbas",
@@ -695,15 +1201,51 @@
       "sourceId": "ibn-sad-tabaqat",
       "locator": {
         "volume": 5,
-        "page": 136,
-        "section": "The second class of the Successors of Medina",
+        "page": "136–137",
+        "section": "Biography of ʿUrwa ibn al-Zubayr",
         "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
       },
-      "translation": "Ibn Saʿd includes ʿAbd Allāh ibn ʿAbbās among those from whom ʿUrwa related.",
+      "translation": "Ibn Saʿd explicitly lists ʿAbd Allāh ibn ʿAbbās among those from whom ʿUrwa related.",
       "wordingType": "paraphrase",
       "status": "source_located",
       "confidence": "high",
-      "reviewNotes": "Explicit narrator-source listing in Ibn Saʿd; Arabic wording and independent corroboration remain pending."
+      "reviewNotes": "This is the specific list in ʿUrwa's biography, not the preceding section heading listing sources for the Medinan Successors as a group. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-urwa-from-abdullah-ibn-al-zubayr",
+      "subjectId": "abdullah-ibn-al-zubayr",
+      "objectId": "urwa-ibn-al-zubayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": "136–137",
+        "section": "Biography of ʿUrwa ibn al-Zubayr",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+      },
+      "translation": "Ibn Saʿd explicitly lists ʿAbd Allāh ibn al-Zubayr among those from whom ʿUrwa related.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "This is the specific list in ʿUrwa's biography, not the preceding section heading listing sources for the Medinan Successors as a group. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-urwa-from-miswar-ibn-makhrama",
+      "subjectId": "miswar-ibn-makhrama",
+      "objectId": "urwa-ibn-al-zubayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": "136–137",
+        "section": "Biography of ʿUrwa ibn al-Zubayr",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+      },
+      "translation": "Ibn Saʿd explicitly lists al-Miswar ibn Makhrama among those from whom ʿUrwa related.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "This is the specific list in ʿUrwa's biography, not the preceding section heading listing sources for the Medinan Successors as a group. Arabic transcription and independent corroboration remain pending."
     },
     {
       "id": "ibnsad-urwa-from-aisha-bint-abi-bakr",
@@ -713,69 +1255,141 @@
       "sourceId": "ibn-sad-tabaqat",
       "locator": {
         "volume": 5,
-        "page": 136,
-        "section": "The second class of the Successors of Medina",
+        "page": "136–137",
+        "section": "Biography of ʿUrwa ibn al-Zubayr",
         "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
       },
-      "translation": "Ibn Saʿd includes ʿĀʾisha among those from whom ʿUrwa related.",
+      "translation": "Ibn Saʿd explicitly lists ʿĀʾisha among those from whom ʿUrwa related.",
       "wordingType": "paraphrase",
       "status": "source_located",
       "confidence": "high",
-      "reviewNotes": "Explicit narrator-source listing in Ibn Saʿd; Arabic wording and independent corroboration remain pending."
+      "reviewNotes": "This is the specific list in ʿUrwa's biography, not the preceding section heading listing sources for the Medinan Successors as a group. Arabic transcription and independent corroboration remain pending."
     },
     {
-      "id": "ibnsad-urwa-from-umm-salama",
-      "subjectId": "umm-salama",
+      "id": "ibnsad-urwa-from-marwan-ibn-al-hakam",
+      "subjectId": "marwan-ibn-al-hakam",
       "objectId": "urwa-ibn-al-zubayr",
       "relationType": "narrated_from",
       "sourceId": "ibn-sad-tabaqat",
       "locator": {
         "volume": 5,
-        "page": 136,
-        "section": "The second class of the Successors of Medina",
+        "page": "136–137",
+        "section": "Biography of ʿUrwa ibn al-Zubayr",
         "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
       },
-      "translation": "Ibn Saʿd includes Umm Salama among those from whom ʿUrwa related.",
+      "translation": "Ibn Saʿd explicitly lists Marwān ibn al-Ḥakam among those from whom ʿUrwa related.",
       "wordingType": "paraphrase",
       "status": "source_located",
       "confidence": "high",
-      "reviewNotes": "Explicit narrator-source listing in Ibn Saʿd; Arabic wording and independent corroboration remain pending."
+      "reviewNotes": "This is the specific list in ʿUrwa's biography, not the preceding section heading listing sources for the Medinan Successors as a group. Arabic transcription and independent corroboration remain pending."
     },
     {
-      "id": "ibnsad-urwa-from-maymuna-bint-al-harith",
-      "subjectId": "maymuna-bint-al-harith",
+      "id": "ibnsad-urwa-from-zaynab-bint-abi-salama",
+      "subjectId": "zaynab-bint-abi-salama",
       "objectId": "urwa-ibn-al-zubayr",
       "relationType": "narrated_from",
       "sourceId": "ibn-sad-tabaqat",
       "locator": {
         "volume": 5,
-        "page": 136,
-        "section": "The second class of the Successors of Medina",
+        "page": "136–137",
+        "section": "Biography of ʿUrwa ibn al-Zubayr",
         "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
       },
-      "translation": "Ibn Saʿd includes Maymūna among those from whom ʿUrwa related.",
+      "translation": "Ibn Saʿd explicitly lists Zaynab bint Abī Salama among those from whom ʿUrwa related.",
       "wordingType": "paraphrase",
       "status": "source_located",
       "confidence": "high",
-      "reviewNotes": "Explicit narrator-source listing in Ibn Saʿd; Arabic wording and independent corroboration remain pending."
+      "reviewNotes": "This is the specific list in ʿUrwa's biography, not the preceding section heading listing sources for the Medinan Successors as a group. Arabic transcription and independent corroboration remain pending."
     },
     {
-      "id": "ibnsad-umar-from-abdurrahman-ibn-al-harith",
-      "subjectId": "umar-ibn-al-khattab",
-      "objectId": "abdurrahman-ibn-al-harith-ibn-hisham",
+      "id": "ibnsad-urwa-from-abdurrahman-ibn-abd-al-qari",
+      "subjectId": "abdurrahman-ibn-abd-al-qari",
+      "objectId": "urwa-ibn-al-zubayr",
       "relationType": "narrated_from",
       "sourceId": "ibn-sad-tabaqat",
       "locator": {
         "volume": 5,
-        "page": 3,
-        "section": "The first class of the Successors of Medina",
-        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/501-born-in-the-prophets-time"
+        "page": "136–137",
+        "section": "Biography of ʿUrwa ibn al-Zubayr",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
       },
-      "translation": "Ibn Saʿd states that ʿAbd al-Raḥmān ibn al-Ḥārith related from ʿUmar ibn al-Khaṭṭāb.",
+      "translation": "Ibn Saʿd explicitly lists ʿAbd al-Raḥmān ibn ʿAbd al-Qārī among those from whom ʿUrwa related.",
       "wordingType": "paraphrase",
       "status": "source_located",
       "confidence": "high",
-      "reviewNotes": "Explicit statement in the biography; Arabic wording and independent corroboration remain pending."
+      "reviewNotes": "This is the specific list in ʿUrwa's biography, not the preceding section heading listing sources for the Medinan Successors as a group. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-urwa-from-bashir-ibn-abi-masud",
+      "subjectId": "bashir-ibn-abi-masud",
+      "objectId": "urwa-ibn-al-zubayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": "136–137",
+        "section": "Biography of ʿUrwa ibn al-Zubayr",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+      },
+      "translation": "Ibn Saʿd explicitly lists Bashīr ibn Abī Masʿūd al-Anṣārī among those from whom ʿUrwa related.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "This is the specific list in ʿUrwa's biography, not the preceding section heading listing sources for the Medinan Successors as a group. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-urwa-from-zubayd-ibn-al-salt",
+      "subjectId": "zubayd-ibn-al-salt",
+      "objectId": "urwa-ibn-al-zubayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": "136–137",
+        "section": "Biography of ʿUrwa ibn al-Zubayr",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+      },
+      "translation": "Ibn Saʿd explicitly lists Zubayd ibn al-Ṣalt among those from whom ʿUrwa related.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "This is the specific list in ʿUrwa's biography, not the preceding section heading listing sources for the Medinan Successors as a group. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-urwa-from-yahya-ibn-abd-al-rahman-ibn-hatib",
+      "subjectId": "yahya-ibn-abd-al-rahman-ibn-hatib",
+      "objectId": "urwa-ibn-al-zubayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": "136–137",
+        "section": "Biography of ʿUrwa ibn al-Zubayr",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+      },
+      "translation": "Ibn Saʿd explicitly lists Yaḥyā ibn ʿAbd al-Raḥmān ibn Ḥāṭib among those from whom ʿUrwa related.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "This is the specific list in ʿUrwa's biography, not the preceding section heading listing sources for the Medinan Successors as a group. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-urwa-from-jumhan",
+      "subjectId": "jumhan",
+      "objectId": "urwa-ibn-al-zubayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": "136–137",
+        "section": "Biography of ʿUrwa ibn al-Zubayr",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+      },
+      "translation": "Ibn Saʿd explicitly lists Jumhān, freedman of the Aslamīs among those from whom ʿUrwa related.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "This is the specific list in ʿUrwa's biography, not the preceding section heading listing sources for the Medinan Successors as a group. Arabic transcription and independent corroboration remain pending."
     }
   ]
 }
