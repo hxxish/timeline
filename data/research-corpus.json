@@ -3305,6 +3305,138 @@
           "notes": "Ibn Saʿd's transmitter is identified in the margin as al-Mājishūn. Full identity and generation need separate confirmation."
         }
       ]
+    },
+    {
+      "id": "abd-al-malik-ibn-al-mughira",
+      "names": [
+        {
+          "value": "عبد الملك بن المغيرة بن نوفل",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Malik ibn al-Mughīra ibn Nawfal",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 172,
+            "section": "Entry 756: ʿAbd al-Malik ibn al-Mughīra",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%B5%D8%A7%D8%AF%D8%B1-%D8%AC%D9%84%D8%AF-05-58ad560d/text/0009"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's continuation of the second class of Medinan Successors."
+        }
+      ]
+    },
+    {
+      "id": "abu-bakr-ibn-sulayman-ibn-abi-hathma",
+      "names": [
+        {
+          "value": "أبو بكر بن سليمان بن أبي حثمة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Bakr ibn Sulaymān ibn Abī Ḥathma",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 172,
+            "section": "Entry 757: Abū Bakr ibn Sulaymān",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%B5%D8%A7%D8%AF%D8%B1-%D8%AC%D9%84%D8%AF-05-58ad560d/text/0009"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's continuation of the second class of Medinan Successors."
+        }
+      ]
+    },
+    {
+      "id": "uthman-ibn-sulayman-ibn-abi-hathma",
+      "names": [
+        {
+          "value": "عثمان بن سليمان بن أبي حثمة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUthmān ibn Sulaymān ibn Abī Ḥathma",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 172,
+            "section": "Entry 758: ʿUthmān ibn Sulaymān",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%B5%D8%A7%D8%AF%D8%B1-%D8%AC%D9%84%D8%AF-05-58ad560d/text/0009"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's continuation of the second class of Medinan Successors."
+        }
+      ]
+    },
+    {
+      "id": "sad-ibn-abi-waqqas",
+      "names": [
+        {
+          "value": "سعد بن أبي وقاص",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Saʿd ibn Abī Waqqāṣ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 172,
+            "section": "Entry 756: ʿAbd al-Malik ibn al-Mughīra",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%B5%D8%A7%D8%AF%D8%B1-%D8%AC%D9%84%D8%AF-05-58ad560d/text/0009"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's continuation of the second class of Medinan Successors."
+        }
+      ]
     }
   ],
   "claims": [
@@ -5688,6 +5820,44 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "The report says he read to them after their discussion; do not interpret this alone as formal studentship."
+    },
+    {
+      "id": "ibnsad-sad-to-abu-bakr-sulayman",
+      "subjectId": "sad-ibn-abi-waqqas",
+      "objectId": "abu-bakr-ibn-sulayman-ibn-abi-hathma",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 172,
+        "section": "Entry 757: Abū Bakr ibn Sulaymān ibn Abī Ḥathma",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%B5%D8%A7%D8%AF%D8%B1-%D8%AC%D9%84%D8%AF-05-58ad560d/text/0009"
+      },
+      "arabicText": "سمع أبو بكر بن سليمان من سعد بن أبي وقاص وروى عنه الزهري",
+      "translation": "Abū Bakr ibn Sulaymān heard from Saʿd ibn Abī Waqqāṣ.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit source/student relationship statement in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-abu-bakr-sulayman-to-zuhri",
+      "subjectId": "abu-bakr-ibn-sulayman-ibn-abi-hathma",
+      "objectId": "al-zuhri",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 172,
+        "section": "Entry 757: Abū Bakr ibn Sulaymān ibn Abī Ḥathma",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%B5%D8%A7%D8%AF%D8%B1-%D8%AC%D9%84%D8%AF-05-58ad560d/text/0009"
+      },
+      "arabicText": "سمع أبو بكر بن سليمان من سعد بن أبي وقاص وروى عنه الزهري",
+      "translation": "Al-Zuhrī narrated from Abū Bakr ibn Sulaymān.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit source/student relationship statement in Ibn Saʿd."
     }
   ]
 }
