@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "1.0",
+  "scope": [
+    "sahabi",
+    "tabii",
+    "atba_al_tabii"
+  ],
+  "status": "source_catalogue_started",
+  "note": "This file is the source catalogue foundation. No people or teacher-student claims are marked reviewed until extracted with exact locators and Arabic evidence.",
+  "sources": [
+    {
+      "id": "ibn-sad-tabaqat",
+      "author": "Muhammad ibn Sa'd",
+      "title": "al-Tabaqat al-Kubra",
+      "deathAH": 230,
+      "sourceType": "classical_biography",
+      "url": "https://tafseel.ch/en/books/tabaqat-ibn-saad",
+      "notes": "Digital text associated with OpenITI/Shamela; Tafseel states that its text was corrected and punctuated against Dar al-Kutub al-Ilmiyya, Beirut, 2nd ed. 1997, with printed page numbers. Verify each individual entry and locator before importing claims."
+    },
+    {
+      "id": "khalifa-tabaqat",
+      "author": "Khalifah ibn Khayyat al-'Usfuri",
+      "title": "al-Tabaqat",
+      "deathAH": 240,
+      "sourceType": "classical_biography",
+      "notes": "Early generational catalogue; use as an independent cross-check. Edition and digital locator to be entered when consulted."
+    },
+    {
+      "id": "bukhari-tarikh-kabir",
+      "author": "Muhammad ibn Isma'il al-Bukhari",
+      "title": "al-Tarikh al-Kabir",
+      "deathAH": 256,
+      "sourceType": "rijal",
+      "notes": "Narrator biographies; exact edition and entry locators to be recorded during extraction."
+    },
+    {
+      "id": "ibn-abi-hatim-jarh",
+      "author": "'Abd al-Rahman ibn Abi Hatim",
+      "title": "al-Jarh wa-l-Ta'dil",
+      "deathAH": 327,
+      "sourceType": "rijal",
+      "notes": "Narrator biographies and critical evaluations; attribute judgements to the author/source."
+    },
+    {
+      "id": "ibn-hibban-thiqat",
+      "author": "Ibn Hibban",
+      "title": "al-Thiqat",
+      "deathAH": 354,
+      "sourceType": "rijal",
+      "notes": "Biographical and reliability notices; attribute judgements to Ibn Hibban."
+    },
+    {
+      "id": "mizzi-tahdhib-kamal",
+      "author": "Jamal al-Din al-Mizzi",
+      "title": "Tahdhib al-Kamal fi Asma' al-Rijal",
+      "deathAH": 742,
+      "sourceType": "rijal",
+      "notes": "Later synthesis and a major index for narrator teachers and students; trace references to earlier sources where possible."
+    },
+    {
+      "id": "dhahabi-siyar",
+      "author": "Shams al-Din al-Dhahabi",
+      "title": "Siyar A'lam al-Nubala'",
+      "deathAH": 748,
+      "sourceType": "classical_biography",
+      "notes": "Later biographical synthesis; preserve its attributions and cited earlier authorities."
+    },
+    {
+      "id": "ibn-hajar-isaba",
+      "author": "Ibn Hajar al-'Asqalani",
+      "title": "al-Isabah fi Tamyiz al-Sahabah",
+      "deathAH": 852,
+      "sourceType": "classical_biography",
+      "notes": "Later compilation for identifying Companions; distinguish Ibn Hajar's identification and conclusions from earlier reports."
+    },
+    {
+      "id": "ibn-hajar-tahdhib",
+      "author": "Ibn Hajar al-'Asqalani",
+      "title": "Tahdhib al-Tahdhib",
+      "deathAH": 852,
+      "sourceType": "rijal",
+      "notes": "Later narrator synthesis; use as a finding aid and cross-check, not as a substitute for recording the earlier source cited."
+    }
+  ],
+  "people": [],
+  "claims": []
+}
