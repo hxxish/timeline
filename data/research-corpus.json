@@ -5770,7 +5770,8 @@
           "wordingType": "not_transcribed",
           "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
         }
-      ]
+      ],
+      "notes": "Ibn Saʿd says he was reliable with few reports, and that Nāfiʿ, the freedman of Ibn ʿUmar, narrated from him."
     },
     {
       "id": "abdurrahman-ibn-al-miswar",
@@ -5802,6 +5803,14 @@
           "status": "source_located",
           "wordingType": "not_transcribed",
           "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
+        }
+      ],
+      "death": [
+        {
+          "value": 90,
+          "calendar": "AH",
+          "precision": "reported",
+          "sourceId": "ibn-sad-tabaqat"
         }
       ]
     },
@@ -5869,7 +5878,8 @@
           "wordingType": "not_transcribed",
           "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
         }
-      ]
+      ],
+      "notes": "Ibn Saʿd reports that he transmitted many hadith but that his reports were not used as proof because he frequently sent reports directly to the Prophet without meeting him; the source also comments that many of his associates practised tadlis. Preserve this as Ibn Saʿd's assessment, not a blanket judgement by this project."
     },
     {
       "id": "nafi-mawla-ibn-umar",
