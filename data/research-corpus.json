@@ -31,7 +31,8 @@
       "title": "al-Tarikh al-Kabir",
       "deathAH": 256,
       "sourceType": "rijal",
-      "notes": "Narrator biographies; exact edition and entry locators to be recorded during extraction."
+      "notes": "Early narrator dictionary. In this batch, vol. 4 p. 345, entry 3074, provides an independent notice for Talha ibn Abdullah ibn Awf. Note the textual ambiguity in the printed reading around عن; compare Ibn Abi Hatim's clearer formulation.",
+      "url": "https://almntqim.com/٣٠٦٥_التاريخ-الكبير-البخاري-ج-٤/٣٤٥_الصفحةباب-الطاء"
     },
     {
       "id": "ibn-abi-hatim-jarh",
@@ -39,7 +40,8 @@
       "title": "al-Jarh wa-l-Ta'dil",
       "deathAH": 327,
       "sourceType": "rijal",
-      "notes": "Narrator biographies and critical evaluations; attribute judgements to the author/source."
+      "notes": "In this batch, vol. 4 p. 472, entry 2078, explicitly lists Talha ibn Abdullah ibn Awf's sources: Uthman, Abdurrahman ibn Awf, Abu Hurayra and Ibn Abbas.",
+      "url": "https://turath.io/book/2170?page=2056"
     },
     {
       "id": "ibn-hibban-thiqat",
@@ -1606,7 +1608,35 @@
       "wordingType": "direct",
       "status": "transcribed",
       "confidence": "high",
-      "reviewNotes": "Direct statement in Ibn Saʿd's biographical entry. Requires independent cross-check in the cited rijāl works; this status records transcription, not final review."
+      "reviewNotes": "Direct statement in Ibn Saʿd's biographical entry. Requires independent cross-check in the cited rijāl works; this status records transcription, not final review.",
+      "corroborations": [
+        {
+          "sourceId": "bukhari-tarikh-kabir",
+          "locator": {
+            "volume": 4,
+            "page": 345,
+            "section": "Entry 3074: Ṭalḥa ibn ʿAbd Allāh ibn ʿAwf",
+            "digitalUrl": "https://almntqim.com/٣٠٦٥_التاريخ-الكبير-البخاري-ج-٤/٣٤٥_الصفحةباب-الطاء"
+          },
+          "arabicText": "طلحة بن عبد الله بن عوف الزهري ابن أخي عبد الرحمن بن عوف سمع أبا هريرة عن عبد الرحمن بن عوف وعثمان، روى عنه سعد بن إبراهيم، مدني.",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "Al-Bukhari's entry identifies him as the nephew of ʿAbd al-Raḥmān ibn ʿAwf and records his hearing from Abū Hurayra and reports from ʿAbd al-Raḥmān and ʿUthmān. The printed text has a textual ambiguity around عن; a marginal note points out a missing-letter possibility."
+        },
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 4,
+            "page": 472,
+            "section": "Entry 2078: Ṭalḥa ibn ʿAbd Allāh ibn ʿAwf",
+            "digitalUrl": "https://turath.io/book/2170?page=2056"
+          },
+          "arabicText": "طلحة بن عبد الله بن عوف ابن أخي عبد الرحمن بن عوف روى عن عثمان وعبد الرحمن بن عوف وأبي هريرة وابن عباس، يكنى أبا عبد الله",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "Ibn Abī Ḥātim explicitly lists ʿUthmān, ʿAbd al-Raḥmān ibn ʿAwf, Abū Hurayra and Ibn ʿAbbās as sources. This independently supports the four teacher/source links."
+        }
+      ]
     },
     {
       "id": "ibnsad-talha-from-abu-hurayra",
@@ -1625,7 +1655,35 @@
       "wordingType": "direct",
       "status": "transcribed",
       "confidence": "high",
-      "reviewNotes": "Direct statement in Ibn Saʿd's biographical entry. Requires independent cross-check in the cited rijāl works; this status records transcription, not final review."
+      "reviewNotes": "Direct statement in Ibn Saʿd's biographical entry. Requires independent cross-check in the cited rijāl works; this status records transcription, not final review.",
+      "corroborations": [
+        {
+          "sourceId": "bukhari-tarikh-kabir",
+          "locator": {
+            "volume": 4,
+            "page": 345,
+            "section": "Entry 3074: Ṭalḥa ibn ʿAbd Allāh ibn ʿAwf",
+            "digitalUrl": "https://almntqim.com/٣٠٦٥_التاريخ-الكبير-البخاري-ج-٤/٣٤٥_الصفحةباب-الطاء"
+          },
+          "arabicText": "طلحة بن عبد الله بن عوف الزهري ابن أخي عبد الرحمن بن عوف سمع أبا هريرة عن عبد الرحمن بن عوف وعثمان، روى عنه سعد بن إبراهيم، مدني.",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "Al-Bukhari's entry identifies him as the nephew of ʿAbd al-Raḥmān ibn ʿAwf and records his hearing from Abū Hurayra and reports from ʿAbd al-Raḥmān and ʿUthmān. The printed text has a textual ambiguity around عن; a marginal note points out a missing-letter possibility."
+        },
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 4,
+            "page": 472,
+            "section": "Entry 2078: Ṭalḥa ibn ʿAbd Allāh ibn ʿAwf",
+            "digitalUrl": "https://turath.io/book/2170?page=2056"
+          },
+          "arabicText": "طلحة بن عبد الله بن عوف ابن أخي عبد الرحمن بن عوف روى عن عثمان وعبد الرحمن بن عوف وأبي هريرة وابن عباس، يكنى أبا عبد الله",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "Ibn Abī Ḥātim explicitly lists ʿUthmān, ʿAbd al-Raḥmān ibn ʿAwf, Abū Hurayra and Ibn ʿAbbās as sources. This independently supports the four teacher/source links."
+        }
+      ]
     },
     {
       "id": "ibnsad-talha-from-ibn-abbas",
@@ -1644,7 +1702,22 @@
       "wordingType": "direct",
       "status": "transcribed",
       "confidence": "high",
-      "reviewNotes": "Direct statement in Ibn Saʿd's biographical entry. Requires independent cross-check in the cited rijāl works; this status records transcription, not final review."
+      "reviewNotes": "Direct statement in Ibn Saʿd's biographical entry. Requires independent cross-check in the cited rijāl works; this status records transcription, not final review.",
+      "corroborations": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 4,
+            "page": 472,
+            "section": "Entry 2078: Ṭalḥa ibn ʿAbd Allāh ibn ʿAwf",
+            "digitalUrl": "https://turath.io/book/2170?page=2056"
+          },
+          "arabicText": "طلحة بن عبد الله بن عوف ابن أخي عبد الرحمن بن عوف روى عن عثمان وعبد الرحمن بن عوف وأبي هريرة وابن عباس، يكنى أبا عبد الله",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "Ibn Abī Ḥātim explicitly lists ʿUthmān, ʿAbd al-Raḥmān ibn ʿAwf, Abū Hurayra and Ibn ʿAbbās as sources. This independently supports the four teacher/source links."
+        }
+      ]
     },
     {
       "id": "ibnsad-muhammad-ibn-sad-from-uthman",
