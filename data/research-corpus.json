@@ -5738,6 +5738,816 @@
           "notes": "Named as the father of ʿAbd al-Raḥmān ibn ʿAbd Allāh ibn Kaʿb in Ibn Ḥibbān's entry."
         }
       ]
+    },
+    {
+      "id": "nabih-ibn-wahb",
+      "names": [
+        {
+          "value": "نبيه بن وهب",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Nabīh ibn Wahb",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 342,
+            "section": "Third class of the Medinan Successors, nabih-ibn-wahb",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "abdurrahman-ibn-al-miswar",
+      "names": [
+        {
+          "value": "عبد الرحمن بن المسور بن مخرمة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Raḥmān ibn al-Miswar ibn Makhrama",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 342,
+            "section": "Third class of the Medinan Successors, abdurrahman-ibn-al-miswar",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "salama-ibn-umar-abi-salama",
+      "names": [
+        {
+          "value": "سلمة بن عمر بن أبي سلمة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Salama ibn ʿUmar ibn Abī Salama",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 342,
+            "section": "Third class of the Medinan Successors, salama-ibn-umar-abi-salama",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "al-muttalib-ibn-abdullah-ibn-hantab",
+      "names": [
+        {
+          "value": "المطلب بن عبد الله بن حنطب",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Muṭṭalib ibn ʿAbd Allāh ibn Ḥanṭab",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 342,
+            "section": "Third class of the Medinan Successors, al-muttalib-ibn-abdullah-ibn-hantab",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "nafi-mawla-ibn-umar",
+      "names": [
+        {
+          "value": "نافع مولى عبد الله بن عمر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Nāfiʿ, freedman of ʿAbd Allāh ibn ʿUmar",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 342,
+            "section": "Third class of the Medinan Successors, nafi-mawla-ibn-umar",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
+        }
+      ],
+      "death": [
+        {
+          "value": 117,
+          "calendar": "AH",
+          "precision": "reported",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "notes": "Ibn Saʿd says his written ṣaḥīfa contained reports heard from ʿAbd Allāh ibn ʿUmar; students read from the ṣaḥīfa to him and he confirmed their reading. He was reliable and prolific."
+    },
+    {
+      "id": "nafi-ibn-abi-naim",
+      "names": [
+        {
+          "value": "نافع بن أبي نعيم",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Nāfiʿ ibn Abī Nuʿaym",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 342,
+            "section": "Third class of the Medinan Successors, nafi-ibn-abi-naim",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "ismail-ibn-ibrahim-ibn-uqba",
+      "names": [
+        {
+          "value": "إسماعيل بن إبراهيم بن عقبة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ismāʿīl ibn Ibrāhīm ibn ʿUqba",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 342,
+            "section": "Third class of the Medinan Successors, ismail-ibn-ibrahim-ibn-uqba",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "abd-al-malik-ibn-abd-al-aziz-abi-furwa",
+      "names": [
+        {
+          "value": "عبد الملك بن عبد العزيز بن أبي فروة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Malik ibn ʿAbd al-ʿAzīz ibn Abī Farwa",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 342,
+            "section": "Third class of the Medinan Successors, abd-al-malik-ibn-abd-al-aziz-abi-furwa",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "said-abi-said-al-maqburi",
+      "names": [
+        {
+          "value": "سعيد بن أبي سعيد المقبري",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Saʿīd ibn Abī Saʿīd al-Maqburī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 342,
+            "section": "Third class of the Medinan Successors, said-abi-said-al-maqburi",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
+        }
+      ],
+      "death": [
+        {
+          "value": 123,
+          "calendar": "AH",
+          "precision": "reported",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "notes": "Ibn Saʿd describes him as reliable and prolific, but says he became confused during the final four years of his life. This chronological qualification should accompany use of his narrations."
+    },
+    {
+      "id": "abu-shurayh-al-kabi",
+      "names": [
+        {
+          "value": "أبو شريح الكعبي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Shurayḥ al-Kaʿbī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 342,
+            "section": "Third class of the Medinan Successors, abu-shurayh-al-kabi",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "abdurrahman-ibn-abi-said-al-khudri",
+      "names": [
+        {
+          "value": "عبد الرحمن بن أبي سعيد الخدري",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Raḥmān ibn Abī Saʿīd al-Khudrī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 342,
+            "section": "Third class of the Medinan Successors, abdurrahman-ibn-abi-said-al-khudri",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "said-ibn-dinar",
+      "names": [
+        {
+          "value": "سعيد بن دينار",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Saʿīd ibn Dīnār",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 342,
+            "section": "Third class of the Medinan Successors, said-ibn-dinar",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "abu-salama-ibn-abdurrahman",
+      "names": [
+        {
+          "value": "أبو سلمة بن عبد الرحمن",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Salama ibn ʿAbd al-Raḥmān",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 342,
+            "section": "Third class of the Medinan Successors, abu-salama-ibn-abdurrahman",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-rafi-mawla-umm-salama",
+      "names": [
+        {
+          "value": "عبد الله بن رافع مولى أم سلمة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Rāfiʿ, freedman of Umm Salama",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 342,
+            "section": "Third class of the Medinan Successors, abdullah-ibn-rafi-mawla-umm-salama",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "ubayd-ibn-jurayj",
+      "names": [
+        {
+          "value": "عبيد بن جريج",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUbayd ibn Jurayj",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 342,
+            "section": "Third class of the Medinan Successors, ubayd-ibn-jurayj",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-abi-qatada",
+      "names": [
+        {
+          "value": "عبد الله بن أبي قتادة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Abī Qatāda",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 342,
+            "section": "Third class of the Medinan Successors, abdullah-ibn-abi-qatada",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "abdurrahman-ibn-mihran",
+      "names": [
+        {
+          "value": "عبد الرحمن بن مهران",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Raḥmān ibn Mihrān",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 342,
+            "section": "Third class of the Medinan Successors, abdurrahman-ibn-mihran",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "qaqa-ibn-hakim",
+      "names": [
+        {
+          "value": "القعقاع بن حكيم",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Qaʿqāʿ ibn Ḥakīm",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 342,
+            "section": "Third class of the Medinan Successors, qaqa-ibn-hakim",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "kaysan-al-maqburi",
+      "names": [
+        {
+          "value": "كيسان",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Kaysān (father of Saʿīd al-Maqburī)",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 342,
+            "section": "Third class of the Medinan Successors, kaysan-al-maqburi",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "abbad-ibn-abi-said",
+      "names": [
+        {
+          "value": "عباد بن أبي سعيد",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbbād ibn Abī Saʿīd",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 342,
+            "section": "Third class of the Medinan Successors, abbad-ibn-abi-said",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "rabi-bint-muawwidh",
+      "names": [
+        {
+          "value": "الربيع بنت معوذ",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Rubayyiʿ bint Muʿawwidh",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 342,
+            "section": "Third class of the Medinan Successors, rabi-bint-muawwidh",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "safiyya-bint-abi-ubayd",
+      "names": [
+        {
+          "value": "صفية بنت أبي عبيد",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ṣafiyya bint Abī ʿUbayd",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 342,
+            "section": "Third class of the Medinan Successors, safiyya-bint-abi-ubayd",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "ubaydullah-ibn-muqsim",
+      "names": [
+        {
+          "value": "عبيد الله بن مقسم",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUbayd Allāh ibn Muqsim",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 342,
+            "section": "Third class of the Medinan Successors, ubaydullah-ibn-muqsim",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
+        }
+      ]
+    },
+    {
+      "id": "umar-ibn-al-hakam",
+      "names": [
+        {
+          "value": "عمر بن الحكم أبو الوليد",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUmar ibn al-Ḥakam Abū al-Walīd",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 342,
+            "section": "Third class of the Medinan Successors, umar-ibn-al-hakam",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
+        }
+      ]
     }
   ],
   "claims": [
@@ -9128,6 +9938,557 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "Independent later rijāl source. The father's identity is kept distinct from other similarly named members of the Kaʿb ibn Mālik family."
+    },
+    {
+      "id": "ibnsad-nabih-to-nafi",
+      "subjectId": "nabih-ibn-wahb",
+      "objectId": "nafi-mawla-ibn-umar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 342,
+        "section": "Entry 1047: Nāfiʿ mawla Ibn ʿUmar",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+      },
+      "arabicText": "وقد روى نافع مولى ابن عمر عن نبيه بن وهب",
+      "translation": "Nāfiʿ, the freedman of Ibn ʿUmar, narrated from Nabīh ibn Wahb.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+    },
+    {
+      "id": "ibnsad-nafi-mawla-from-abdullah-ibn-umar",
+      "subjectId": "abdullah-ibn-umar",
+      "objectId": "nafi-mawla-ibn-umar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 342,
+        "section": "Entry 1047: Nāfiʿ mawla Ibn ʿUmar",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+      },
+      "arabicText": "وقد روى نافع عن ابن عمر وأبي هريرة وربيع بنت معوذ وصفية بنت أبي عبيد وأسلم مولى عمر بن الخطاب",
+      "translation": "Nāfiʿ, the freedman of Ibn ʿUmar, narrated from ابن عمر.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+    },
+    {
+      "id": "ibnsad-nafi-mawla-from-abu-hurayra",
+      "subjectId": "abu-hurayra",
+      "objectId": "nafi-mawla-ibn-umar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 342,
+        "section": "Entry 1047: Nāfiʿ mawla Ibn ʿUmar",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+      },
+      "arabicText": "وقد روى نافع عن ابن عمر وأبي هريرة وربيع بنت معوذ وصفية بنت أبي عبيد وأسلم مولى عمر بن الخطاب",
+      "translation": "Nāfiʿ, the freedman of Ibn ʿUmar, narrated from أبي هريرة.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+    },
+    {
+      "id": "ibnsad-nafi-mawla-from-rabi-bint-muawwidh",
+      "subjectId": "rabi-bint-muawwidh",
+      "objectId": "nafi-mawla-ibn-umar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 342,
+        "section": "Entry 1047: Nāfiʿ mawla Ibn ʿUmar",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+      },
+      "arabicText": "وقد روى نافع عن ابن عمر وأبي هريرة وربيع بنت معوذ وصفية بنت أبي عبيد وأسلم مولى عمر بن الخطاب",
+      "translation": "Nāfiʿ, the freedman of Ibn ʿUmar, narrated from ربيع بنت معوذ.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+    },
+    {
+      "id": "ibnsad-nafi-mawla-from-safiyya-bint-abi-ubayd",
+      "subjectId": "safiyya-bint-abi-ubayd",
+      "objectId": "nafi-mawla-ibn-umar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 342,
+        "section": "Entry 1047: Nāfiʿ mawla Ibn ʿUmar",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+      },
+      "arabicText": "وقد روى نافع عن ابن عمر وأبي هريرة وربيع بنت معوذ وصفية بنت أبي عبيد وأسلم مولى عمر بن الخطاب",
+      "translation": "Nāfiʿ, the freedman of Ibn ʿUmar, narrated from صفية بنت أبي عبيد.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+    },
+    {
+      "id": "ibnsad-nafi-mawla-from-aslam-mawla-umar",
+      "subjectId": "aslam-mawla-umar",
+      "objectId": "nafi-mawla-ibn-umar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 342,
+        "section": "Entry 1047: Nāfiʿ mawla Ibn ʿUmar",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+      },
+      "arabicText": "وقد روى نافع عن ابن عمر وأبي هريرة وربيع بنت معوذ وصفية بنت أبي عبيد وأسلم مولى عمر بن الخطاب",
+      "translation": "Nāfiʿ, the freedman of Ibn ʿUmar, narrated from أسلم مولى عمر بن الخطاب.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+    },
+    {
+      "id": "ibnsad-nafi-ibn-abi-naim-read-to-nafi",
+      "subjectId": "nafi-ibn-abi-naim",
+      "objectId": "nafi-mawla-ibn-umar",
+      "relationType": "read_to",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 342,
+        "section": "Entry 1047: Nāfiʿ mawla Ibn ʿUmar",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+      },
+      "arabicText": "كان كتاب نافع الذي سمع من عبد الله بن عمر في صحيفة فكنا نقرأها عليه فنقول يا أبا عبد الله إنا قد قرأنا عليك فنقول حدثنا نافع فقال نعم",
+      "translation": "نافع بن أبي نعيم and others read from Nāfiʿ's written ṣaḥīfa of reports from Ibn ʿUmar, and he confirmed their reading.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "This is a reading/recitation relationship from a written collection, not an inference of ordinary oral audition."
+    },
+    {
+      "id": "ibnsad-ismail-ibn-ibrahim-ibn-uqba-read-to-nafi",
+      "subjectId": "ismail-ibn-ibrahim-ibn-uqba",
+      "objectId": "nafi-mawla-ibn-umar",
+      "relationType": "read_to",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 342,
+        "section": "Entry 1047: Nāfiʿ mawla Ibn ʿUmar",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+      },
+      "arabicText": "كان كتاب نافع الذي سمع من عبد الله بن عمر في صحيفة فكنا نقرأها عليه فنقول يا أبا عبد الله إنا قد قرأنا عليك فنقول حدثنا نافع فقال نعم",
+      "translation": "إسماعيل بن إبراهيم بن عقبة and others read from Nāfiʿ's written ṣaḥīfa of reports from Ibn ʿUmar, and he confirmed their reading.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "This is a reading/recitation relationship from a written collection, not an inference of ordinary oral audition."
+    },
+    {
+      "id": "ibnsad-abd-al-malik-ibn-abd-al-aziz-abi-furwa-read-to-nafi",
+      "subjectId": "abd-al-malik-ibn-abd-al-aziz-abi-furwa",
+      "objectId": "nafi-mawla-ibn-umar",
+      "relationType": "read_to",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 342,
+        "section": "Entry 1047: Nāfiʿ mawla Ibn ʿUmar",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+      },
+      "arabicText": "كان كتاب نافع الذي سمع من عبد الله بن عمر في صحيفة فكنا نقرأها عليه فنقول يا أبا عبد الله إنا قد قرأنا عليك فنقول حدثنا نافع فقال نعم",
+      "translation": "أبو مروان عبد الملك بن عبد العزيز بن أبي فروة and others read from Nāfiʿ's written ṣaḥīfa of reports from Ibn ʿUmar, and he confirmed their reading.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "This is a reading/recitation relationship from a written collection, not an inference of ordinary oral audition."
+    },
+    {
+      "id": "ibnsad-said-maqburi-from-sad-ibn-abi-waqqas",
+      "subjectId": "sad-ibn-abi-waqqas",
+      "objectId": "said-abi-said-al-maqburi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 343,
+        "section": "Entry 1048: Saʿīd ibn Abī Saʿīd al-Maqburī",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+      },
+      "arabicText": "روى عن سعد بن أبي وقاص وجبير بن مطعم وأبي شريح الكعبي وأبي هريرة وأبي سعيد الخدري وابن عمر وعبد الرحمن بن أبي سعيد الخدري وسعيد بن دينار وعروة بن الزبير وأبي سلمة بن عبد الرحمن وعبد الله بن رافع مولى أم سلمة وعبيد بن جريج وعبد الله بن أبي قتادة وعبد الرحمن بن مهران والقعقاع بن حكيم وعن أبيه وعن أخيه عباد بن أبي سعيد",
+      "translation": "Saʿīd al-Maqburī narrated from سعد بن أبي وقاص.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+    },
+    {
+      "id": "ibnsad-said-maqburi-from-jubayr-ibn-mutim",
+      "subjectId": "jubayr-ibn-mutim",
+      "objectId": "said-abi-said-al-maqburi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 343,
+        "section": "Entry 1048: Saʿīd ibn Abī Saʿīd al-Maqburī",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+      },
+      "arabicText": "روى عن سعد بن أبي وقاص وجبير بن مطعم وأبي شريح الكعبي وأبي هريرة وأبي سعيد الخدري وابن عمر وعبد الرحمن بن أبي سعيد الخدري وسعيد بن دينار وعروة بن الزبير وأبي سلمة بن عبد الرحمن وعبد الله بن رافع مولى أم سلمة وعبيد بن جريج وعبد الله بن أبي قتادة وعبد الرحمن بن مهران والقعقاع بن حكيم وعن أبيه وعن أخيه عباد بن أبي سعيد",
+      "translation": "Saʿīd al-Maqburī narrated from جبير بن مطعم.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+    },
+    {
+      "id": "ibnsad-said-maqburi-from-abu-shurayh-al-kabi",
+      "subjectId": "abu-shurayh-al-kabi",
+      "objectId": "said-abi-said-al-maqburi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 343,
+        "section": "Entry 1048: Saʿīd ibn Abī Saʿīd al-Maqburī",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+      },
+      "arabicText": "روى عن سعد بن أبي وقاص وجبير بن مطعم وأبي شريح الكعبي وأبي هريرة وأبي سعيد الخدري وابن عمر وعبد الرحمن بن أبي سعيد الخدري وسعيد بن دينار وعروة بن الزبير وأبي سلمة بن عبد الرحمن وعبد الله بن رافع مولى أم سلمة وعبيد بن جريج وعبد الله بن أبي قتادة وعبد الرحمن بن مهران والقعقاع بن حكيم وعن أبيه وعن أخيه عباد بن أبي سعيد",
+      "translation": "Saʿīd al-Maqburī narrated from أبي شريح الكعبي.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+    },
+    {
+      "id": "ibnsad-said-maqburi-from-abu-hurayra",
+      "subjectId": "abu-hurayra",
+      "objectId": "said-abi-said-al-maqburi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 343,
+        "section": "Entry 1048: Saʿīd ibn Abī Saʿīd al-Maqburī",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+      },
+      "arabicText": "روى عن سعد بن أبي وقاص وجبير بن مطعم وأبي شريح الكعبي وأبي هريرة وأبي سعيد الخدري وابن عمر وعبد الرحمن بن أبي سعيد الخدري وسعيد بن دينار وعروة بن الزبير وأبي سلمة بن عبد الرحمن وعبد الله بن رافع مولى أم سلمة وعبيد بن جريج وعبد الله بن أبي قتادة وعبد الرحمن بن مهران والقعقاع بن حكيم وعن أبيه وعن أخيه عباد بن أبي سعيد",
+      "translation": "Saʿīd al-Maqburī narrated from أبي هريرة.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+    },
+    {
+      "id": "ibnsad-said-maqburi-from-abu-said-al-khudri",
+      "subjectId": "abu-said-al-khudri",
+      "objectId": "said-abi-said-al-maqburi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 343,
+        "section": "Entry 1048: Saʿīd ibn Abī Saʿīd al-Maqburī",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+      },
+      "arabicText": "روى عن سعد بن أبي وقاص وجبير بن مطعم وأبي شريح الكعبي وأبي هريرة وأبي سعيد الخدري وابن عمر وعبد الرحمن بن أبي سعيد الخدري وسعيد بن دينار وعروة بن الزبير وأبي سلمة بن عبد الرحمن وعبد الله بن رافع مولى أم سلمة وعبيد بن جريج وعبد الله بن أبي قتادة وعبد الرحمن بن مهران والقعقاع بن حكيم وعن أبيه وعن أخيه عباد بن أبي سعيد",
+      "translation": "Saʿīd al-Maqburī narrated from أبي سعيد الخدري.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+    },
+    {
+      "id": "ibnsad-said-maqburi-from-abdullah-ibn-umar",
+      "subjectId": "abdullah-ibn-umar",
+      "objectId": "said-abi-said-al-maqburi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 343,
+        "section": "Entry 1048: Saʿīd ibn Abī Saʿīd al-Maqburī",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+      },
+      "arabicText": "روى عن سعد بن أبي وقاص وجبير بن مطعم وأبي شريح الكعبي وأبي هريرة وأبي سعيد الخدري وابن عمر وعبد الرحمن بن أبي سعيد الخدري وسعيد بن دينار وعروة بن الزبير وأبي سلمة بن عبد الرحمن وعبد الله بن رافع مولى أم سلمة وعبيد بن جريج وعبد الله بن أبي قتادة وعبد الرحمن بن مهران والقعقاع بن حكيم وعن أبيه وعن أخيه عباد بن أبي سعيد",
+      "translation": "Saʿīd al-Maqburī narrated from ابن عمر.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+    },
+    {
+      "id": "ibnsad-said-maqburi-from-abdurrahman-ibn-abi-said-al-khudri",
+      "subjectId": "abdurrahman-ibn-abi-said-al-khudri",
+      "objectId": "said-abi-said-al-maqburi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 343,
+        "section": "Entry 1048: Saʿīd ibn Abī Saʿīd al-Maqburī",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+      },
+      "arabicText": "روى عن سعد بن أبي وقاص وجبير بن مطعم وأبي شريح الكعبي وأبي هريرة وأبي سعيد الخدري وابن عمر وعبد الرحمن بن أبي سعيد الخدري وسعيد بن دينار وعروة بن الزبير وأبي سلمة بن عبد الرحمن وعبد الله بن رافع مولى أم سلمة وعبيد بن جريج وعبد الله بن أبي قتادة وعبد الرحمن بن مهران والقعقاع بن حكيم وعن أبيه وعن أخيه عباد بن أبي سعيد",
+      "translation": "Saʿīd al-Maqburī narrated from عبد الرحمن بن أبي سعيد الخدري.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+    },
+    {
+      "id": "ibnsad-said-maqburi-from-said-ibn-dinar",
+      "subjectId": "said-ibn-dinar",
+      "objectId": "said-abi-said-al-maqburi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 343,
+        "section": "Entry 1048: Saʿīd ibn Abī Saʿīd al-Maqburī",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+      },
+      "arabicText": "روى عن سعد بن أبي وقاص وجبير بن مطعم وأبي شريح الكعبي وأبي هريرة وأبي سعيد الخدري وابن عمر وعبد الرحمن بن أبي سعيد الخدري وسعيد بن دينار وعروة بن الزبير وأبي سلمة بن عبد الرحمن وعبد الله بن رافع مولى أم سلمة وعبيد بن جريج وعبد الله بن أبي قتادة وعبد الرحمن بن مهران والقعقاع بن حكيم وعن أبيه وعن أخيه عباد بن أبي سعيد",
+      "translation": "Saʿīd al-Maqburī narrated from سعيد بن دينار.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+    },
+    {
+      "id": "ibnsad-said-maqburi-from-urwa-ibn-al-zubayr",
+      "subjectId": "urwa-ibn-al-zubayr",
+      "objectId": "said-abi-said-al-maqburi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 343,
+        "section": "Entry 1048: Saʿīd ibn Abī Saʿīd al-Maqburī",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+      },
+      "arabicText": "روى عن سعد بن أبي وقاص وجبير بن مطعم وأبي شريح الكعبي وأبي هريرة وأبي سعيد الخدري وابن عمر وعبد الرحمن بن أبي سعيد الخدري وسعيد بن دينار وعروة بن الزبير وأبي سلمة بن عبد الرحمن وعبد الله بن رافع مولى أم سلمة وعبيد بن جريج وعبد الله بن أبي قتادة وعبد الرحمن بن مهران والقعقاع بن حكيم وعن أبيه وعن أخيه عباد بن أبي سعيد",
+      "translation": "Saʿīd al-Maqburī narrated from عروة بن الزبير.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+    },
+    {
+      "id": "ibnsad-said-maqburi-from-abu-salama-ibn-abdurrahman",
+      "subjectId": "abu-salama-ibn-abdurrahman",
+      "objectId": "said-abi-said-al-maqburi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 343,
+        "section": "Entry 1048: Saʿīd ibn Abī Saʿīd al-Maqburī",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+      },
+      "arabicText": "روى عن سعد بن أبي وقاص وجبير بن مطعم وأبي شريح الكعبي وأبي هريرة وأبي سعيد الخدري وابن عمر وعبد الرحمن بن أبي سعيد الخدري وسعيد بن دينار وعروة بن الزبير وأبي سلمة بن عبد الرحمن وعبد الله بن رافع مولى أم سلمة وعبيد بن جريج وعبد الله بن أبي قتادة وعبد الرحمن بن مهران والقعقاع بن حكيم وعن أبيه وعن أخيه عباد بن أبي سعيد",
+      "translation": "Saʿīd al-Maqburī narrated from أبي سلمة بن عبد الرحمن.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+    },
+    {
+      "id": "ibnsad-said-maqburi-from-abdullah-ibn-rafi-mawla-umm-salama",
+      "subjectId": "abdullah-ibn-rafi-mawla-umm-salama",
+      "objectId": "said-abi-said-al-maqburi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 343,
+        "section": "Entry 1048: Saʿīd ibn Abī Saʿīd al-Maqburī",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+      },
+      "arabicText": "روى عن سعد بن أبي وقاص وجبير بن مطعم وأبي شريح الكعبي وأبي هريرة وأبي سعيد الخدري وابن عمر وعبد الرحمن بن أبي سعيد الخدري وسعيد بن دينار وعروة بن الزبير وأبي سلمة بن عبد الرحمن وعبد الله بن رافع مولى أم سلمة وعبيد بن جريج وعبد الله بن أبي قتادة وعبد الرحمن بن مهران والقعقاع بن حكيم وعن أبيه وعن أخيه عباد بن أبي سعيد",
+      "translation": "Saʿīd al-Maqburī narrated from عبد الله بن رافع مولى أم سلمة.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+    },
+    {
+      "id": "ibnsad-said-maqburi-from-ubayd-ibn-jurayj",
+      "subjectId": "ubayd-ibn-jurayj",
+      "objectId": "said-abi-said-al-maqburi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 343,
+        "section": "Entry 1048: Saʿīd ibn Abī Saʿīd al-Maqburī",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+      },
+      "arabicText": "روى عن سعد بن أبي وقاص وجبير بن مطعم وأبي شريح الكعبي وأبي هريرة وأبي سعيد الخدري وابن عمر وعبد الرحمن بن أبي سعيد الخدري وسعيد بن دينار وعروة بن الزبير وأبي سلمة بن عبد الرحمن وعبد الله بن رافع مولى أم سلمة وعبيد بن جريج وعبد الله بن أبي قتادة وعبد الرحمن بن مهران والقعقاع بن حكيم وعن أبيه وعن أخيه عباد بن أبي سعيد",
+      "translation": "Saʿīd al-Maqburī narrated from عبيد بن جريج.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+    },
+    {
+      "id": "ibnsad-said-maqburi-from-abdullah-ibn-abi-qatada",
+      "subjectId": "abdullah-ibn-abi-qatada",
+      "objectId": "said-abi-said-al-maqburi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 343,
+        "section": "Entry 1048: Saʿīd ibn Abī Saʿīd al-Maqburī",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+      },
+      "arabicText": "روى عن سعد بن أبي وقاص وجبير بن مطعم وأبي شريح الكعبي وأبي هريرة وأبي سعيد الخدري وابن عمر وعبد الرحمن بن أبي سعيد الخدري وسعيد بن دينار وعروة بن الزبير وأبي سلمة بن عبد الرحمن وعبد الله بن رافع مولى أم سلمة وعبيد بن جريج وعبد الله بن أبي قتادة وعبد الرحمن بن مهران والقعقاع بن حكيم وعن أبيه وعن أخيه عباد بن أبي سعيد",
+      "translation": "Saʿīd al-Maqburī narrated from عبد الله بن أبي قتادة.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+    },
+    {
+      "id": "ibnsad-said-maqburi-from-abdurrahman-ibn-mihran",
+      "subjectId": "abdurrahman-ibn-mihran",
+      "objectId": "said-abi-said-al-maqburi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 343,
+        "section": "Entry 1048: Saʿīd ibn Abī Saʿīd al-Maqburī",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+      },
+      "arabicText": "روى عن سعد بن أبي وقاص وجبير بن مطعم وأبي شريح الكعبي وأبي هريرة وأبي سعيد الخدري وابن عمر وعبد الرحمن بن أبي سعيد الخدري وسعيد بن دينار وعروة بن الزبير وأبي سلمة بن عبد الرحمن وعبد الله بن رافع مولى أم سلمة وعبيد بن جريج وعبد الله بن أبي قتادة وعبد الرحمن بن مهران والقعقاع بن حكيم وعن أبيه وعن أخيه عباد بن أبي سعيد",
+      "translation": "Saʿīd al-Maqburī narrated from عبد الرحمن بن مهران.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+    },
+    {
+      "id": "ibnsad-said-maqburi-from-qaqa-ibn-hakim",
+      "subjectId": "qaqa-ibn-hakim",
+      "objectId": "said-abi-said-al-maqburi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 343,
+        "section": "Entry 1048: Saʿīd ibn Abī Saʿīd al-Maqburī",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+      },
+      "arabicText": "روى عن سعد بن أبي وقاص وجبير بن مطعم وأبي شريح الكعبي وأبي هريرة وأبي سعيد الخدري وابن عمر وعبد الرحمن بن أبي سعيد الخدري وسعيد بن دينار وعروة بن الزبير وأبي سلمة بن عبد الرحمن وعبد الله بن رافع مولى أم سلمة وعبيد بن جريج وعبد الله بن أبي قتادة وعبد الرحمن بن مهران والقعقاع بن حكيم وعن أبيه وعن أخيه عباد بن أبي سعيد",
+      "translation": "Saʿīd al-Maqburī narrated from القعقاع بن حكيم.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+    },
+    {
+      "id": "ibnsad-said-maqburi-from-kaysan-al-maqburi",
+      "subjectId": "kaysan-al-maqburi",
+      "objectId": "said-abi-said-al-maqburi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 343,
+        "section": "Entry 1048: Saʿīd ibn Abī Saʿīd al-Maqburī",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+      },
+      "arabicText": "روى عن سعد بن أبي وقاص وجبير بن مطعم وأبي شريح الكعبي وأبي هريرة وأبي سعيد الخدري وابن عمر وعبد الرحمن بن أبي سعيد الخدري وسعيد بن دينار وعروة بن الزبير وأبي سلمة بن عبد الرحمن وعبد الله بن رافع مولى أم سلمة وعبيد بن جريج وعبد الله بن أبي قتادة وعبد الرحمن بن مهران والقعقاع بن حكيم وعن أبيه وعن أخيه عباد بن أبي سعيد",
+      "translation": "Saʿīd al-Maqburī narrated from أبيه.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+    },
+    {
+      "id": "ibnsad-said-maqburi-from-abbad-ibn-abi-said",
+      "subjectId": "abbad-ibn-abi-said",
+      "objectId": "said-abi-said-al-maqburi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 343,
+        "section": "Entry 1048: Saʿīd ibn Abī Saʿīd al-Maqburī",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+      },
+      "arabicText": "روى عن سعد بن أبي وقاص وجبير بن مطعم وأبي شريح الكعبي وأبي هريرة وأبي سعيد الخدري وابن عمر وعبد الرحمن بن أبي سعيد الخدري وسعيد بن دينار وعروة بن الزبير وأبي سلمة بن عبد الرحمن وعبد الله بن رافع مولى أم سلمة وعبيد بن جريج وعبد الله بن أبي قتادة وعبد الرحمن بن مهران والقعقاع بن حكيم وعن أبيه وعن أخيه عباد بن أبي سعيد",
+      "translation": "Saʿīd al-Maqburī narrated from أخيه عباد بن أبي سعيد.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+    },
+    {
+      "id": "ibnsad-ubaydullah-muqsim-from-ibn-umar",
+      "subjectId": "abdullah-ibn-umar",
+      "objectId": "ubaydullah-ibn-muqsim",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 343,
+        "section": "Entries 1049–1050",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+      },
+      "arabicText": "روى عن ابن عمر وجابر بن عبد الله",
+      "translation": "ʿUbayd Allāh ibn Muqsim narrated from ʿAbd Allāh ibn ʿUmar.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+    },
+    {
+      "id": "ibnsad-ubaydullah-muqsim-from-jabir",
+      "subjectId": "jabir-ibn-abdullah",
+      "objectId": "ubaydullah-ibn-muqsim",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 343,
+        "section": "Entries 1049–1050",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+      },
+      "arabicText": "روى عن ابن عمر وجابر بن عبد الله",
+      "translation": "ʿUbayd Allāh ibn Muqsim narrated from Jābir ibn ʿAbd Allāh.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+    },
+    {
+      "id": "ibnsad-umar-hakam-from-abu-hurayra",
+      "subjectId": "abu-hurayra",
+      "objectId": "umar-ibn-al-hakam",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 343,
+        "section": "Entries 1049–1050",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27250"
+      },
+      "arabicText": "روى عن أبي هريرة",
+      "translation": "ʿUmar ibn al-Ḥakam narrated from Abū Hurayra.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
     }
   ]
 }
