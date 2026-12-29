@@ -120,7 +120,7 @@ function App() {
               </svg>
             </div>}
             {view==='network'&&<div className="network-stage">
-              <div className="network-heading"><span>TEACHERS</span><span className="network-focus">{current.name}<small>{current.arabic}</small></span><span>STUDENTS</span></div>
+              <div className="network-top-actions">{trail.length>0&&<button className="network-back" onClick={goBack}><ArrowLeft size={13}/> Back through scholars</button>}<button className="network-back" onClick={()=>setShowProfile(v=>!v)}>Profile details</button></div><div className="network-heading"><span>TEACHERS</span><span className="network-focus">{current.name}<small>{current.arabic}</small></span><span>STUDENTS</span></div>
               <div className="network-columns">
                 <div className="network-side">{teachers.map(p=><button key={p.id} className="network-person teacher" onClick={()=>selectPerson(p.id)}><span className="network-dot"/><span><strong>{p.name}</strong><small>{p.death} AH · {p.region}</small></span><ArrowRight size={14}/></button>)}</div>
                 <div className="network-center"><div className="central-medallion">{current.initials}</div><strong>{current.name}</strong><span className="ar-text">{current.arabic}</span><small>Died c. {current.death} AH</small></div>
