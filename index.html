@@ -220,7 +220,7 @@ haytami|Ibn Hajar al-Haytami|ابن حجر الهيتمي|974|zakariya
 aliqari|Ali al-Qari|الملا علي القاري|1014|haytami
 waliullah|Shah Waliullah|ولي الله الدهلوي|1176|
 sanani|al-San‘ani|الأمير الصنعاني|1182|
-ibnabdwahhab|Ibn Abd al-Wahhab|محمد بن عبد الوهاب|1206|
+ibnabdwahhab|Muhammad ibn Abd al-Wahhab|محمد بن عبد الوهاب|1206|
 shawkani|al-Shawkani|الشوكاني|1250|
 ibnabidin|Ibn ‘Abidin|ابن عابدين|1252|
 kashmiri|Anwar Shah Kashmiri|أنور شاه الكشميري|1352|
@@ -325,7 +325,7 @@ const P=D.split('\n').map(l=>{const[id,n,ar,d,t]=l.split('|');return{id,n,ar,d:+
 const B=[['al-Muwatta’','malik',['al-Tamhid','abdbarr']],['Sahih al-Bukhari','bukhari',['Fath al-Bari','hajar']],['Sahih Muslim','muslim',['al-Minhaj','nawawi']],['al-‘Aqidah al-Tahawiyyah','tahawi',['Sharh','ibnabiizz']],['Bulugh al-Maram','hajar',['Subul al-Salam','sanani']]];
 const by=Object.fromEntries(P.map(p=>[p.id,p])),$=id=>document.getElementById(id);
 const LANES=['Madinah','Makkah and Yemen','Iraq','Syria','Egypt','East','West and India'];
-let z=1.25,nz=1,cur='abbas',trail=[],only=false,bio=false;
+let z=1.25,nz=1,mapCx=180,mapCy=180,cur='abbas',trail=[],only=false,bio=false;
 const ok=(t,s)=>!!E[t+'>'+s];
 const teach=id=>by[id].t.filter(t=>!only||ok(t,id)).map(i=>by[i]);
 const studs=id=>P.filter(p=>p.t.includes(id)&&(!only||ok(id,p.id)));
@@ -355,12 +355,71 @@ function network(){
   St.forEach((p,i)=>{const[y,g]=node(p,i,St.length,240,'start','--s');nodes+=g;lines+=path(194,cy,234,y,'--s',ok(cur,p.id),.5+i*.06)});
   const ev=[...T.map(p=>[p,c]),...St.map(p=>[c,p])].filter(([a,b])=>ok(a.id,b.id)).map(([a,b])=>{const k=E[a.id+'>'+b.id],[src,q,u]=S[k];return `<div class="ev"><b>${a.n} to ${b.n}</b><br><span class="ar" lang="ar" dir="rtl">${Q[a.id+'>'+b.id]||q}</span><br><a href="${u}" target="_blank" rel="noopener">${src}</a></div>`}).join('');
   const works=B.flatMap(([w,a,[k,ka]])=>a===cur?[w]:ka===cur?[k]:[]);
-  $('net').innerHTML=`<div class="row">${trail.length?'<button id="back">Back</button>':''}<h2>${c.n}</h2>${c.ar?`<span class="ar" lang="ar" dir="rtl">${c.ar}</span>`:""}<button id="prof" aria-pressed="${bio}">Profile</button></div>
+  mapCy=cy; $('net').innerHTML=`<div class="row">${trail.length?'<button id="back">Back</button>':''}<h2>${c.n}</h2>${c.ar?`<span class="ar" lang="ar" dir="rtl">${c.ar}</span>`:""}<button id="prof" aria-pressed="${bio}">Profile</button></div>
   ${bio?`<p>Died about ${c.d} AH. Placed under ${reg[cur]}. Works here: ${works.join(', ')||'none'}. Biography not written yet.</p>`:''}
   <p>Teachers on the left, students on the right.</p>
-  <div class="map-controls"><button id="map-out">Zoom out −</button><button id="map-in">Zoom in +</button><button id="map-reset">Reset</button></div><svg id="map" viewBox="${(360-360/nz)/2} ${(H-H/nz)/2} ${360/nz} ${H/nz}" role="group" aria-label="Teachers and students of ${c.n}">${lines}<circle cx="180" cy="${cy}" r="14" fill="var(--ink)" data-p="${cur}"/>${nodes}<text x="180" y="${cy+32}" text-anchor="middle" style="font-weight:700">${c.n}</text></svg>
+  <div class="map-controls"><button id="map-out">Zoom out −</button><button id="map-in">Zoom in +</button><button id="map-reset">Reset</button></div><svg id="map" viewBox="${mapCx-(360/nz)/2} ${mapCy-(H/nz)/2} ${360/nz} ${H/nz}" role="group" aria-label="Teachers and students of ${c.n}">${lines}<circle cx="180" cy="${cy}" r="14" fill="var(--ink)" data-p="${cur}"/>${nodes}<text x="180" y="${cy+32}" text-anchor="middle" style="font-weight:700">${c.n}</text></svg>
   <h3>Sources for these links</h3>${ev||'<p>No sourced link for this scholar yet.</p>'}`;
+  bindNetworkGestures();
 }
+
+// Network map: wheel/trackpad zoom, pinch zoom, and one-pointer pan.
+function bindNetworkGestures(){
+  const svg=$('map'); if(!svg)return;
+  svg.style.touchAction='none';
+  let pointers=new Map(),gesture=null,moved=false,suppressMapClick=false;
+  const rect=()=>svg.getBoundingClientRect();
+  const view=()=>{const b=svg.viewBox.baseVal;return {x:b.x,y:b.y,w:b.width,h:b.height}};
+  const apply=(cx,cy,scale)=>{
+    nz=Math.max(0.55,Math.min(8,scale)); mapCx=cx; mapCy=cy;
+    const h=view().h*view().w/(360/nz); // retain the SVG's displayed aspect ratio
+    const w=360/nz;
+    const vbH=h;
+    svg.setAttribute('viewBox',`${mapCx-w/2} ${mapCy-vbH/2} ${w} ${vbH}`);
+  };
+  const point=(e)=>{const r=rect(),v=view();return {x:v.x+(e.clientX-r.left)/r.width*v.w,y:v.y+(e.clientY-r.top)/r.height*v.h}};
+  const midpoint=(a,b)=>({x:(a.x+b.x)/2,y:(a.y+b.y)/2});
+  svg.addEventListener('wheel',e=>{
+    e.preventDefault();const p=point(e),v=view(),factor=Math.exp(-e.deltaY*.002);
+    const scale=nz*factor,w=360/Math.max(.55,Math.min(8,scale)),h=v.h*w/v.w;
+    const r=rect(),fx=(e.clientX-r.left)/r.width,fy=(e.clientY-r.top)/r.height;
+    apply(p.x+(0.5-fx)*w,p.y+(0.5-fy)*h,scale);
+  },{passive:false});
+  svg.addEventListener('pointerdown',e=>{
+    if(e.pointerType==='mouse'&&e.button!==0)return;
+    svg.setPointerCapture(e.pointerId);pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
+    if(pointers.size===1){gesture={type:'pan',x:e.clientX,y:e.clientY,view:view(),cx:mapCx,cy:mapCy};moved=false}
+    else if(pointers.size===2){const a=[...pointers.values()];gesture={type:'pinch',distance:Math.hypot(a[1].x-a[0].x,a[1].y-a[0].y),scale:nz,center:midpoint(...a),view:view(),cx:mapCx,cy:mapCy};moved=true}
+  });
+  svg.addEventListener('pointermove',e=>{
+    if(!pointers.has(e.pointerId))return;pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
+    if(!gesture)return;
+    const r=rect(),v=gesture.view;
+    if(gesture.type==='pan'&&pointers.size===1){
+      const p=pointers.get(e.pointerId),dx=p.x-gesture.x,dy=p.y-gesture.y;
+      if(Math.abs(dx)+Math.abs(dy)>3)moved=true;
+      if(moved){mapCx=gesture.cx-dx/r.width*v.w;mapCy=gesture.cy-dy/r.height*v.h;svg.setAttribute('viewBox',`${v.x-dx/r.width*v.w} ${v.y-dy/r.height*v.h} ${v.w} ${v.h}`)}
+    }else if(pointers.size===2){
+      const a=[...pointers.values()],dist=Math.hypot(a[1].x-a[0].x,a[1].y-a[0].y),mid=midpoint(...a);
+      const factor=dist/Math.max(1,gesture.distance),scale=gesture.scale*factor;
+      const w=360/Math.max(.55,Math.min(8,scale)),h=v.h*w/v.w,fx=(mid.x-r.left)/r.width,fy=(mid.y-r.top)/r.height;
+      const anchorX=gesture.center.x-r.left,anchorY=gesture.center.y-r.top;
+      const oldX=v.x+anchorX/r.width*v.w,oldY=v.y+anchorY/r.height*v.h;
+      const cx=oldX+(0.5-fx)*w,cy=oldY+(0.5-fy)*h;
+      apply(cx,cy,scale);moved=true;
+    }
+    e.preventDefault();
+  });
+  const finish=e=>{
+    if(!pointers.has(e.pointerId))return;pointers.delete(e.pointerId);
+    if(pointers.size===1){const p=[...pointers.values()][0];gesture={type:'pan',x:p.x,y:p.y,view:view(),cx:mapCx,cy:mapCy};}
+    else gesture=null;
+    if(!pointers.size&&moved){suppressMapClick=true;setTimeout(()=>suppressMapClick=false,0);moved=false}
+  };
+  svg.addEventListener('pointerup',finish);svg.addEventListener('pointercancel',finish);
+  svg.addEventListener('click',e=>{if(suppressMapClick){e.preventDefault();e.stopImmediatePropagation()}},true);
+}
+
 function draw(move=true){timeline();network();if(move){const s=$('sc'),p=by[cur];s.scrollTo({left:p.x-s.clientWidth/2,top:p.y-s.clientHeight/2,behavior:'smooth'})}}
 function pick(id){if(id===cur){bio=!bio;network();return}trail.push(cur);cur=id;bio=false;draw()}
 $('books').innerHTML='<h2>Books and commentaries</h2>'+B.map(([w,a,[c,ca]])=>`<div class="row"><button data-p="${a}">${w}</button><span>explained by</span><button data-p="${ca}">${c}, ${by[ca].n}</button></div>`).join('');
@@ -375,7 +434,7 @@ document.addEventListener('click',e=>{const n=e.target.closest('[data-p]');
   else if(e.target.id==='out'){z=Math.max(.45,z/1.2);draw(false)}
   else if(e.target.id==='map-in'){nz=Math.min(3.5,nz*1.2);network()}
   else if(e.target.id==='map-out'){nz=Math.max(1,nz/1.2);network()}
-  else if(e.target.id==='map-reset'){nz=1;network()}});
+  else if(e.target.id==='map-reset'){nz=1;mapCx=180;network()}});
 document.addEventListener('keydown',e=>{const g=e.target.closest('g[data-p]');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(g.dataset.p)}});
 
 // Drag the timeline in any direction; a stationary click still selects a scholar.
