@@ -11273,6 +11273,18 @@
           "status": "source_located",
           "wordingType": "not_transcribed",
           "notes": "Individual entry in Ibn Saʿd's fourth-class Medinan section; verify against parallel rijāl sources."
+        },
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1128",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1128"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
         }
       ]
     },
@@ -20595,6 +20607,1891 @@
           "notes": "Named in Ibn Saʿd's al-Ṭāʾif section; Arabic transcription and independent corroboration remain pending."
         }
       ]
+    },
+    {
+      "id": "furwa-ibn-musayk",
+      "names": [
+        {
+          "value": "فروة بن مسيك",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Furwa ibn Musayk",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1117",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1117"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "sard-ibn-abdullah",
+      "names": [
+        {
+          "value": "صرد بن عبد الله",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ṣurad ibn ʿAbd Allāh",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1118",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1118"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "yazid-ibn-abd-al-madan",
+      "names": [
+        {
+          "value": "يزيد بن عبد المدان",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Yazīd ibn ʿAbd al-Madān",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1119",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1119"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "yazid-ibn-al-muhajjal",
+      "names": [
+        {
+          "value": "يزيد بن المحجل",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Yazīd ibn al-Muḥajjal",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1119",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1119"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "shaddad-ibn-abdullah-qinani",
+      "names": [
+        {
+          "value": "شداد بن عبد الله القناني",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Shaddād ibn ʿAbd Allāh al-Qinānī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1119",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1119"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "uqba-ibn-namir",
+      "names": [
+        {
+          "value": "عقبة بن نمر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUqba ibn Namir",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1120",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1120"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-zayd-yemeni",
+      "names": [
+        {
+          "value": "عبد الله بن زيد",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Zayd",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1120",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1120"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "zarara-ibn-qays",
+      "names": [
+        {
+          "value": "زرارة بن قيس",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Zarāra ibn Qays",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1120",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1120"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "al-arqam-ibn-yazid",
+      "names": [
+        {
+          "value": "الأرقم بن يزيد",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Arqam ibn Yazīd",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1121",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1121"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "wabr-ibn-yuhannis",
+      "names": [
+        {
+          "value": "وبر بن يحنس",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Wabr ibn Yuḥannis",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1121",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1121"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "al-numan-al-sabai",
+      "names": [
+        {
+          "value": "النعمان",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Nuʿmān al-Sabaʾī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1122",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1122"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "masud-ibn-al-hakam",
+      "names": [
+        {
+          "value": "مسعود بن الحكم",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Masʿūd ibn al-Ḥakam",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1122",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1122"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "sad-al-araj",
+      "names": [
+        {
+          "value": "سعد الأعرج",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Saʿd al-Aʿraj",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1122",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1122"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "abd-alrahman-ibn-al-baylamani",
+      "names": [
+        {
+          "value": "عبد الرحمن بن البيلماني",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Raḥmān ibn al-Baylamānī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1122",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1122"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "hujr-al-madari",
+      "names": [
+        {
+          "value": "حجر المدري",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ḥujr al-Madarī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1122",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1122"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "dahhak-ibn-fayruz",
+      "names": [
+        {
+          "value": "الضحاك بن فيروز",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Ḍaḥḥāk ibn Fayrūz",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1122",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1122"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "fayruz-al-daylami",
+      "names": [
+        {
+          "value": "فيروز الديلمي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Fayrūz al-Daylamī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1122",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1122"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "abu-al-ashath-al-sanani",
+      "names": [
+        {
+          "value": "أبو الأشعث الصنعاني",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū al-Ashʿath al-Ṣanʿānī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1122",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1122"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "hanash-ibn-abdullah",
+      "names": [
+        {
+          "value": "حنش بن عبد الله",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ḥanash ibn ʿAbd Allāh",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1122",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1122"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "shihab-ibn-abdullah-khawlani",
+      "names": [
+        {
+          "value": "شهاب بن عبد الله الخولاني",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Shihāb ibn ʿAbd Allāh al-Khawlānī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Identity or generation requires independent verification.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1122",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1122"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "wahb-al-dhimari",
+      "names": [
+        {
+          "value": "وهب الذماري",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Wahb al-Dhimārī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1122",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1122"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "tawus-ibn-kaysan",
+      "names": [
+        {
+          "value": "طاووس بن كيسان",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ṭāwūs ibn Kaysān",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1123",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1123"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "hammam-ibn-munabbih",
+      "names": [
+        {
+          "value": "همام بن منبه",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Hammām ibn Munabbih",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1124",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1124"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "maqil-ibn-munabbih",
+      "names": [
+        {
+          "value": "معقل بن منبه",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Maʿqil ibn Munabbih",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1124",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1124"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "umar-ibn-munabbih",
+      "names": [
+        {
+          "value": "عمر بن منبه",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUmar ibn Munabbih",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1124",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1124"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "ata-ibn-markabudh",
+      "names": [
+        {
+          "value": "عطاء بن مركبوذ",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAṭāʾ ibn Markabūdh",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1124",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1124"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "mughira-ibn-hakim-sanani",
+      "names": [
+        {
+          "value": "المغيرة بن حكيم",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Mughīra ibn Ḥakīm",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1124",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1124"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "simak-ibn-al-fadl",
+      "names": [
+        {
+          "value": "سماك بن الفضل",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Simāk ibn al-Faḍl",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1124",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1124"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "amr-ibn-muslim-al-jundi",
+      "names": [
+        {
+          "value": "عمرو بن مسلم الجندي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAmr ibn Muslim al-Jundī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1124",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1124"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "ziyad-ibn-al-shaykh",
+      "names": [
+        {
+          "value": "زياد بن الشيخ",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ziyād ibn al-Shaykh",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1124",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1124"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "mutarrif-ibn-mazin",
+      "names": [
+        {
+          "value": "مطرف بن مازن",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muṭarrif ibn Māzin",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1125",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1125"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "hisham-ibn-yusuf",
+      "names": [
+        {
+          "value": "هشام بن يوسف",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Hishām ibn Yūsuf",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1125",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1125"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "abd-alrazzaq-ibn-hammam",
+      "names": [
+        {
+          "value": "عبد الرزاق بن همام",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Razzāq ibn Hammām",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1125",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1125"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "ibrahim-ibn-al-hakam-aban",
+      "names": [
+        {
+          "value": "إبراهيم بن الحكم بن أبان",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ibrāhīm ibn al-Ḥakam ibn Abān",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1125",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1125"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "ghawth-ibn-jabir",
+      "names": [
+        {
+          "value": "غوث بن جابر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ghawth ibn Jābir",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1125",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1125"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "ismail-ibn-abd-al-karim",
+      "names": [
+        {
+          "value": "إسماعيل بن عبد الكريم",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ismāʿīl ibn ʿAbd al-Karīm",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1125",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1125"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "thumama-ibn-athal",
+      "names": [
+        {
+          "value": "ثمامة بن أثال",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Thumāma ibn Uthāl",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1126",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1126"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "hirmas-ibn-ziyad",
+      "names": [
+        {
+          "value": "الهرماس بن زياد",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Hirmās ibn Ziyād",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1127",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1127"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "jariya-abu-nimran",
+      "names": [
+        {
+          "value": "جارية أبو نمران",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Jāriya Abū Nimrān",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Identity or generation requires independent verification.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1127",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1127"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "nimran-ibn-jariya",
+      "names": [
+        {
+          "value": "نمران بن جارية",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Nimrān ibn Jāriya",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1127",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1127"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "dumdum-ibn-jaws",
+      "names": [
+        {
+          "value": "ضمضم بن جوس",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ḍimḍām ibn Jawṣ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1127",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1127"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "ayub-ibn-utba",
+      "names": [
+        {
+          "value": "أيوب بن عتبة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ayyūb ibn ʿUtba",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1128",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1128"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-yahya-ibn-abi-kathir",
+      "names": [
+        {
+          "value": "عبد الله بن يحيى بن أبي كثير",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Yaḥyā ibn Abī Kathīr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1128",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1128"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "khalid-ibn-al-haytham",
+      "names": [
+        {
+          "value": "خالد بن الهيثم",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Khālid ibn al-Haytham",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1128",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1128"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "muhammad-ibn-jabir-al-hanafi",
+      "names": [
+        {
+          "value": "محمد بن جابر الحنفي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn Jābir al-Ḥanafī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1128",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1128"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "ayub-ibn-al-najjar",
+      "names": [
+        {
+          "value": "أيوب بن النجار",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ayyūb ibn al-Najjār",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1128",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1128"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "umar-ibn-yunus-al-yamami",
+      "names": [
+        {
+          "value": "عمر بن يونس اليمامي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUmar ibn Yūnus al-Yamāmī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1128",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1128"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "iyad-ibn-salama-ibn-al-akwa",
+      "names": [
+        {
+          "value": "إياس بن سلمة بن الأكوع",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Iyās ibn Salama ibn al-Akwaʿ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1128",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1128"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "qays-ibn-talq",
+      "names": [
+        {
+          "value": "قيس بن طلق",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Qays ibn Ṭalq",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1128",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1128"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-badr",
+      "names": [
+        {
+          "value": "عبد الله بن بدر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Badr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1128",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1128"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "abu-bakr-ibn-muhammad-ibn-amr-ibn-hazm",
+      "names": [
+        {
+          "value": "أبو بكر بن محمد بن عمرو بن حزم",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Bakr ibn Muḥammad ibn ʿAmr ibn Ḥazm",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1128",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1128"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "taisala-ibn-ali",
+      "names": [
+        {
+          "value": "طيسلة بن علي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ṭaysala ibn ʿAlī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Identity or generation requires independent verification.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1128",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1128"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "abu-kathir-al-ghubari",
+      "names": [
+        {
+          "value": "أبو كثير الغبري",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Kathīr al-Ghubarī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Identity or generation requires independent verification.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1128",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1128"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "abu-al-najashi-mawla-rafi",
+      "names": [
+        {
+          "value": "أبو النجاشي مولى رافع بن خديج",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū al-Najāshī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1128",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1128"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "yahya-ibn-abi-kathir",
+      "names": [
+        {
+          "value": "يحيى بن أبي كثير",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Yaḥyā ibn Abī Kathīr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1128",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1128"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "ikrimah-ibn-ammar",
+      "names": [
+        {
+          "value": "عكرمة بن عمار",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿIkrima ibn ʿAmmār",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1127",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1127"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-hanzala",
+      "names": [
+        {
+          "value": "عبد الله بن حنظلة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Ḥanẓala",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "section 1127",
+            "section": "Yemen / al-Yamāma",
+            "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1127"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
+        }
+      ]
     }
   ],
   "claims": [
@@ -29560,6 +31457,366 @@
       "status": "source_located",
       "confidence": "high",
       "reviewNotes": "Explicitly stated in Ibn Saʿd's Taif section. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "yemen-furwa-prophet",
+      "subjectId": "muhammad-rasul-allah",
+      "objectId": "furwa-ibn-musayk",
+      "relationType": "explicit_study",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "section 1117",
+        "section": "Yemen / al-Yamāma",
+        "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1117"
+      },
+      "translation": "Furwa attended the Prophet's gathering and learned Qur'an, Islamic obligations and rulings.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Directly stated in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "yemen-prophet-sard",
+      "subjectId": "muhammad-rasul-allah",
+      "objectId": "sard-ibn-abdullah",
+      "relationType": "met",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "section 1118",
+        "section": "Yemen / al-Yamāma",
+        "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1118"
+      },
+      "translation": "Ṣurad attended the Prophet's gathering; the Prophet appointed him over those of his people who accepted Islam.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Directly stated in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "yemen-prophet-zarara",
+      "subjectId": "muhammad-rasul-allah",
+      "objectId": "zarara-ibn-qays",
+      "relationType": "met",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "section 1120",
+        "section": "Yemen / al-Yamāma",
+        "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1120"
+      },
+      "translation": "Zarāra came with the Nakhaʿ delegation and spoke with the Prophet ﷺ.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Directly stated in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "yemen-prophet-arqam",
+      "subjectId": "muhammad-rasul-allah",
+      "objectId": "al-arqam-ibn-yazid",
+      "relationType": "met",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "section 1121",
+        "section": "Yemen / al-Yamāma",
+        "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1121"
+      },
+      "translation": "Al-Arqam came to the Prophet ﷺ and accepted Islam.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Directly stated in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "yemen-prophet-wabr",
+      "subjectId": "muhammad-rasul-allah",
+      "objectId": "wabr-ibn-yuhannis",
+      "relationType": "met",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "section 1121",
+        "section": "Yemen / al-Yamāma",
+        "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1121"
+      },
+      "translation": "Wabr came to the Prophet ﷺ, accepted Islam and returned to Yemen.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Directly stated in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "yemen-prophet-numan",
+      "subjectId": "muhammad-rasul-allah",
+      "objectId": "al-numan-al-sabai",
+      "relationType": "met",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "section 1122",
+        "section": "Yemen / al-Yamāma",
+        "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1122"
+      },
+      "translation": "Al-Nuʿmān of Sabaʾ came to the Prophet ﷺ and accepted Islam.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Directly stated in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "yemen-zayd-hujr",
+      "subjectId": "zayd-ibn-thabit",
+      "objectId": "hujr-al-madari",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "section 1122",
+        "section": "Yemen / al-Yamāma",
+        "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1122"
+      },
+      "translation": "Ḥujr al-Madarī narrated from Zayd ibn Thābit.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Directly stated in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "yemen-hujr-tawus",
+      "subjectId": "hujr-al-madari",
+      "objectId": "tawus-ibn-kaysan",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "section 1122",
+        "section": "Yemen / al-Yamāma",
+        "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1122"
+      },
+      "translation": "Ṭāwūs narrated from Ḥujr al-Madarī.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Directly stated in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "yemen-fayruz-dahhak",
+      "subjectId": "fayruz-al-daylami",
+      "objectId": "dahhak-ibn-fayruz",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "section 1122",
+        "section": "Yemen / al-Yamāma",
+        "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1122"
+      },
+      "translation": "Al-Ḍaḥḥāk ibn Fayrūz narrated from his father.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Directly stated in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "yemen-umar-masud",
+      "subjectId": "umar-ibn-al-khattab",
+      "objectId": "masud-ibn-al-hakam",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "section 1122",
+        "section": "Yemen / al-Yamāma",
+        "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1122"
+      },
+      "translation": "Masʿūd ibn al-Ḥakam met ʿUmar and narrated from him.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Directly stated in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "yemen-abu-hurayra-hammam",
+      "subjectId": "abu-hurayra",
+      "objectId": "hammam-ibn-munabbih",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "section 1124",
+        "section": "Yemen / al-Yamāma",
+        "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1124"
+      },
+      "translation": "Hammām met Abū Hurayra and narrated extensively from him.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Directly stated in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "yamama-prophet-thumama",
+      "subjectId": "muhammad-rasul-allah",
+      "objectId": "thumama-ibn-athal",
+      "relationType": "met",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "section 1126",
+        "section": "Yemen / al-Yamāma",
+        "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1126"
+      },
+      "translation": "Thumāma was brought to the Prophet ﷺ, released, and subsequently accepted Islam.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Directly stated in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "yamama-prophet-hirmas",
+      "subjectId": "muhammad-rasul-allah",
+      "objectId": "hirmas-ibn-ziyad",
+      "relationType": "met",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "section 1127",
+        "section": "Yemen / al-Yamāma",
+        "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1127"
+      },
+      "translation": "Al-Hirmās saw the Prophet ﷺ preaching at Minā while riding behind his father.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Directly stated in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "yamama-abu-hurayra-dimdham",
+      "subjectId": "abu-hurayra",
+      "objectId": "dumdum-ibn-jaws",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "section 1127",
+        "section": "Yemen / al-Yamāma",
+        "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1127"
+      },
+      "translation": "Ḍimḍām narrated from Abū Hurayra.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Directly stated in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "yamama-abdullah-hanzala-dimdham",
+      "subjectId": "abdullah-ibn-hanzala",
+      "objectId": "dumdum-ibn-jaws",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "section 1127",
+        "section": "Yemen / al-Yamāma",
+        "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1127"
+      },
+      "translation": "Ḍimḍām narrated from ʿAbd Allāh ibn Ḥanẓala.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Directly stated in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "yamama-dimdham-ikrimah",
+      "subjectId": "dumdum-ibn-jaws",
+      "objectId": "ikrimah-ibn-ammar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "section 1127",
+        "section": "Yemen / al-Yamāma",
+        "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1127"
+      },
+      "translation": "ʿIkrima ibn ʿAmmār narrated from Ḍimḍām.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Directly stated in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "yamama-yahya-abdullah",
+      "subjectId": "yahya-ibn-abi-kathir",
+      "objectId": "abdullah-ibn-yahya-ibn-abi-kathir",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "section 1128",
+        "section": "Yemen / al-Yamāma",
+        "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1128"
+      },
+      "translation": "ʿAbd Allāh ibn Yaḥyā narrated from his father.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Directly stated in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "yamama-yahya-khalid",
+      "subjectId": "yahya-ibn-abi-kathir",
+      "objectId": "khalid-ibn-al-haytham",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "section 1128",
+        "section": "Yemen / al-Yamāma",
+        "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1128"
+      },
+      "translation": "Khālid ibn al-Haytham narrated from Yaḥyā ibn Abī Kathīr.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Directly stated in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "yamama-yahya-ayub",
+      "subjectId": "yahya-ibn-abi-kathir",
+      "objectId": "ayub-ibn-al-najjar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "section 1128",
+        "section": "Yemen / al-Yamāma",
+        "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1128"
+      },
+      "translation": "Ayyūb ibn al-Najjār narrated from Yaḥyā ibn Abī Kathīr.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Directly stated in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "yamama-ikrimah-umar-yunus",
+      "subjectId": "ikrimah-ibn-ammar",
+      "objectId": "umar-ibn-yunus-al-yamami",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "section 1128",
+        "section": "Yemen / al-Yamāma",
+        "digitalUrl": "https://www.ihyaussunnah.co.uk/kutub/tabaqat-ibn-sad/1128"
+      },
+      "translation": "ʿUmar ibn Yūnus narrated from ʿIkrima ibn ʿAmmār.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Directly stated in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
     }
   ]
 }
