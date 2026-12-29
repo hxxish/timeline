@@ -15208,6 +15208,402 @@
           "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section."
         }
       ]
+    },
+    {
+      "id": "ali-ibn-majida",
+      "names": [
+        {
+          "value": "علي بن ماجدة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAlī ibn Mājida al-Sahmī (Abū Mājida)",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "16",
+            "section": "First class of the people of Mecca; entry 1530",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual biographical entry or named subject in Ibn Saʿd. This is an initial source location; Arabic passage and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "ubayd-ibn-umayr",
+      "names": [
+        {
+          "value": "عبيد بن عمير بن قتادة الليثي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUbayd ibn ʿUmayr ibn Qatāda al-Laythī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "16",
+            "section": "First class of the people of Mecca; entry 1531",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual biographical entry or named subject in Ibn Saʿd. This is an initial source location; Arabic passage and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abu-salama-ibn-sufyan",
+      "names": [
+        {
+          "value": "أبو سلمة بن سفيان بن عبد الأسد المخزومي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Salama ibn Sufyān ibn ʿAbd al-Asad al-Makhzūmī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "17",
+            "section": "First class of the people of Mecca; entry 1532",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual biographical entry or named subject in Ibn Saʿd. This is an initial source location; Arabic passage and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "harith-ibn-abdullah-abi-rabia",
+      "names": [
+        {
+          "value": "الحارث بن عبد الله بن أبي ربيعة بن المغيرة المخزومي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Ḥārith ibn ʿAbd Allāh ibn Abī Rabīʿa al-Makhzūmī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "17",
+            "section": "First class of the people of Mecca; entry 1533",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual biographical entry or named subject in Ibn Saʿd. This is an initial source location; Arabic passage and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "nafi-ibn-alqama",
+      "names": [
+        {
+          "value": "نافع بن علقمة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Nāfiʿ ibn ʿAlqama",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "17",
+            "section": "First class of the people of Mecca; entry 1534",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual biographical entry or named subject in Ibn Saʿd. This is an initial source location; Arabic passage and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-abi-ammar",
+      "names": [
+        {
+          "value": "عبد الله بن أبي عمار",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Abī ʿAmmār",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "17",
+            "section": "First class of the people of Mecca; entry 1535",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual biographical entry or named subject in Ibn Saʿd. This is an initial source location; Arabic passage and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "sibaa-ibn-thabit",
+      "names": [
+        {
+          "value": "سباع بن ثابت",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Sibāʿ ibn Thābit",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "17",
+            "section": "First class of the people of Mecca; entry 1536",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual biographical entry or named subject in Ibn Saʿd. This is an initial source location; Arabic passage and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "hisham-ibn-khalid-al-kaabi",
+      "names": [
+        {
+          "value": "هشام بن خالد الكعبي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Hishām ibn Khālid al-Kaʿbī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "17",
+            "section": "First class of the people of Mecca; entry 1537",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual biographical entry or named subject in Ibn Saʿd. This is an initial source location; Arabic passage and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-safwan-ibn-umayya",
+      "names": [
+        {
+          "value": "عبد الله بن صفوان بن أمية بن خلف",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Ṣafwān ibn Umayya ibn Khalaf",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "17",
+            "section": "First class of the people of Mecca; entry 1538",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual biographical entry or named subject in Ibn Saʿd. This is an initial source location; Arabic passage and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "said-ibn-al-huwayrith",
+      "names": [
+        {
+          "value": "سعيد بن الحويرث",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Saʿīd ibn al-Ḥuwayrith",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "17",
+            "section": "First class of the people of Mecca; entry 1539",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual biographical entry or named subject in Ibn Saʿd. This is an initial source location; Arabic passage and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "khuthaym-al-qari",
+      "names": [
+        {
+          "value": "خثيم",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Khuthaym, a man of al-Qāra",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "18",
+            "section": "First class of the people of Mecca; entry 1540",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual biographical entry or named subject in Ibn Saʿd. This is an initial source location; Arabic passage and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abu-bakr-al-siddiq",
+      "names": [
+        {
+          "value": "أبو بكر الصديق",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Bakr al-Ṣiddīq",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 3,
+            "page": "125–160",
+            "section": "Companions who fought at Badr; biography of Abū Bakr",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual biographical entry or named subject in Ibn Saʿd. This is an initial source location; Arabic passage and independent corroboration remain pending."
+        }
+      ]
     }
   ],
   "claims": [
@@ -22666,24 +23062,6 @@
       "reviewNotes": "Ibn Saʿd says Muḥammad ibn ʿAbd al-ʿAzīz was closely associated with Abū al-Zinād; this is association, not an explicit narration claim."
     },
     {
-      "id": "ibnsad-abu-zinad-from-abdurrahman-abi-zinad",
-      "subjectId": "abu-al-zinad",
-      "objectId": "abdurrahman-ibn-abi-al-zinad",
-      "relationType": "narrated_from",
-      "sourceId": "ibn-sad-tabaqat",
-      "locator": {
-        "volume": 5,
-        "section": "Sixth class of the Medinan Successors, entries 1408–1440",
-        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27262"
-      },
-      "arabicText": "واسم أبي الزناد عبد الله بن ذكوان ... وكان عبد الرحمن يكنى أبا محمد",
-      "translation": "ʿAbd al-Raḥmān was the son of Abū al-Zinād, ʿAbd Allāh ibn Dhakwān.",
-      "wordingType": "direct",
-      "status": "transcribed",
-      "confidence": "high",
-      "reviewNotes": "Explicit biographical or transmission statement in Ibn Saʿd."
-    },
-    {
       "id": "ibnsad-abdurrahman-abi-zinad-from-zayd-aslam",
       "subjectId": "zayd-ibn-aslam",
       "objectId": "muhammad-ibn-abdurrahman-abi-al-zinad",
@@ -22862,6 +23240,132 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "The source explicitly says he heard much but did not narrate; this is a hearing record, not a hadith transmission claim."
+    },
+    {
+      "id": "ibnsad-ali-majida-from-abu-bakr",
+      "subjectId": "abu-bakr-al-siddiq",
+      "objectId": "ali-ibn-majida",
+      "relationType": "narrated_from",
+      "translation": "ʿAlī ibn Mājida al-Sahmī narrated from Abū Bakr al-Ṣiddīq.",
+      "wordingType": "paraphrase",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "16–17",
+        "section": "First class of the people of Mecca; entries 1530–1540",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's entry as rendered in the Tafseel text. Relation is preserved at the source's stated level; Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-ali-majida-from-umar",
+      "subjectId": "umar-ibn-al-khattab",
+      "objectId": "ali-ibn-majida",
+      "relationType": "narrated_from",
+      "translation": "ʿAlī ibn Mājida al-Sahmī narrated from ʿUmar ibn al-Khaṭṭāb.",
+      "wordingType": "paraphrase",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "16–17",
+        "section": "First class of the people of Mecca; entries 1530–1540",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's entry as rendered in the Tafseel text. Relation is preserved at the source's stated level; Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-abu-salama-sufyan-from-umar",
+      "subjectId": "umar-ibn-al-khattab",
+      "objectId": "abu-salama-ibn-sufyan",
+      "relationType": "narrated_from",
+      "translation": "Abū Salama ibn Sufyān narrated from ʿUmar ibn al-Khaṭṭāb.",
+      "wordingType": "paraphrase",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "16–17",
+        "section": "First class of the people of Mecca; entries 1530–1540",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's entry as rendered in the Tafseel text. Relation is preserved at the source's stated level; Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-sibaa-thabit-from-umar",
+      "subjectId": "umar-ibn-al-khattab",
+      "objectId": "sibaa-ibn-thabit",
+      "relationType": "narrated_from",
+      "translation": "Sibāʿ ibn Thābit narrated from ʿUmar ibn al-Khaṭṭāb.",
+      "wordingType": "paraphrase",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "16–17",
+        "section": "First class of the people of Mecca; entries 1530–1540",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's entry as rendered in the Tafseel text. Relation is preserved at the source's stated level; Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-hisham-khalid-heard-from-umar",
+      "subjectId": "umar-ibn-al-khattab",
+      "objectId": "hisham-ibn-khalid-al-kaabi",
+      "relationType": "heard_from",
+      "translation": "Hishām ibn Khālid al-Kaʿbī heard from ʿUmar ibn al-Khaṭṭāb.",
+      "wordingType": "paraphrase",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "16–17",
+        "section": "First class of the people of Mecca; entries 1530–1540",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's entry as rendered in the Tafseel text. Relation is preserved at the source's stated level; Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-abdullah-safwan-from-umar",
+      "subjectId": "umar-ibn-al-khattab",
+      "objectId": "abdullah-ibn-safwan-ibn-umayya",
+      "relationType": "narrated_from",
+      "translation": "ʿAbd Allāh ibn Ṣafwān narrated from ʿUmar ibn al-Khaṭṭāb.",
+      "wordingType": "paraphrase",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "16–17",
+        "section": "First class of the people of Mecca; entries 1530–1540",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's entry as rendered in the Tafseel text. Relation is preserved at the source's stated level; Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-khuthaym-from-umar",
+      "subjectId": "umar-ibn-al-khattab",
+      "objectId": "khuthaym-al-qari",
+      "relationType": "narrated_from",
+      "translation": "Khuthaym, a man of al-Qāra, narrated from ʿUmar ibn al-Khaṭṭāb.",
+      "wordingType": "paraphrase",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "18",
+        "section": "First class of the people of Mecca; entries 1530–1540",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in Ibn Saʿd's entry as rendered in the Tafseel text. Relation is preserved at the source's stated level; Arabic transcription and independent corroboration remain pending."
     }
   ]
 }
