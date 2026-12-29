@@ -22831,7 +22831,75 @@
       ],
       "generation": "tabii",
       "identityStatus": "identified",
-      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text."
+      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text.",
+      "profile": {
+        "fullName": "Ibrāhīm ibn Yazīd ibn al-Aswad ibn ʿAmr ibn Rabīʿa ibn Ḥāritha ibn Saʿd ibn Mālik ibn al-Nakhaʿ",
+        "kunya": "Abū ʿImrān",
+        "tribalAffiliation": [
+          "al-Nakhaʿ",
+          "Madhḥij"
+        ],
+        "residence": [
+          "Kufa"
+        ],
+        "summary": "A leading Kufan Successor known for jurisprudence and hadith learning. Ibn Saʿd describes him as one-eyed, closely associated with the circle of ʿAlqama and Masrūq, and highly regarded by other scholars of Kufa.",
+        "scholarlyRoles": [
+          "Kufan jurist",
+          "Hadith transmitter",
+          "Teacher"
+        ],
+        "reportedTeachers": [
+          "ʿAlqama ibn Qays",
+          "Masrūq ibn al-Ajdaʿ",
+          "al-Aswad ibn Yazīd",
+          "ʿĀʾisha (Ibn Saʿd reports that he visited her during pilgrimage with his uncles; this is not itself a hadith-teacher claim)"
+        ],
+        "reportedStudents": [
+          "al-Aʿmash",
+          "Manṣūr ibn al-Muʿtamir",
+          "Ḥammād ibn Abī Sulaymān (requires separate explicit biography verification before adding as a graph edge)"
+        ],
+        "notableReports": [
+          "Ibn Saʿd gives his lineage and kunya and notes that he was one-eyed.",
+          "Reports describe him sitting with Masrūq and ʿAlqama while still young.",
+          "Saʿīd ibn Jubayr is reported to have deferred legal questions to him when Ibrāhīm was present.",
+          "Al-Aʿmash is reported to have said that Ibrāhīm added useful material whenever he mentioned a hadith to him.",
+          "Ibn Saʿd records agreement that he died in 96 AH, while preserving variant age reports around 49 to 50-plus years."
+        ],
+        "dates": {
+          "birth": "Not stated in this entry",
+          "death": "96 AH (reported as the agreed date in Ibn Saʿd; age reports vary)"
+        },
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "279–294",
+              "section": "Ibrāhīm al-Nakhaʿī and others",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/617-ibrahim-al-nakhai"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "source_located_profile",
+        "reviewNotes": "Distinguish sitting with or visiting a Companion from direct narration. The entry's statement that he visited ʿĀʾisha with his uncles is not converted into a teacher-student edge."
+      },
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "279–294",
+            "section": "Ibrāhīm al-Nakhaʿī and others",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/617-ibrahim-al-nakhai"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase",
+          "notes": "Biographical profile compiled from this individual/class entry; date variants and distinction between direct transmission and other contact are retained."
+        }
+      ]
     },
     {
       "id": "alqama-ibn-qays",
@@ -22851,7 +22919,78 @@
       ],
       "generation": "tabii",
       "identityStatus": "identified",
-      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text."
+      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text.",
+      "profile": {
+        "fullName": "ʿAlqama ibn Qays ibn ʿAbd Allāh ibn Mālik ibn ʿAlqama ibn Salāmān ibn Kahl ibn Bakr ibn ʿAwf ibn al-Nakhaʿ",
+        "kunya": "Abū Shibl",
+        "tribalAffiliation": [
+          "al-Nakhaʿ",
+          "Madhḥij"
+        ],
+        "residence": [
+          "Kufa"
+        ],
+        "summary": "A senior Kufan Successor and a leading student of ʿAbd Allāh ibn Masʿūd. Ibn Saʿd describes his close resemblance to Ibn Masʿūd in conduct and manner, his Qur'an recitation before him, and his extensive transmission from major Companions.",
+        "scholarlyRoles": [
+          "Qur'an reciter",
+          "Hadith transmitter",
+          "Kufan jurist"
+        ],
+        "reportedTeachers": [
+          "ʿUmar ibn al-Khaṭṭāb",
+          "ʿUthmān ibn ʿAffān",
+          "ʿAlī ibn Abī Ṭālib",
+          "ʿAbd Allāh ibn Masʿūd",
+          "Ḥudhayfa ibn al-Yamān",
+          "Salmān al-Fārisī",
+          "Abū Masʿūd al-Anṣārī",
+          "Abū al-Dardāʾ"
+        ],
+        "reportedStudents": [
+          "Ibrāhīm al-Nakhaʿī",
+          "al-Aswad ibn Yazīd",
+          "al-Aʿmash (through Ibrāhīm's reports)"
+        ],
+        "notableReports": [
+          "Ibn Saʿd identifies him as the paternal uncle of al-Aswad ibn Yazīd.",
+          "He recited the Qur'an to Ibn Masʿūd, who praised his recitation and asked him to recite slowly and clearly.",
+          "Reports in Ibn Saʿd describe him as especially similar to Ibn Masʿūd in conduct and manner.",
+          "Ibn Saʿd preserves reports that he was present at Ṣiffīn; details differ within the transmitted accounts."
+        ],
+        "dates": {
+          "birth": "Not stated in this entry",
+          "death": "Not stated in this entry"
+        },
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "146–150",
+              "section": "ʿAlqama ibn Qays and others who related from ʿUmar and ʿAlī",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/609-alqama-and-others"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "source_located_profile",
+        "reviewNotes": "Profile compiled from the named biography and its reports. No death date inferred. Relationship claims should be represented separately in the network and individually sourced."
+      },
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "146–150",
+            "section": "ʿAlqama ibn Qays and others who related from ʿUmar and ʿAlī",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/609-alqama-and-others"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase",
+          "notes": "Biographical profile compiled from this individual/class entry; date variants and distinction between direct transmission and other contact are retained."
+        }
+      ]
     },
     {
       "id": "abu-abd-al-rahman-al-sulami",
@@ -22892,6 +23031,192 @@
       "generation": "tabii",
       "identityStatus": "identified",
       "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text."
+    },
+    {
+      "id": "amir-al-shabi",
+      "names": [
+        {
+          "value": "عامر بن شراحيل",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿĀmir al-Shaʿbī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "profile": {
+        "fullName": "ʿĀmir ibn Sharāḥīl ibn ʿAbd",
+        "kunya": "Abū ʿAmr",
+        "tribalAffiliation": [
+          "Ḥimyar",
+          "counted among Hamdān; Shaʿbānī family affiliation discussed by Ibn Saʿd"
+        ],
+        "residence": [
+          "Kufa",
+          "Medina (temporary stay, eight or ten months)",
+          "Khurasan (campaign posting / residence reported for ten months)"
+        ],
+        "summary": "A major Kufan Successor and jurist, transmitter and judge. Ibn Saʿd records his broad Companion transmission, his learning, his political involvement during the revolt against al-Ḥajjāj, and his appointment as judge of Kufa.",
+        "scholarlyRoles": [
+          "Hadith transmitter",
+          "Jurist",
+          "Judge of Kufa",
+          "Poet"
+        ],
+        "reportedTeachers": [
+          "Abū Hurayra",
+          "ʿAbd Allāh ibn ʿUmar",
+          "ʿAbd Allāh ibn ʿAbbās",
+          "ʿAdī ibn Ḥātim",
+          "Samura ibn Jundub",
+          "al-Mughīra ibn Shuʿba",
+          "al-Barāʾ ibn ʿĀzib",
+          "Zayd ibn Arqam",
+          "Abū Mūsā al-Ashʿarī",
+          "Anas ibn Mālik",
+          "Jarīr ibn ʿAbd Allāh",
+          "ʿAlqama ibn Qays",
+          "al-Aswad ibn Yazīd",
+          "al-Ḥārith al-Aʿwar (reckoning)"
+        ],
+        "reportedStudents": [
+          "Numerous Kufan transmitters; individual students to be added from explicit biographical lists"
+        ],
+        "notableReports": [
+          "Ibn Saʿd records his own statement that he was born in the year of the battle of Jalūlāʾ.",
+          "He stayed in Medina with Ibn ʿUmar for eight or ten months, according to a report in the biography.",
+          "Ibn Saʿd says he joined the reciters in the uprising against al-Ḥajjāj and was present at Dayr al-Jamājim; he later obtained safety after explaining his regret.",
+          "He was appointed judge of Kufa by ʿAbd al-Ḥamīd ibn ʿAbd al-Raḥmān, governor under ʿUmar ibn ʿAbd al-ʿAzīz.",
+          "The death reports differ: 103, 104 or 105 AH; one report gives age 77."
+        ],
+        "dates": {
+          "birth": "Year of Jalūlāʾ (reported; commonly placed around 19 AH)",
+          "death": "103, 104 or 105 AH in the reports Ibn Saʿd preserves; disputed"
+        },
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "259–267",
+              "section": "The second class of al-Kūfa: al-Shaʿbī",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/615-al-shabi"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "source_located_profile",
+        "reviewNotes": "Birth and death chronology is reported with variants in Ibn Saʿd; retain the variants rather than flattening them into a single date. The biography contains a long tribal genealogy that should be cross-checked before extending it."
+      },
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "259–267",
+            "section": "The second class of al-Kūfa: al-Shaʿbī",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/615-al-shabi"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase",
+          "notes": "Biographical profile compiled from this individual/class entry; date variants and distinction between direct transmission and other contact are retained."
+        }
+      ]
+    },
+    {
+      "id": "al-amash",
+      "names": [
+        {
+          "value": "الأعمش",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Aʿmash",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "profile": {
+        "fullName": "Sulaymān ibn Mihrān",
+        "kunya": "Abū Muḥammad",
+        "tribalAffiliation": [
+          "al-Asadī",
+          "freedman of Banū Kāhil"
+        ],
+        "residence": [
+          "Kufa; among Banū ʿAwf of Banū Saʿd; prayed in the mosque of Banū Ḥarām"
+        ],
+        "summary": "A Kufan Qur'an reciter and major hadith transmitter. Ibn Saʿd describes his expertise in Qur'an recitation, inheritance law and hadith, and records his recitation through the Kufan chain associated with Ibn Masʿūd.",
+        "scholarlyRoles": [
+          "Qur'an reciter",
+          "Hadith transmitter",
+          "Knowledge of inheritance law"
+        ],
+        "reportedTeachers": [
+          "Ibrāhīm al-Nakhaʿī",
+          "Yaḥyā ibn Waththāb (Qur'an recitation)",
+          "ʿUbayd ibn Nuḍayla (upstream Qur'an-recitation chain)",
+          "ʿAlqama ibn Qays (upstream Qur'an-recitation chain)",
+          "ʿAbd Allāh ibn Masʿūd (upstream Qur'an-recitation chain)"
+        ],
+        "reportedStudents": [
+          "Sufyān al-Thawrī",
+          "Wakīʿ ibn al-Jarrāḥ",
+          "Numerous Kufan transmitters; individual students require entry-level verification"
+        ],
+        "notableReports": [
+          "Ibn Saʿd identifies his name as Sulaymān ibn Mihrān and gives his kunya as Abū Muḥammad.",
+          "He was a man of Qur'an, inheritance shares and hadith knowledge.",
+          "His Qur'an-recitation chain is given as al-Aʿmash from Yaḥyā ibn Waththāb, from ʿUbayd ibn Nuḍayla, from ʿAlqama, from Ibn Masʿūd.",
+          "The biography preserves two birth reports: 60 AH and 58 AH.",
+          "Death is reported as 147 or 148 AH; Ibn Saʿd includes multiple reports, with 148 prominent."
+        ],
+        "dates": {
+          "birth": "58 or 60 AH (variant reports)",
+          "death": "147 or 148 AH (variant reports)"
+        },
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "328–340",
+              "section": "Al-Aʿmash and the fourth class",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/620-al-amash"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "source_located_profile",
+        "reviewNotes": "The listed upstream recitation chain is not the same as a direct hadith-transmission list. Keep those relationship categories distinct. Birth and death dates remain variant."
+      },
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "328–340",
+            "section": "Al-Aʿmash and the fourth class",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/620-al-amash"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase",
+          "notes": "Biographical profile compiled from this individual/class entry; date variants and distinction between direct transmission and other contact are retained."
+        }
+      ]
     }
   ],
   "claims": [
