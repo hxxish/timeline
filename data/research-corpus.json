@@ -6558,6 +6558,601 @@
           "notes": "Named in Ibn Saʿd's third-class Medinan section; common-name identities and generation classifications require cross-checking."
         }
       ]
+    },
+    {
+      "id": "abu-wahb-mawla-abu-hurayra",
+      "names": [
+        {
+          "value": "أبو وهب مولى أبي هريرة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Wahb, freedman of Abū Hurayra",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 344,
+            "section": "Third class of the Medinan Successors, entries 1051–1064",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; uncertain identities remain provisional."
+        }
+      ]
+    },
+    {
+      "id": "salih-ibn-abi-salih-mawla-al-tawama",
+      "names": [
+        {
+          "value": "صالح بن أبي صالح مولى التوأمة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ṣāliḥ ibn Abī Ṣāliḥ, freedman of al-Tawʾama",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 344,
+            "section": "Third class of the Medinan Successors, entries 1051–1064",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; uncertain identities remain provisional."
+        }
+      ],
+      "notes": "Ibn Saʿd says he narrated from Abū Hurayra, had few reports, and that transmitters were cautious about his hadith. Preserve this as the source's specific evaluation."
+    },
+    {
+      "id": "abu-amr-ibn-himas",
+      "names": [
+        {
+          "value": "أبو عمرو بن حماس",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū ʿAmr ibn Ḥammās",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 344,
+            "section": "Third class of the Medinan Successors, entries 1051–1064",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; uncertain identities remain provisional."
+        }
+      ]
+    },
+    {
+      "id": "said-ibn-abi-hind",
+      "names": [
+        {
+          "value": "سعيد بن أبي هند",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Saʿīd ibn Abī Hind",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 345,
+            "section": "Third class of the Medinan Successors, entries 1051–1064",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; uncertain identities remain provisional."
+        }
+      ]
+    },
+    {
+      "id": "yazid-ibn-al-qaqaa",
+      "names": [
+        {
+          "value": "يزيد بن القعقاع أبو جعفر القارئ",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Yazīd ibn al-Qaʿqāʿ (Abū Jaʿfar al-Qāriʾ)",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 345,
+            "section": "Third class of the Medinan Successors, entries 1051–1064",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; uncertain identities remain provisional."
+        }
+      ]
+    },
+    {
+      "id": "ibrahim-ibn-abdullah-ibn-hunayn",
+      "names": [
+        {
+          "value": "إبراهيم بن عبد الله بن حنين",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ibrāhīm ibn ʿAbd Allāh ibn Ḥunayn",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 345,
+            "section": "Third class of the Medinan Successors, entries 1051–1064",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; uncertain identities remain provisional."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-abi-salama-al-mundhiri",
+      "names": [
+        {
+          "value": "عبد الله بن أبي سلمة مولى آل المنكدر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Abī Salama, freedman of the family of al-Mundhir",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 346,
+            "section": "Third class of the Medinan Successors, entries 1051–1064",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; uncertain identities remain provisional."
+        }
+      ]
+    },
+    {
+      "id": "yaqub-ibn-abi-salama-al-majishun",
+      "names": [
+        {
+          "value": "يعقوب بن أبي سلمة الماجشون",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Yaʿqūb ibn Abī Salama al-Mājishūn",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 346,
+            "section": "Third class of the Medinan Successors, entries 1051–1064",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; uncertain identities remain provisional."
+        }
+      ]
+    },
+    {
+      "id": "muslim-ibn-abi-hurra",
+      "names": [
+        {
+          "value": "مسلم بن أبي حرة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muslim ibn Abī Ḥurra",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 346,
+            "section": "Third class of the Medinan Successors, entries 1051–1064",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; uncertain identities remain provisional."
+        }
+      ]
+    },
+    {
+      "id": "ishaq-ibn-yasar",
+      "names": [
+        {
+          "value": "إسحاق بن يسار مولى قيس بن مخرمة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Isḥāq ibn Yasār, freedman of Qays ibn Makhrama",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 346,
+            "section": "Third class of the Medinan Successors, entries 1051–1064",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; uncertain identities remain provisional."
+        }
+      ]
+    },
+    {
+      "id": "musa-ibn-yasar",
+      "names": [
+        {
+          "value": "موسى بن يسار",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Mūsā ibn Yasār",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 346,
+            "section": "Third class of the Medinan Successors, entries 1051–1064",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; uncertain identities remain provisional."
+        }
+      ]
+    },
+    {
+      "id": "abdurrahman-ibn-yasar",
+      "names": [
+        {
+          "value": "عبد الرحمن بن يسار",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Raḥmān ibn Yasār",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 346,
+            "section": "Third class of the Medinan Successors, entries 1051–1064",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; uncertain identities remain provisional."
+        }
+      ]
+    },
+    {
+      "id": "walid-ibn-rabah",
+      "names": [
+        {
+          "value": "الوليد بن رباح",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Walīd ibn Rabāḥ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 346,
+            "section": "Third class of the Medinan Successors, entries 1051–1064",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; uncertain identities remain provisional."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-nastas",
+      "names": [
+        {
+          "value": "عبد الله بن نسطاس",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Nastās",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 346,
+            "section": "Third class of the Medinan Successors, entries 1051–1064",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; uncertain identities remain provisional."
+        }
+      ]
+    },
+    {
+      "id": "abu-mashar-al-madani",
+      "names": [
+        {
+          "value": "أبو معشر المدني",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Maʿshar al-Madanī (identity needs confirmation)",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 344,
+            "section": "Third class of the Medinan Successors, entries 1051–1064",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; uncertain identities remain provisional."
+        }
+      ]
+    },
+    {
+      "id": "rabia-ibn-abi-abd-al-rahman",
+      "names": [
+        {
+          "value": "ربيعة بن أبي عبد الرحمن",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Rabīʿa ibn Abī ʿAbd al-Raḥmān (Rabīʿa al-Raʾy)",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 346,
+            "section": "Third class of the Medinan Successors, entries 1051–1064",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; uncertain identities remain provisional."
+        }
+      ]
+    },
+    {
+      "id": "kathir-ibn-zayd",
+      "names": [
+        {
+          "value": "كثير بن زيد",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Kathīr ibn Zayd",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 346,
+            "section": "Third class of the Medinan Successors, entries 1051–1064",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; uncertain identities remain provisional."
+        }
+      ]
+    },
+    {
+      "id": "hashim-ibn-hashim-ibn-utba",
+      "names": [
+        {
+          "value": "هاشم بن هاشم بن عتبة بن أبي وقاص",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Hāshim ibn Hāshim ibn ʿUtba ibn Abī Waqqāṣ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 346,
+            "section": "Third class of the Medinan Successors, entries 1051–1064",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class section; uncertain identities remain provisional."
+        }
+      ]
     }
   ],
   "claims": [
@@ -10499,6 +11094,272 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "Explicit narrator/source list in Ibn Saʿd. Saʿīd al-Maqburī is described as reliable and prolific, but he experienced confusion during the final four years of his life; preserve this chronological qualification."
+    },
+    {
+      "id": "ibnsad-abu-wahb-from-abu-mashar",
+      "subjectId": "abu-wahb-mawla-abu-hurayra",
+      "objectId": "abu-mashar-al-madani",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 344,
+        "section": "Third class of the Medinan Successors, entries 1051–1064",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+      },
+      "arabicText": "روى عنه أبو معشر",
+      "translation": "Abū Maʿshar narrated from Abū Wahb.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator relationship in Ibn Saʿd's third-class section. Any unresolved homonym remains separate."
+    },
+    {
+      "id": "ibnsad-salih-abi-salih-from-abu-hurayra",
+      "subjectId": "abu-hurayra",
+      "objectId": "salih-ibn-abi-salih-mawla-al-tawama",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 344,
+        "section": "Third class of the Medinan Successors, entries 1051–1064",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+      },
+      "arabicText": "وقد روى صالح بن أبي صالح عن أبي هريرة",
+      "translation": "Ṣāliḥ ibn Abī Ṣāliḥ narrated from Abū Hurayra.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator relationship in Ibn Saʿd's third-class section. Any unresolved homonym remains separate."
+    },
+    {
+      "id": "ibnsad-yazid-qaqaa-from-abu-hurayra",
+      "subjectId": "abu-hurayra",
+      "objectId": "yazid-ibn-al-qaqaa",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 344,
+        "section": "Third class of the Medinan Successors, entries 1051–1064",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+      },
+      "arabicText": "وروى عن أبي هريرة وابن عمر وغيرهما",
+      "translation": "Yazīd ibn al-Qaʿqāʿ narrated from Abū Hurayra.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator relationship in Ibn Saʿd's third-class section. Any unresolved homonym remains separate."
+    },
+    {
+      "id": "ibnsad-yazid-qaqaa-from-ibn-umar",
+      "subjectId": "abdullah-ibn-umar",
+      "objectId": "yazid-ibn-al-qaqaa",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 344,
+        "section": "Third class of the Medinan Successors, entries 1051–1064",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+      },
+      "arabicText": "وروى عن أبي هريرة وابن عمر وغيرهما",
+      "translation": "Yazīd ibn al-Qaʿqāʿ narrated from ʿAbd Allāh ibn ʿUmar.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator relationship in Ibn Saʿd's third-class section. Any unresolved homonym remains separate."
+    },
+    {
+      "id": "ibnsad-zuhri-from-ibrahim-hunayn",
+      "subjectId": "ibrahim-ibn-abdullah-ibn-hunayn",
+      "objectId": "al-zuhri",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 344,
+        "section": "Third class of the Medinan Successors, entries 1051–1064",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+      },
+      "arabicText": "روى عنه الزهري",
+      "translation": "Al-Zuhrī narrated from Ibrāhīm ibn ʿAbd Allāh ibn Ḥunayn.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator relationship in Ibn Saʿd's third-class section. Any unresolved homonym remains separate."
+    },
+    {
+      "id": "ibnsad-muslim-from-umm-salama",
+      "subjectId": "umm-salama",
+      "objectId": "muslim-ibn-abi-hurra",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 344,
+        "section": "Third class of the Medinan Successors, entries 1051–1064",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+      },
+      "arabicText": "وقد روى عن أم سلمة زوج النبي سماعا",
+      "translation": "Muslim ibn Abī Ḥurra heard from Umm Salama.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator relationship in Ibn Saʿd's third-class section. Any unresolved homonym remains separate."
+    },
+    {
+      "id": "ibnsad-rabia-from-muslim",
+      "subjectId": "muslim-ibn-abi-hurra",
+      "objectId": "rabia-ibn-abi-abd-al-rahman",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 344,
+        "section": "Third class of the Medinan Successors, entries 1051–1064",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+      },
+      "arabicText": "وروى عنه ربيعة بن أبي عبد الرحمن",
+      "translation": "Rabīʿa ibn Abī ʿAbd al-Raḥmān narrated from Muslim ibn Abī Ḥurra.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator relationship in Ibn Saʿd's third-class section. Any unresolved homonym remains separate."
+    },
+    {
+      "id": "ibnsad-abu-hurayra-from-musa-yasar",
+      "subjectId": "abu-hurayra",
+      "objectId": "musa-ibn-yasar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 344,
+        "section": "Third class of the Medinan Successors, entries 1051–1064",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+      },
+      "arabicText": "وقد روى عن أبي هريرة",
+      "translation": "Mūsā ibn Yasār narrated from Abū Hurayra.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator relationship in Ibn Saʿd's third-class section. Any unresolved homonym remains separate."
+    },
+    {
+      "id": "ibnsad-musa-yasar-from-ishaq",
+      "subjectId": "musa-ibn-yasar",
+      "objectId": "muhammad-ibn-ishaq",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 344,
+        "section": "Third class of the Medinan Successors, entries 1051–1064",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+      },
+      "arabicText": "وقد روى عنه أيضا",
+      "translation": "Muḥammad ibn Isḥāq also narrated from Mūsā ibn Yasār.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator relationship in Ibn Saʿd's third-class section. Any unresolved homonym remains separate."
+    },
+    {
+      "id": "ibnsad-abdurrahman-yasar-from-ishaq",
+      "subjectId": "abdurrahman-ibn-yasar",
+      "objectId": "muhammad-ibn-ishaq",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 344,
+        "section": "Third class of the Medinan Successors, entries 1051–1064",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+      },
+      "arabicText": "وقد روى عنه أيضا",
+      "translation": "Muḥammad ibn Isḥāq also narrated from ʿAbd al-Raḥmān ibn Yasār.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator relationship in Ibn Saʿd's third-class section. Any unresolved homonym remains separate."
+    },
+    {
+      "id": "ibnsad-abu-hurayra-from-walid-rabah",
+      "subjectId": "abu-hurayra",
+      "objectId": "walid-ibn-rabah",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 344,
+        "section": "Third class of the Medinan Successors, entries 1051–1064",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+      },
+      "arabicText": "روى عن أبي هريرة وروى عنه كثير بن زيد وغيره",
+      "translation": "al-Walīd ibn Rabāḥ narrated from Abū Hurayra.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator relationship in Ibn Saʿd's third-class section. Any unresolved homonym remains separate."
+    },
+    {
+      "id": "ibnsad-kathir-from-walid-rabah",
+      "subjectId": "walid-ibn-rabah",
+      "objectId": "kathir-ibn-zayd",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 344,
+        "section": "Third class of the Medinan Successors, entries 1051–1064",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+      },
+      "arabicText": "روى عن أبي هريرة وروى عنه كثير بن زيد وغيره",
+      "translation": "Kathīr ibn Zayd narrated from al-Walīd ibn Rabāḥ.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator relationship in Ibn Saʿd's third-class section. Any unresolved homonym remains separate."
+    },
+    {
+      "id": "ibnsad-jabir-from-abdullah-nastas",
+      "subjectId": "jabir-ibn-abdullah",
+      "objectId": "abdullah-ibn-nastas",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 344,
+        "section": "Third class of the Medinan Successors, entries 1051–1064",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+      },
+      "arabicText": "روى عن جابر بن عبد الله وروى عنه هاشم بن هاشم بن عتبة بن أبي وقاص",
+      "translation": "ʿAbd Allāh ibn Nastās narrated from Jābir ibn ʿAbd Allāh.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator relationship in Ibn Saʿd's third-class section. Any unresolved homonym remains separate."
+    },
+    {
+      "id": "ibnsad-hashim-from-abdullah-nastas",
+      "subjectId": "abdullah-ibn-nastas",
+      "objectId": "hashim-ibn-hashim-ibn-utba",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 344,
+        "section": "Third class of the Medinan Successors, entries 1051–1064",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27251"
+      },
+      "arabicText": "روى عن جابر بن عبد الله وروى عنه هاشم بن هاشم بن عتبة بن أبي وقاص",
+      "translation": "Hāshim ibn Hāshim narrated from ʿAbd Allāh ibn Nastās.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator relationship in Ibn Saʿd's third-class section. Any unresolved homonym remains separate."
     }
   ]
 }
