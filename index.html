@@ -39,7 +39,6 @@ header h1{font-size:1.55rem;line-height:1.15}.build-tag{font:11px/1.2 "Alegreya 
 header>p{font-size:12px;margin:2px 0 5px}
 .toolbar{margin:5px 0 0;display:flex;align-items:center;gap:10px}
 .toolbar #q{min-width:210px}
-.zoom-tools{display:flex;align-items:center;gap:6px;margin-left:auto}
 #layout{height:calc(100dvh - 112px);min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,390px);gap:0}
 #sc{height:100%;max-height:none;min-width:0;overflow:auto;border:0;border-right:1px solid var(--line);background:var(--card);overscroll-behavior:contain;cursor:grab}
 #sc:active,#sc.dragging{cursor:grabbing}
@@ -418,7 +417,7 @@ function draw(move=true){timeline();network();if(move){const s=$('sc'),p=by[cur]
 function pick(id){if(id===cur){bio=!bio;network();return}trail.push(cur);cur=id;bio=false;draw()}
 $('books').innerHTML='<h2>Books and commentaries</h2>'+B.map(([w,a,[c,ca]])=>`<div class="row"><button data-p="${a}">${w}</button><span>explained by</span><button data-p="${ca}">${c}, ${by[ca].n}</button></div>`).join('');
 $('names').innerHTML=P.map(p=>`<option value="${p.n}">${p.ar}</option>`).join('');
-const normalizeSearch=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,'').replace(/[^a-z0-9\u0600-\u06ff]+/g,' ').trim().replace(/\\s+/g,' ');
+const normalizeSearch=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,'').replace(/[^a-z0-9\u0600-\u06ff]+/g,' ').trim().replace(/\s+/g,' ');
 const searchAliases={'muhammed ibn abdul wahhab':'ibnabdwahhab','muhammad ibn abdul wahhab':'ibnabdwahhab','muhammad ibn abd al wahhab':'ibnabdwahhab','ibn abdul wahhab':'ibnabdwahhab','ibn abd al wahhab':'ibnabdwahhab','abdul wahhab':'ibnabdwahhab'};
 function searchScholar(raw){const v=normalizeSearch(raw);if(!v)return;const alias=searchAliases[v],f=(alias&&by[alias])||P.find(p=>normalizeSearch(p.n)===v||normalizeSearch(p.ar)===v)||P.find(p=>normalizeSearch(p.n).includes(v)||normalizeSearch(p.ar).includes(v));if(f){if(f.id!==cur)pick(f.id);else draw(true);$('q').value='';return true}return false}
 $('q').addEventListener('change',e=>searchScholar(e.target.value));
@@ -437,7 +436,7 @@ document.addEventListener('keydown',e=>{const g=e.target.closest('g[data-p]');if
 const sc=$('sc');
 let drag=null, dragged=false, suppressClick=false;
 sc.addEventListener('pointerdown',e=>{
-  if(e.button!==0)return;
+  if(e.button!==0||e.target.closest('.timeline-zoom'))return;
   drag={x:e.clientX,y:e.clientY,left:sc.scrollLeft,top:sc.scrollTop,pointerId:e.pointerId};
   dragged=false;
   sc.classList.add('dragging');
