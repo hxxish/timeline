@@ -2693,6 +2693,39 @@
           "notes": "Named in a teacher/source list. Individual identity and generation classification should be checked in the cited biographical sources."
         }
       ]
+    },
+    {
+      "id": "hassan-ibn-thabit",
+      "names": [
+        {
+          "value": "حسان بن ثابت",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-abi-hatim-jarh"
+        },
+        {
+          "value": "Ḥassān ibn Thābit",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-abi-hatim-jarh"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 4,
+            "page": 151,
+            "section": "Entry 643: Sulaymān ibn Yasār",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/2170?w=1600"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named as a source in Ibn Abī Ḥātim's entry for Sulaymān ibn Yasār."
+        }
+      ]
     }
   ],
   "claims": [
@@ -3952,7 +3985,22 @@
       "wordingType": "direct",
       "status": "transcribed",
       "confidence": "high",
-      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works.",
+      "corroborations": [
+        {
+          "sourceId": "bukhari-tarikh-kabir",
+          "locator": {
+            "volume": 6,
+            "page": 461,
+            "section": "Entry 2992: ʿAṭāʾ ibn Yasār",
+            "digitalUrl": "https://babelmadina.com/livre/s_tarikhkabir/1143"
+          },
+          "arabicText": "سمع أبا سعيد وأبا هريرة ويقال ابن مسعود وابن عمر",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "Al-Bukhārī records Ibn Masʿūd as a reported source with the qualification ويقال (it is also said). Preserve this qualification."
+        }
+      ]
     },
     {
       "id": "ibnsad-ata-from-khawwat-ibn-jubayr",
@@ -4085,7 +4133,22 @@
       "wordingType": "direct",
       "status": "transcribed",
       "confidence": "high",
-      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works.",
+      "corroborations": [
+        {
+          "sourceId": "bukhari-tarikh-kabir",
+          "locator": {
+            "volume": 6,
+            "page": 461,
+            "section": "Entry 2992: ʿAṭāʾ ibn Yasār",
+            "digitalUrl": "https://babelmadina.com/livre/s_tarikhkabir/1143"
+          },
+          "arabicText": "سمع أبا سعيد وأبا هريرة ويقال ابن مسعود وابن عمر",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "Al-Bukhārī independently lists Abū Hurayra among ʿAṭāʾ's sources."
+        }
+      ]
     },
     {
       "id": "ibnsad-ata-from-abu-said-al-khudri",
@@ -4104,7 +4167,22 @@
       "wordingType": "direct",
       "status": "transcribed",
       "confidence": "high",
-      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works.",
+      "corroborations": [
+        {
+          "sourceId": "bukhari-tarikh-kabir",
+          "locator": {
+            "volume": 6,
+            "page": 461,
+            "section": "Entry 2992: ʿAṭāʾ ibn Yasār",
+            "digitalUrl": "https://babelmadina.com/livre/s_tarikhkabir/1143"
+          },
+          "arabicText": "سمع أبا سعيد وأبا هريرة ويقال ابن مسعود وابن عمر",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "Al-Bukhārī independently lists Abū Saʿīd among ʿAṭāʾ's sources."
+        }
+      ]
     },
     {
       "id": "ibnsad-ata-from-abdullah-ibn-umar",
@@ -4123,7 +4201,22 @@
       "wordingType": "direct",
       "status": "transcribed",
       "confidence": "high",
-      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works.",
+      "corroborations": [
+        {
+          "sourceId": "bukhari-tarikh-kabir",
+          "locator": {
+            "volume": 6,
+            "page": 461,
+            "section": "Entry 2992: ʿAṭāʾ ibn Yasār",
+            "digitalUrl": "https://babelmadina.com/livre/s_tarikhkabir/1143"
+          },
+          "arabicText": "سمع أبا سعيد وأبا هريرة ويقال ابن مسعود وابن عمر",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "Al-Bukhārī independently lists Ibn ʿUmar among ʿAṭāʾ's sources."
+        }
+      ]
     },
     {
       "id": "ibnsad-ata-from-aisha-bint-abi-bakr",
@@ -4294,7 +4387,22 @@
       "wordingType": "direct",
       "status": "transcribed",
       "confidence": "high",
-      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works.",
+      "corroborations": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 4,
+            "page": 151,
+            "section": "Entry 643: Sulaymān ibn Yasār",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/2170?w=1600"
+          },
+          "arabicText": "روى عن حسان بن ثابت وابن عباس وأبي هريرة وابن عمر وأم سلمة",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "Ibn Abī Ḥātim independently lists Abū Hurayra among Sulaymān's sources."
+        }
+      ]
     },
     {
       "id": "ibnsad-sulayman-from-abdullah-ibn-umar",
@@ -4389,7 +4497,22 @@
       "wordingType": "direct",
       "status": "transcribed",
       "confidence": "high",
-      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+      "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works.",
+      "corroborations": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 4,
+            "page": 151,
+            "section": "Entry 643: Sulaymān ibn Yasār",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/2170?w=1600"
+          },
+          "arabicText": "روى عن حسان بن ثابت وابن عباس وأبي هريرة وابن عمر وأم سلمة",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "Ibn Abī Ḥātim independently lists Umm Salama among Sulaymān's sources."
+        }
+      ]
     },
     {
       "id": "ibnsad-sulayman-from-maymuna-bint-al-harith",
@@ -4428,6 +4551,25 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "Explicit hearing/narration list in Ibn Saʿd. The complete Arabic list is preserved to make the segmentation auditable; each item is represented as a separate edge. Cross-check each identity and link in early rijāl works."
+    },
+    {
+      "id": "ibnabi-hatim-sulayman-from-hassan-ibn-thabit",
+      "subjectId": "hassan-ibn-thabit",
+      "objectId": "sulayman-ibn-yasar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 4,
+        "page": 151,
+        "section": "Entry 643: Sulaymān ibn Yasār",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/2170?w=1600"
+      },
+      "arabicText": "روى عن حسان بن ثابت وابن عباس وأبي هريرة وابن عمر وأم سلمة",
+      "translation": "Ibn Abī Ḥātim lists Ḥassān ibn Thābit among Sulaymān ibn Yasār's sources.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct source list in Ibn Abī Ḥātim; Ibn Saʿd's list does not include Ḥassān, so this is an additional source relationship rather than a corroboration of the earlier list."
     }
   ]
 }
