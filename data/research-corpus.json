@@ -12377,6 +12377,335 @@
           "notes": "Individual entry in Ibn Saʿd's fifth-class Medinan section."
         }
       ]
+    },
+    {
+      "id": "aflah-ibn-said-al-qubai",
+      "names": [
+        {
+          "value": "أفلح بن سعيد القبائي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Aflah ibn Saʿīd al-Qubāʾī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fifth/sixth class of the Medinan Successors, aflah-ibn-said-al-qubai",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27260"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd; preserve the source's class placement and biographical qualification."
+        }
+      ]
+    },
+    {
+      "id": "aflah-ibn-hamid-ibn-nafi",
+      "names": [
+        {
+          "value": "أفلح بن حميد بن نافع",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Aflah ibn Ḥamīd ibn Nāfiʿ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fifth/sixth class of the Medinan Successors, aflah-ibn-hamid-ibn-nafi",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27260"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd; preserve the source's class placement and biographical qualification."
+        }
+      ],
+      "death": [
+        {
+          "value": 158,
+          "calendar": "AH",
+          "precision": "reported",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "notes": "Ibn Saʿd says he heard from al-Qāsim ibn Muḥammad and his father, and describes him as trustworthy and prolific in hadith."
+    },
+    {
+      "id": "hamid-ibn-nafi",
+      "names": [
+        {
+          "value": "حميد بن نافع",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ḥamīd ibn Nāfiʿ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fifth/sixth class of the Medinan Successors, hamid-ibn-nafi",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27260"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd; preserve the source's class placement and biographical qualification."
+        }
+      ]
+    },
+    {
+      "id": "ubaydullah-ibn-abdurrahman-ibn-abdullah-mawhab",
+      "names": [
+        {
+          "value": "عبيد الله بن عبد الرحمن بن عبد الله بن موهب",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUbayd Allāh ibn ʿAbd al-Raḥmān ibn ʿAbd Allāh ibn Mawhab",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fifth/sixth class of the Medinan Successors, ubaydullah-ibn-abdurrahman-ibn-abdullah-mawhab",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27260"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd; preserve the source's class placement and biographical qualification."
+        }
+      ]
+    },
+    {
+      "id": "uthman-ibn-abdullah-ibn-mawhab",
+      "names": [
+        {
+          "value": "عثمان بن عبد الله بن موهب الأعرج",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUthmān ibn ʿAbd Allāh ibn Mawhab al-Aʿraj",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fifth/sixth class of the Medinan Successors, uthman-ibn-abdullah-ibn-mawhab",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27260"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd; preserve the source's class placement and biographical qualification."
+        }
+      ]
+    },
+    {
+      "id": "yaqub-ibn-muhammad-ibn-tahla",
+      "names": [
+        {
+          "value": "يعقوب بن محمد بن طحلاء",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Yaʿqūb ibn Muḥammad ibn Ṭaḥlāʾ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fifth/sixth class of the Medinan Successors, yaqub-ibn-muhammad-ibn-tahla",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27260"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd; preserve the source's class placement and biographical qualification."
+        }
+      ]
+    },
+    {
+      "id": "thabit-ibn-qays-abu-ghusn",
+      "names": [
+        {
+          "value": "ثابت بن قيس أبو الغصن",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Thābit ibn Qays Abū al-Ghuṣn",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fifth/sixth class of the Medinan Successors, thabit-ibn-qays-abu-ghusn",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27260"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd; preserve the source's class placement and biographical qualification."
+        }
+      ]
+    },
+    {
+      "id": "muhammad-ibn-abdullah-ibn-kathir-salt",
+      "names": [
+        {
+          "value": "محمد بن عبد الله بن كثير بن الصلت الكندي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn ʿAbd Allāh ibn Kathīr ibn al-Ṣalt al-Kindī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fifth/sixth class of the Medinan Successors, muhammad-ibn-abdullah-ibn-kathir-salt",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27260"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd; preserve the source's class placement and biographical qualification."
+        }
+      ]
+    },
+    {
+      "id": "makhrama-ibn-bukayr-ibn-abdullah-ashajj",
+      "names": [
+        {
+          "value": "مخرمة بن بكير بن عبد الله بن الأشج",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Makhrama ibn Bukayr ibn ʿAbd Allāh ibn al-Ashajj",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fifth/sixth class of the Medinan Successors, makhrama-ibn-bukayr-ibn-abdullah-ashajj",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27260"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd; preserve the source's class placement and biographical qualification."
+        }
+      ]
+    },
+    {
+      "id": "bukayr-ibn-abdullah-al-ashajj",
+      "names": [
+        {
+          "value": "بكير بن عبد الله بن الأشج",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Bukayr ibn ʿAbd Allāh al-Ashajj",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fifth/sixth class of the Medinan Successors, bukayr-ibn-abdullah-al-ashajj",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27260"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd; preserve the source's class placement and biographical qualification."
+        }
+      ]
     }
   ],
   "claims": [
@@ -19365,6 +19694,42 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "The source reports a greeting/encounter, not a teacher-student relationship."
+    },
+    {
+      "id": "ibnsad-aflah-hamid-from-qasim",
+      "subjectId": "al-qasim-ibn-muhammad",
+      "objectId": "aflah-ibn-hamid-ibn-nafi",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Entry 1360: Aflah ibn Ḥamīd ibn Nāfiʿ",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27260"
+      },
+      "arabicText": "سمع من القاسم بن محمد ومن أبيه",
+      "translation": "Aflah ibn Ḥamīd heard from al-Qāsim ibn Muḥammad.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit hearing statement in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-aflah-hamid-from-father",
+      "subjectId": "hamid-ibn-nafi",
+      "objectId": "aflah-ibn-hamid-ibn-nafi",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Entry 1360: Aflah ibn Ḥamīd ibn Nāfiʿ",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27260"
+      },
+      "arabicText": "سمع من القاسم بن محمد ومن أبيه",
+      "translation": "Aflah ibn Ḥamīd heard from his father, Ḥamīd ibn Nāfiʿ.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit hearing statement in Ibn Saʿd."
     }
   ]
 }
