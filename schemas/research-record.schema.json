@@ -331,7 +331,8 @@
             "read_to",
             "inferred",
             "disputed",
-            "rejected"
+            "rejected",
+            "written_collection"
           ]
         },
         "sourceId": {
