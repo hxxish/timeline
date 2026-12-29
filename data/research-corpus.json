@@ -4090,6 +4090,435 @@
           "notes": "Individual entry in Ibn Saʿd's third-class section. Cross-check identity, scholarly activity and generation with parallel rijāl sources."
         }
       ]
+    },
+    {
+      "id": "abdullah-ibn-ali-ibn-al-husayn",
+      "names": [
+        {
+          "value": "عبد الله بن علي بن الحسين",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn ʿAlī ibn al-Ḥusayn",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 249,
+            "section": "Third class of the Medinan Successors, entry abdullah-ibn-ali-ibn-al-husayn",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/1557"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class section; verify identity and scholarly activity in parallel biographical sources."
+        }
+      ]
+    },
+    {
+      "id": "umar-ibn-ali-ibn-al-husayn",
+      "names": [
+        {
+          "value": "عمر بن علي بن الحسين",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUmar ibn ʿAlī ibn al-Ḥusayn",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 249,
+            "section": "Third class of the Medinan Successors, entry umar-ibn-ali-ibn-al-husayn",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/1557"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class section; verify identity and scholarly activity in parallel biographical sources."
+        }
+      ]
+    },
+    {
+      "id": "zayd-ibn-ali-ibn-al-husayn",
+      "names": [
+        {
+          "value": "زيد بن علي بن الحسين",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Zayd ibn ʿAlī ibn al-Ḥusayn",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 250,
+            "section": "Third class of the Medinan Successors, entry zayd-ibn-ali-ibn-al-husayn",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/1557"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class section; verify identity and scholarly activity in parallel biographical sources."
+        }
+      ]
+    },
+    {
+      "id": "husayn-al-asghar-ibn-ali-ibn-al-husayn",
+      "names": [
+        {
+          "value": "حسين الأصغر بن علي بن الحسين",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ḥusayn al-Aṣghar ibn ʿAlī ibn al-Ḥusayn",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 251,
+            "section": "Third class of the Medinan Successors, entry husayn-al-asghar-ibn-ali-ibn-al-husayn",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/1557"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class section; verify identity and scholarly activity in parallel biographical sources."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-muhammad-ibn-al-hanafiyya",
+      "names": [
+        {
+          "value": "عبد الله بن محمد بن الحنفية",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Muḥammad ibn al-Ḥanafiyya",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 251,
+            "section": "Third class of the Medinan Successors, entry abdullah-ibn-muhammad-ibn-al-hanafiyya",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/1557"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class section; verify identity and scholarly activity in parallel biographical sources."
+        }
+      ]
+    },
+    {
+      "id": "muhammad-ibn-umar-ibn-ali",
+      "names": [
+        {
+          "value": "محمد بن عمر بن علي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn ʿUmar ibn ʿAlī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 253,
+            "section": "Third class of the Medinan Successors, entry muhammad-ibn-umar-ibn-ali",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/1557"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class section; verify identity and scholarly activity in parallel biographical sources."
+        }
+      ]
+    },
+    {
+      "id": "muawiya-ibn-abdullah-ibn-jafar",
+      "names": [
+        {
+          "value": "معاوية بن عبد الله بن جعفر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muʿāwiya ibn ʿAbd Allāh ibn Jaʿfar",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 253,
+            "section": "Third class of the Medinan Successors, entry muawiya-ibn-abdullah-ibn-jafar",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/1557"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class section; verify identity and scholarly activity in parallel biographical sources."
+        }
+      ]
+    },
+    {
+      "id": "ismail-ibn-abdullah-ibn-jafar",
+      "names": [
+        {
+          "value": "إسماعيل بن عبد الله بن جعفر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ismāʿīl ibn ʿAbd Allāh ibn Jaʿfar",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 253,
+            "section": "Third class of the Medinan Successors, entry ismail-ibn-abdullah-ibn-jafar",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/1557"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class section; verify identity and scholarly activity in parallel biographical sources."
+        }
+      ]
+    },
+    {
+      "id": "yazid-ibn-abdullah-ibn-al-had",
+      "names": [
+        {
+          "value": "يزيد بن عبد الله بن الهاد",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Yazīd ibn ʿAbd Allāh ibn al-Hād",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 253,
+            "section": "Third class of the Medinan Successors, entry yazid-ibn-abdullah-ibn-al-had",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/1557"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class section; verify identity and scholarly activity in parallel biographical sources."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-musab-ibn-thabit",
+      "names": [
+        {
+          "value": "عبد الله بن مصعب بن ثابت",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Muṣʿab ibn Thābit",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 253,
+            "section": "Third class of the Medinan Successors, entry abdullah-ibn-musab-ibn-thabit",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/1557"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class section; verify identity and scholarly activity in parallel biographical sources."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-jafar-ibn-abi-talib",
+      "names": [
+        {
+          "value": "عبد الله بن جعفر بن أبي طالب",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Jaʿfar ibn Abī Ṭālib",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 253,
+            "section": "Third class of the Medinan Successors, entry abdullah-ibn-jafar-ibn-abi-talib",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/1557"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class section; verify identity and scholarly activity in parallel biographical sources."
+        }
+      ]
+    },
+    {
+      "id": "umar-ibn-abd-al-aziz",
+      "names": [
+        {
+          "value": "عمر بن عبد العزيز",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUmar ibn ʿAbd al-ʿAzīz",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 253,
+            "section": "Third class of the Medinan Successors, entry umar-ibn-abd-al-aziz",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/1557"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class section; verify identity and scholarly activity in parallel biographical sources."
+        }
+      ]
+    },
+    {
+      "id": "ali-ibn-ali-ibn-al-husayn",
+      "names": [
+        {
+          "value": "علي بن علي بن الحسين",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAlī ibn ʿAlī ibn al-Ḥusayn",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 250,
+            "section": "Third class of the Medinan Successors, entry ali-ibn-ali-ibn-al-husayn",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/1557"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class section; verify identity and scholarly activity in parallel biographical sources."
+        }
+      ]
     }
   ],
   "claims": [
@@ -6754,6 +7183,120 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "Explicit narrator direction in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-zayd-ali-from-father",
+      "subjectId": "ali-ibn-al-husayn",
+      "objectId": "zayd-ibn-ali-ibn-al-husayn",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 250,
+        "section": "Third class of the Medinan Successors",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/1557"
+      },
+      "arabicText": "وسمع زيد بن علي من أبيه",
+      "translation": "Zayd ibn ʿAlī heard from his father, ʿAlī ibn al-Ḥusayn.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd's third-class section."
+    },
+    {
+      "id": "ibnsad-umar-ali-from-zayd",
+      "subjectId": "zayd-ibn-ali-ibn-al-husayn",
+      "objectId": "umar-ibn-ali-ibn-al-husayn",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 250,
+        "section": "Third class of the Medinan Successors",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/1557"
+      },
+      "arabicText": "وقد روى عنه عمر بن علي وعلي بن علي",
+      "translation": "ʿUmar ibn ʿAlī narrated from Zayd ibn ʿAlī.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd's third-class section."
+    },
+    {
+      "id": "ibnsad-ali-ali-from-zayd",
+      "subjectId": "zayd-ibn-ali-ibn-al-husayn",
+      "objectId": "ali-ibn-ali-ibn-al-husayn",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 250,
+        "section": "Third class of the Medinan Successors",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/1557"
+      },
+      "arabicText": "وقد روى عنه عمر بن علي وعلي بن علي",
+      "translation": "ʿAlī ibn ʿAlī narrated from Zayd ibn ʿAlī.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd's third-class section."
+    },
+    {
+      "id": "ibnsad-yazid-from-muawiya-jafar",
+      "subjectId": "muawiya-ibn-abdullah-ibn-jafar",
+      "objectId": "yazid-ibn-abdullah-ibn-al-had",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 253,
+        "section": "Third class of the Medinan Successors",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/1557"
+      },
+      "arabicText": "وقد روى يزيد بن عبد الله بن الهاد عن معاوية بن عبد الله بن جعفر",
+      "translation": "Yazīd ibn ʿAbd Allāh ibn al-Hād narrated from Muʿāwiya ibn ʿAbd Allāh ibn Jaʿfar.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd's third-class section."
+    },
+    {
+      "id": "ibnsad-ismail-from-abdullah-jafar",
+      "subjectId": "abdullah-ibn-jafar-ibn-abi-talib",
+      "objectId": "ismail-ibn-abdullah-ibn-jafar",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 253,
+        "section": "Third class of the Medinan Successors",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/1557"
+      },
+      "arabicText": "وقد روى إسماعيل عن أبيه وروى عنه عبد الله بن مصعب بن ثابت",
+      "translation": "Ismāʿīl ibn ʿAbd Allāh narrated from his father, ʿAbd Allāh ibn Jaʿfar.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd's third-class section."
+    },
+    {
+      "id": "ibnsad-abdullah-musab-from-ismail",
+      "subjectId": "ismail-ibn-abdullah-ibn-jafar",
+      "objectId": "abdullah-ibn-musab-ibn-thabit",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 253,
+        "section": "Third class of the Medinan Successors",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/1557"
+      },
+      "arabicText": "وقد روى إسماعيل عن أبيه وروى عنه عبد الله بن مصعب بن ثابت",
+      "translation": "ʿAbd Allāh ibn Muṣʿab ibn Thābit narrated from Ismāʿīl ibn ʿAbd Allāh.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd's third-class section."
     }
   ]
 }
