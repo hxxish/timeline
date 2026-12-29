@@ -4418,6 +4418,18 @@
           "status": "source_located",
           "wordingType": "not_transcribed",
           "notes": "Additional biographical evidence in Ibn Saʿd's fourth-class section."
+        },
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Entry 1157: Yazīd ibn ʿAbd Allāh ibn Usāma ibn al-Hād",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27254"
+          },
+          "status": "transcribed",
+          "wordingType": "direct",
+          "arabicText": "وكان ثقة كثير الحديث",
+          "notes": "Ibn Saʿd describes him as trustworthy and prolific in hadith."
         }
       ]
     },
@@ -10733,7 +10745,8 @@
           "wordingType": "not_transcribed",
           "notes": "Individual entry in Ibn Saʿd's fourth-class Medinan section; verify against parallel rijāl sources."
         }
-      ]
+      ],
+      "notes": "Ibn Saʿd describes him as trustworthy, with many hadith and knowledge of sīra; he sat in a shared scholarly gathering with nine other Medinan scholars."
     },
     {
       "id": "uthman-ibn-muhammad-ibn-al-akhnas",
@@ -17766,6 +17779,366 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Preserve the relation type as stated; do not infer more than the passage establishes."
+    },
+    {
+      "id": "ibnsad-yazid-khasifa-from-saib",
+      "subjectId": "al-saib-ibn-yazid",
+      "objectId": "yazid-ibn-khasifa",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1145–1178",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27254"
+      },
+      "arabicText": "وهو ابن أخي السائب بن يزيد وروى عن السائب بن يزيد وغيره",
+      "translation": "Yazīd ibn Khuṣayfa narrated from his uncle al-Sāʾib ibn Yazīd.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing relationship in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-malik-from-muhammad-amr-halhala",
+      "subjectId": "muhammad-ibn-amr-ibn-hahlaha",
+      "objectId": "malik-ibn-anas",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1145–1178",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27254"
+      },
+      "arabicText": "وقد روى عنه مالك بن أنس وسليمان بن بلال وعبد العزيز بن محمد الدراوردي",
+      "translation": "Mālik ibn Anas narrated from Muḥammad ibn ʿAmr ibn Ḥalḥala.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing relationship in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-sulayman-from-muhammad-amr-halhala",
+      "subjectId": "muhammad-ibn-amr-ibn-hahlaha",
+      "objectId": "sulayman-ibn-bilal",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1145–1178",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27254"
+      },
+      "arabicText": "وقد روى عنه مالك بن أنس وسليمان بن بلال وعبد العزيز بن محمد الدراوردي",
+      "translation": "Sulaymān ibn Bilāl narrated from Muḥammad ibn ʿAmr ibn Ḥalḥala.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing relationship in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-darawardi-from-muhammad-amr-halhala",
+      "subjectId": "muhammad-ibn-amr-ibn-hahlaha",
+      "objectId": "abd-al-aziz-ibn-muhammad-al-darawardi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1145–1178",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27254"
+      },
+      "arabicText": "وقد روى عنه مالك بن أنس وسليمان بن بلال وعبد العزيز بن محمد الدراوردي",
+      "translation": "ʿAbd al-ʿAzīz ibn Muḥammad al-Darāwardī narrated from Muḥammad ibn ʿAmr ibn Ḥalḥala.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing relationship in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-anas-from-said-abdurrahman",
+      "subjectId": "anas-ibn-malik",
+      "objectId": "said-ibn-abdurrahman-ibn-yazid-ruqaysh",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1145–1178",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27254"
+      },
+      "arabicText": "وسمع سعيد بن عبد الرحمن من أنس بن مالك",
+      "translation": "Saʿīd ibn ʿAbd al-Raḥmān heard from Anas ibn Mālik.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing relationship in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-malik-from-said-abdurrahman",
+      "subjectId": "said-ibn-abdurrahman-ibn-yazid-ruqaysh",
+      "objectId": "malik-ibn-anas",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1145–1178",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27254"
+      },
+      "arabicText": "وسمع سعيد بن عبد الرحمن من أنس بن مالك وروى عنه مالك بن أنس",
+      "translation": "Mālik ibn Anas narrated from Saʿīd ibn ʿAbd al-Raḥmān.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing relationship in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-zuhri-from-abdullah-abi-bakr-hazm",
+      "subjectId": "abdullah-ibn-abi-bakr-ibn-amr-hazm",
+      "objectId": "al-zuhri",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1145–1178",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27254"
+      },
+      "arabicText": "وقد روى الزهري عن عبد الله بن أبي بكر وكانت لآل حزم حلقة في المسجد",
+      "translation": "Al-Zuhrī narrated from ʿAbd Allāh ibn Abī Bakr ibn Ḥazm.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing relationship in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-anas-from-abu-tawala",
+      "subjectId": "anas-ibn-malik",
+      "objectId": "abu-tawala",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1145–1178",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27254"
+      },
+      "arabicText": "وروى أبو طوالة عن أنس بن مالك",
+      "translation": "Abū Ṭawāla narrated from Anas ibn Mālik.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing relationship in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-ubaydullah-from-khubayb",
+      "subjectId": "khubayb-ibn-abdurrahman-ibn-abdullah-yasaf",
+      "objectId": "ubaydullah-ibn-umar-al-umari",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1145–1178",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27254"
+      },
+      "arabicText": "وقد روى عن خبيب بن عبد الرحمن عبيد الله بن عمر ومالك بن أنس وشعبة",
+      "translation": "ʿUbayd Allāh ibn ʿUmar narrated from Khubayb ibn ʿAbd al-Raḥmān.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing relationship in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-malik-from-khubayb",
+      "subjectId": "khubayb-ibn-abdurrahman-ibn-abdullah-yasaf",
+      "objectId": "malik-ibn-anas",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1145–1178",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27254"
+      },
+      "arabicText": "وقد روى عن خبيب بن عبد الرحمن عبيد الله بن عمر ومالك بن أنس وشعبة",
+      "translation": "Mālik ibn Anas narrated from Khubayb ibn ʿAbd al-Raḥmān.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing relationship in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-shuba-from-khubayb",
+      "subjectId": "khubayb-ibn-abdurrahman-ibn-abdullah-yasaf",
+      "objectId": "shuba-ibn-al-hajjaj",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1145–1178",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27254"
+      },
+      "arabicText": "وقد روى عن خبيب بن عبد الرحمن عبيد الله بن عمر ومالك بن أنس وشعبة",
+      "translation": "Shuʿba ibn al-Ḥajjāj narrated from Khubayb ibn ʿAbd al-Raḥmān.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing relationship in Ibn Saʿd."
+    },
+    {
+      "id": "ibnsad-yaqub-met-uthman-ibn-muhammad-ibn-al-akhnas",
+      "subjectId": "yaqub-ibn-utba",
+      "objectId": "uthman-ibn-muhammad-ibn-al-akhnas",
+      "relationType": "met",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1145–1178",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27254"
+      },
+      "arabicText": "كانوا عشرة يجلسون مجلسا واحدا يعرفون به منهم يعقوب بن عتبة ... وعثمان بن محمد بن الأخنس وعبد الله وعبد الرحمن والحارث بنو عكرمة ... وسعد بن إبراهيم والصلت بن زبيد وصالح بن كيسان وعبد الله بن يزيد بن هرمز وعبد الله بن يزيد الهذلي",
+      "translation": "Yaʿqūb ibn ʿUtba shared a scholarly gathering with undefined.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Ibn Saʿd describes a shared scholarly sitting; this is association, not a teacher-student edge."
+    },
+    {
+      "id": "ibnsad-yaqub-met-abdullah-ibn-ikrima",
+      "subjectId": "yaqub-ibn-utba",
+      "objectId": "abdullah-ibn-ikrima",
+      "relationType": "met",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1145–1178",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27254"
+      },
+      "arabicText": "كانوا عشرة يجلسون مجلسا واحدا يعرفون به منهم يعقوب بن عتبة ... وعثمان بن محمد بن الأخنس وعبد الله وعبد الرحمن والحارث بنو عكرمة ... وسعد بن إبراهيم والصلت بن زبيد وصالح بن كيسان وعبد الله بن يزيد بن هرمز وعبد الله بن يزيد الهذلي",
+      "translation": "Yaʿqūb ibn ʿUtba shared a scholarly gathering with undefined.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Ibn Saʿd describes a shared scholarly sitting; this is association, not a teacher-student edge."
+    },
+    {
+      "id": "ibnsad-yaqub-met-abdurrahman-ibn-ikrima",
+      "subjectId": "yaqub-ibn-utba",
+      "objectId": "abdurrahman-ibn-ikrima",
+      "relationType": "met",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1145–1178",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27254"
+      },
+      "arabicText": "كانوا عشرة يجلسون مجلسا واحدا يعرفون به منهم يعقوب بن عتبة ... وعثمان بن محمد بن الأخنس وعبد الله وعبد الرحمن والحارث بنو عكرمة ... وسعد بن إبراهيم والصلت بن زبيد وصالح بن كيسان وعبد الله بن يزيد بن هرمز وعبد الله بن يزيد الهذلي",
+      "translation": "Yaʿqūb ibn ʿUtba shared a scholarly gathering with undefined.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Ibn Saʿd describes a shared scholarly sitting; this is association, not a teacher-student edge."
+    },
+    {
+      "id": "ibnsad-yaqub-met-harith-ibn-ikrima",
+      "subjectId": "yaqub-ibn-utba",
+      "objectId": "harith-ibn-ikrima",
+      "relationType": "met",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1145–1178",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27254"
+      },
+      "arabicText": "كانوا عشرة يجلسون مجلسا واحدا يعرفون به منهم يعقوب بن عتبة ... وعثمان بن محمد بن الأخنس وعبد الله وعبد الرحمن والحارث بنو عكرمة ... وسعد بن إبراهيم والصلت بن زبيد وصالح بن كيسان وعبد الله بن يزيد بن هرمز وعبد الله بن يزيد الهذلي",
+      "translation": "Yaʿqūb ibn ʿUtba shared a scholarly gathering with undefined.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Ibn Saʿd describes a shared scholarly sitting; this is association, not a teacher-student edge."
+    },
+    {
+      "id": "ibnsad-yaqub-met-sad-ibn-ibrahim",
+      "subjectId": "yaqub-ibn-utba",
+      "objectId": "sad-ibn-ibrahim",
+      "relationType": "met",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1145–1178",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27254"
+      },
+      "arabicText": "كانوا عشرة يجلسون مجلسا واحدا يعرفون به منهم يعقوب بن عتبة ... وعثمان بن محمد بن الأخنس وعبد الله وعبد الرحمن والحارث بنو عكرمة ... وسعد بن إبراهيم والصلت بن زبيد وصالح بن كيسان وعبد الله بن يزيد بن هرمز وعبد الله بن يزيد الهذلي",
+      "translation": "Yaʿqūb ibn ʿUtba shared a scholarly gathering with undefined.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Ibn Saʿd describes a shared scholarly sitting; this is association, not a teacher-student edge."
+    },
+    {
+      "id": "ibnsad-yaqub-met-salt-ibn-zubayd",
+      "subjectId": "yaqub-ibn-utba",
+      "objectId": "salt-ibn-zubayd",
+      "relationType": "met",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1145–1178",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27254"
+      },
+      "arabicText": "كانوا عشرة يجلسون مجلسا واحدا يعرفون به منهم يعقوب بن عتبة ... وعثمان بن محمد بن الأخنس وعبد الله وعبد الرحمن والحارث بنو عكرمة ... وسعد بن إبراهيم والصلت بن زبيد وصالح بن كيسان وعبد الله بن يزيد بن هرمز وعبد الله بن يزيد الهذلي",
+      "translation": "Yaʿqūb ibn ʿUtba shared a scholarly gathering with undefined.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Ibn Saʿd describes a shared scholarly sitting; this is association, not a teacher-student edge."
+    },
+    {
+      "id": "ibnsad-yaqub-met-salih-ibn-kaysan",
+      "subjectId": "yaqub-ibn-utba",
+      "objectId": "salih-ibn-kaysan",
+      "relationType": "met",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1145–1178",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27254"
+      },
+      "arabicText": "كانوا عشرة يجلسون مجلسا واحدا يعرفون به منهم يعقوب بن عتبة ... وعثمان بن محمد بن الأخنس وعبد الله وعبد الرحمن والحارث بنو عكرمة ... وسعد بن إبراهيم والصلت بن زبيد وصالح بن كيسان وعبد الله بن يزيد بن هرمز وعبد الله بن يزيد الهذلي",
+      "translation": "Yaʿqūb ibn ʿUtba shared a scholarly gathering with undefined.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Ibn Saʿd describes a shared scholarly sitting; this is association, not a teacher-student edge."
+    },
+    {
+      "id": "ibnsad-yaqub-met-abdullah-ibn-yazid-ibn-hurmuz",
+      "subjectId": "yaqub-ibn-utba",
+      "objectId": "abdullah-ibn-yazid-ibn-hurmuz",
+      "relationType": "met",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1145–1178",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27254"
+      },
+      "arabicText": "كانوا عشرة يجلسون مجلسا واحدا يعرفون به منهم يعقوب بن عتبة ... وعثمان بن محمد بن الأخنس وعبد الله وعبد الرحمن والحارث بنو عكرمة ... وسعد بن إبراهيم والصلت بن زبيد وصالح بن كيسان وعبد الله بن يزيد بن هرمز وعبد الله بن يزيد الهذلي",
+      "translation": "Yaʿqūb ibn ʿUtba shared a scholarly gathering with undefined.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Ibn Saʿd describes a shared scholarly sitting; this is association, not a teacher-student edge."
+    },
+    {
+      "id": "ibnsad-yaqub-met-abdullah-ibn-yazid-al-hudhali",
+      "subjectId": "yaqub-ibn-utba",
+      "objectId": "abdullah-ibn-yazid-al-hudhali",
+      "relationType": "met",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "section": "Fourth class of the Medinan Successors, entries 1145–1178",
+        "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27254"
+      },
+      "arabicText": "كانوا عشرة يجلسون مجلسا واحدا يعرفون به منهم يعقوب بن عتبة ... وعثمان بن محمد بن الأخنس وعبد الله وعبد الرحمن والحارث بنو عكرمة ... وسعد بن إبراهيم والصلت بن زبيد وصالح بن كيسان وعبد الله بن يزيد بن هرمز وعبد الله بن يزيد الهذلي",
+      "translation": "Yaʿqūb ibn ʿUtba shared a scholarly gathering with undefined.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Ibn Saʿd describes a shared scholarly sitting; this is association, not a teacher-student edge."
     }
   ]
 }
