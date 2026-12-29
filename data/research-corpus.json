@@ -4839,6 +4839,279 @@
           "notes": "Named in the cited biographical notice; identities with common names remain unresolved until further evidence."
         }
       ]
+    },
+    {
+      "id": "muhammad-ibn-yahya-ibn-habban",
+      "names": [
+        {
+          "value": "محمد بن يحيى بن حبان",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn Yaḥyā ibn Ḥabbān",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 339,
+            "section": "Entry 1032: Muḥammad ibn Yaḥyā ibn Ḥabbān",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; exact identity and any homonyms should be checked against the parallel rijāl entries."
+        }
+      ],
+      "death": [
+        {
+          "value": 121,
+          "calendar": "AH",
+          "precision": "reported",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "notes": "Ibn Saʿd describes him as a reliable, prolific transmitter with a teaching circle in the Prophet's Mosque, and says he issued fatwas."
+    },
+    {
+      "id": "wasi-ibn-habban",
+      "names": [
+        {
+          "value": "واسع بن حبان",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Wāsiʿ ibn Ḥabbān",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 339,
+            "section": "Entry 1033: ʿAbd Allāh ibn ʿAbd al-Raḥmān ibn Abī Ṣaʿṣaʿa",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; exact identity and any homonyms should be checked against the parallel rijāl entries."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-muhayriz",
+      "names": [
+        {
+          "value": "عبد الله بن محيريز",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Muḥayrīz",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 339,
+            "section": "Entry 1033: ʿAbd Allāh ibn ʿAbd al-Raḥmān ibn Abī Ṣaʿṣaʿa",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; exact identity and any homonyms should be checked against the parallel rijāl entries."
+        }
+      ]
+    },
+    {
+      "id": "abdurrahman-al-araj",
+      "names": [
+        {
+          "value": "عبد الرحمن الأعرج",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Raḥmān al-Aʿraj (ibn Hurmuz)",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 339,
+            "section": "Entry 1033: ʿAbd Allāh ibn ʿAbd al-Raḥmān ibn Abī Ṣaʿṣaʿa",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; exact identity and any homonyms should be checked against the parallel rijāl entries."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-abdurrahman-abi-sasaa",
+      "names": [
+        {
+          "value": "عبد الله بن عبد الرحمن بن الحارث بن أبي صعصعة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn ʿAbd al-Raḥmān ibn al-Ḥārith ibn Abī Ṣaʿṣaʿa",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 339,
+            "section": "Entry 1033: ʿAbd Allāh ibn ʿAbd al-Raḥmān ibn Abī Ṣaʿṣaʿa",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; exact identity and any homonyms should be checked against the parallel rijāl entries."
+        }
+      ]
+    },
+    {
+      "id": "malik-ibn-anas",
+      "names": [
+        {
+          "value": "مالك بن أنس",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Mālik ibn Anas",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 339,
+            "section": "Entry 1033: ʿAbd Allāh ibn ʿAbd al-Raḥmān ibn Abī Ṣaʿṣaʿa",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; exact identity and any homonyms should be checked against the parallel rijāl entries."
+        }
+      ]
+    },
+    {
+      "id": "muhammad-ibn-abdullah-ibn-abdurrahman-abi-sasaa",
+      "names": [
+        {
+          "value": "محمد بن عبد الله بن عبد الرحمن بن الحارث بن أبي صعصعة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn ʿAbd Allāh ibn ʿAbd al-Raḥmān ibn al-Ḥārith ibn Abī Ṣaʿṣaʿa",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 339,
+            "section": "Entry 1033: ʿAbd Allāh ibn ʿAbd al-Raḥmān ibn Abī Ṣaʿṣaʿa",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; exact identity and any homonyms should be checked against the parallel rijāl entries."
+        }
+      ]
+    },
+    {
+      "id": "abdurrahman-ibn-abdullah-ibn-abdurrahman-abi-sasaa",
+      "names": [
+        {
+          "value": "عبد الرحمن بن عبد الله بن عبد الرحمن بن الحارث بن أبي صعصعة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Raḥmān ibn ʿAbd Allāh ibn ʿAbd al-Raḥmān ibn al-Ḥārith ibn Abī Ṣaʿṣaʿa",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 339,
+            "section": "Entry 1033: ʿAbd Allāh ibn ʿAbd al-Raḥmān ibn Abī Ṣaʿṣaʿa",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's third-class Medinan section; exact identity and any homonyms should be checked against the parallel rijāl entries."
+        }
+      ]
     }
   ],
   "claims": [
@@ -7815,6 +8088,139 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "Teacher/student list in Ibn Ḥajar's Tahdhīb al-Tahdhīb. Common-name identities remain provisional; no unverified identities should be merged."
+    },
+    {
+      "id": "ibnsad-muhammad-yahya-from-wasi",
+      "subjectId": "wasi-ibn-habban",
+      "objectId": "muhammad-ibn-yahya-ibn-habban",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 339,
+        "section": "Entry 1032: Muḥammad ibn Yaḥyā ibn Ḥabbān",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+      },
+      "arabicText": "وقد روى عن عمه واسع بن حبان",
+      "translation": "Muḥammad ibn Yaḥyā narrated from his uncle Wāsiʿ ibn Ḥabbān.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator relationship in Ibn Saʿd's third-class Medinan section."
+    },
+    {
+      "id": "ibnsad-muhammad-yahya-from-ibn-muhayriz",
+      "subjectId": "abdullah-ibn-muhayriz",
+      "objectId": "muhammad-ibn-yahya-ibn-habban",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 339,
+        "section": "Entry 1032: Muḥammad ibn Yaḥyā ibn Ḥabbān",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+      },
+      "arabicText": "وعن ابن محيريز",
+      "translation": "Muḥammad ibn Yaḥyā narrated from Ibn Muḥayrīz.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator relationship in Ibn Saʿd's third-class Medinan section."
+    },
+    {
+      "id": "ibnsad-muhammad-yahya-from-araj",
+      "subjectId": "abdurrahman-al-araj",
+      "objectId": "muhammad-ibn-yahya-ibn-habban",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 339,
+        "section": "Entry 1032: Muḥammad ibn Yaḥyā ibn Ḥabbān",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+      },
+      "arabicText": "عن عبد الرحمن الأعرج",
+      "translation": "Muḥammad ibn Yaḥyā narrated from ʿAbd al-Raḥmān al-Aʿraj.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator relationship in Ibn Saʿd's third-class Medinan section."
+    },
+    {
+      "id": "ibnsad-abdullah-abi-sasaa-from-abu-said",
+      "subjectId": "abu-said-al-khudri",
+      "objectId": "abdullah-ibn-abdurrahman-abi-sasaa",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 339,
+        "section": "Entry 1033: ʿAbd Allāh ibn ʿAbd al-Raḥmān ibn Abī Ṣaʿṣaʿa",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+      },
+      "arabicText": "وقد روى عبد الله بن عبد الرحمن عن أبي سعيد الخدري",
+      "translation": "ʿAbd Allāh ibn ʿAbd al-Raḥmān narrated from Abū Saʿīd al-Khudrī.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator relationship in Ibn Saʿd's third-class Medinan section."
+    },
+    {
+      "id": "ibnsad-malik-from-abdullah-abi-sasaa",
+      "subjectId": "abdullah-ibn-abdurrahman-abi-sasaa",
+      "objectId": "malik-ibn-anas",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 339,
+        "section": "Entry 1033: ʿAbd Allāh ibn ʿAbd al-Raḥmān ibn Abī Ṣaʿṣaʿa",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+      },
+      "arabicText": "وأدركه مالك بن أنس وروي عنه",
+      "translation": "Mālik ibn Anas narrated from ʿAbd Allāh ibn ʿAbd al-Raḥmān.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator relationship in Ibn Saʿd's third-class Medinan section."
+    },
+    {
+      "id": "ibnsad-malik-from-muhammad-abi-sasaa",
+      "subjectId": "muhammad-ibn-abdullah-ibn-abdurrahman-abi-sasaa",
+      "objectId": "malik-ibn-anas",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 339,
+        "section": "Entry 1033: ʿAbd Allāh ibn ʿAbd al-Raḥmān ibn Abī Ṣaʿṣaʿa",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+      },
+      "arabicText": "وروي أيضا مالك عن ابنيه محمد وعبد الرحمن",
+      "translation": "Mālik ibn Anas narrated from his son Muḥammad.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator relationship in Ibn Saʿd's third-class Medinan section."
+    },
+    {
+      "id": "ibnsad-malik-from-abdurrahman-abi-sasaa",
+      "subjectId": "abdurrahman-ibn-abdullah-ibn-abdurrahman-abi-sasaa",
+      "objectId": "malik-ibn-anas",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 339,
+        "section": "Entry 1033: ʿAbd Allāh ibn ʿAbd al-Raḥmān ibn Abī Ṣaʿṣaʿa",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/637"
+      },
+      "arabicText": "وروي أيضا مالك عن ابنيه محمد وعبد الرحمن",
+      "translation": "Mālik ibn Anas narrated from his son ʿAbd al-Raḥmān.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator relationship in Ibn Saʿd's third-class Medinan section."
     }
   ]
 }
