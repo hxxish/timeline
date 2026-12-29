@@ -2726,6 +2726,117 @@
           "notes": "Named as a source in Ibn Abī Ḥātim's entry for Sulaymān ibn Yasār."
         }
       ]
+    },
+    {
+      "id": "al-walid-ibn-abi-al-walid",
+      "names": [
+        {
+          "value": "الوليد بن أبي الوليد",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Walīd ibn Abī al-Walīd",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 136,
+            "section": "Entry 728",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/1391"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Specific individual biography or source-list mention; verify against the chosen printed edition."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-utba-ibn-masud",
+      "names": [
+        {
+          "value": "عبد الله بن عتبة بن مسعود",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn ʿUtba ibn Masʿūd",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 59,
+            "section": "Biography of ʿAbd Allāh ibn ʿUtba ibn Masʿūd",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/9351/p/1824"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Specific individual biography or source-list mention; verify against the chosen printed edition."
+        },
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": 120,
+            "section": "Biography of ʿAbd Allāh ibn ʿUtba al-Hudhalī",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/9351/p/2564"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Specific individual biography or source-list mention; verify against the chosen printed edition."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-masud",
+      "names": [
+        {
+          "value": "عبد الله بن مسعود",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Masʿūd",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": 120,
+            "section": "Named as a source for ʿAbd Allāh ibn ʿUtba",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/9351/p/2564"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Specific individual biography or source-list mention; verify against the chosen printed edition."
+        }
+      ]
     }
   ],
   "claims": [
@@ -4570,6 +4681,63 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "Direct source list in Ibn Abī Ḥātim; Ibn Saʿd's list does not include Ḥassān, so this is an additional source relationship rather than a corroboration of the earlier list."
+    },
+    {
+      "id": "ibnsad-walid-from-uthman",
+      "subjectId": "uthman-ibn-affan",
+      "objectId": "al-walid-ibn-abi-al-walid",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 136,
+        "section": "Individual biographical entry",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/1686/p/1391"
+      },
+      "arabicText": "سمع من عثمان بن عفان",
+      "translation": "al-Walīd ibn Abī al-Walīd heard from ʿUthmān ibn ʿAffān.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit source statement. Keep ʿAbd Allāh ibn ʿUtba ibn Masʿūd distinct from the different ʿAbd Allāh ibn ʿUtba ibn Ghazwān listed in the second-class section."
+    },
+    {
+      "id": "ibnsad-abdullah-utba-from-umar",
+      "subjectId": "umar-ibn-al-khattab",
+      "objectId": "abdullah-ibn-utba-ibn-masud",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 59,
+        "section": "Individual biographical entry",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/9351/p/1824"
+      },
+      "arabicText": "وقد روى عبد الله بن عتبة عن عمر بن الخطاب",
+      "translation": "ʿAbd Allāh ibn ʿUtba narrated from ʿUmar ibn al-Khaṭṭāb.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit source statement. Keep ʿAbd Allāh ibn ʿUtba ibn Masʿūd distinct from the different ʿAbd Allāh ibn ʿUtba ibn Ghazwān listed in the second-class section."
+    },
+    {
+      "id": "ibnsad-abdullah-utba-from-ibn-masud",
+      "subjectId": "abdullah-ibn-masud",
+      "objectId": "abdullah-ibn-utba-ibn-masud",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": 120,
+        "section": "Individual biographical entry",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/9351/p/2564"
+      },
+      "arabicText": "روى عن عمر بن الخطاب وعبد الله بن مسعود",
+      "translation": "ʿAbd Allāh ibn ʿUtba narrated from ʿAbd Allāh ibn Masʿūd.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit source statement. Keep ʿAbd Allāh ibn ʿUtba ibn Masʿūd distinct from the different ʿAbd Allāh ibn ʿUtba ibn Ghazwān listed in the second-class section."
     }
   ]
 }
