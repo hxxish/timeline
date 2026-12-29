@@ -3210,6 +3210,19 @@
           "status": "source_located",
           "wordingType": "not_transcribed",
           "notes": "Individual entry in Ibn Saʿd; cross-check parallel entries in Khalīfa ibn Khayyāṭ and early rijāl works."
+        },
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 5,
+            "page": 320,
+            "section": "Entry 1520",
+            "digitalUrl": "https://dhadproject.org/books/ibn-abi-hatim-razi-jarh-wa-tadil/156"
+          },
+          "status": "cross_checked",
+          "wordingType": "direct",
+          "arabicText": "سمع أباه روى عنه الزهري",
+          "notes": "Ibn Abī Ḥātim independently confirms his hearing from his father and that al-Zuhrī narrated from him."
         }
       ]
     },
@@ -5498,7 +5511,22 @@
       "wordingType": "direct",
       "status": "transcribed",
       "confidence": "high",
-      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd."
+      "reviewNotes": "Explicit narrator/source statement in Ibn Saʿd.",
+      "corroborations": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 5,
+            "page": 320,
+            "section": "Entry 1520: ʿUbayd Allāh ibn ʿAbd Allāh ibn ʿUmar",
+            "digitalUrl": "https://dhadproject.org/books/ibn-abi-hatim-razi-jarh-wa-tadil/156"
+          },
+          "arabicText": "عبيد الله بن عبد الله بن عمر بن الخطاب مات قبل سالم سمع أباه روى عنه الزهري",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "Ibn Abī Ḥātim independently confirms that al-Zuhrī narrated from him and that he heard his father."
+        }
+      ]
     },
     {
       "id": "ibnsad-qasim-salim-shared-circle",
@@ -5518,6 +5546,25 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "This is a shared teaching circle, not a directional teacher-student claim."
+    },
+    {
+      "id": "ibnabi-hatim-ubaydullah-from-father",
+      "subjectId": "abdullah-ibn-umar",
+      "objectId": "ubaydullah-ibn-abdullah-ibn-umar",
+      "relationType": "heard_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 5,
+        "page": 320,
+        "section": "Entry 1520: ʿUbayd Allāh ibn ʿAbd Allāh ibn ʿUmar",
+        "digitalUrl": "https://dhadproject.org/books/ibn-abi-hatim-razi-jarh-wa-tadil/156"
+      },
+      "arabicText": "سمع أباه",
+      "translation": "Ibn Abī Ḥātim states that ʿUbayd Allāh heard from his father, ʿAbd Allāh ibn ʿUmar.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct entry in Ibn Abī Ḥātim. The same entry states that al-Zuhrī narrated from him and that Abū Zurʿa considered him trustworthy."
     }
   ]
 }
