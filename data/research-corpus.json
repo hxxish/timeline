@@ -6,7 +6,7 @@
     "atba_al_tabii"
   ],
   "status": "source_extraction_in_progress",
-  "note": "Source-driven extraction continues. Exact Arabic passages are stored for transcribed claims; claims remain provisional until independently cross-checked. The ʿUrwa list is specifically separated from the generic heading for the Medinan Successor class.",
+  "note": "Ibn Saʿd extraction now includes the second class of Medinan Successors through the entries on pp. 156–162. Explicit teacher/narrator relations are kept separate from genealogical relationships. Candidate identities and unreviewed claims require independent rijāl cross-checks.",
   "sources": [
     {
       "id": "ibn-sad-tabaqat",
@@ -1370,6 +1370,468 @@
           "notes": "Named in Ibn Saʿd's biographical section. Exact biography and classification should be compared with parallel early rijāl entries."
         }
       ]
+    },
+    {
+      "id": "hamza-ibn-abdullah-ibn-umar",
+      "names": [
+        {
+          "value": "حمزة بن عبد الله بن عمر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ḥamza ibn ʿAbd Allāh ibn ʿUmar",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 156,
+            "section": "Second class of the Successors of Medina",
+            "digitalUrl": "https://khzanah.com/books/1686/text/ar/151"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's second class of the Medinan Successors. Individual identity should be checked against the cross-references printed with the entry."
+        }
+      ]
+    },
+    {
+      "id": "zayd-ibn-abdullah-ibn-umar",
+      "names": [
+        {
+          "value": "زيد بن عبد الله بن عمر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Zayd ibn ʿAbd Allāh ibn ʿUmar",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 156,
+            "section": "Second class of the Successors of Medina",
+            "digitalUrl": "https://khzanah.com/books/1686/text/ar/151"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's second class of the Medinan Successors. Individual identity should be checked against the cross-references printed with the entry."
+        }
+      ]
+    },
+    {
+      "id": "bilal-ibn-abdullah-ibn-umar",
+      "names": [
+        {
+          "value": "بلال بن عبد الله بن عمر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Bilāl ibn ʿAbd Allāh ibn ʿUmar",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 157,
+            "section": "Second class of the Successors of Medina",
+            "digitalUrl": "https://khzanah.com/books/1686/text/ar/151"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's second class of the Medinan Successors. Individual identity should be checked against the cross-references printed with the entry."
+        }
+      ]
+    },
+    {
+      "id": "waqid-ibn-abdullah-ibn-umar",
+      "names": [
+        {
+          "value": "واقد بن عبد الله بن عمر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Wāqid ibn ʿAbd Allāh ibn ʿUmar",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 157,
+            "section": "Second class of the Successors of Medina",
+            "digitalUrl": "https://khzanah.com/books/1686/text/ar/151"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's second class of the Medinan Successors. Individual identity should be checked against the cross-references printed with the entry."
+        }
+      ]
+    },
+    {
+      "id": "muhammad-ibn-jubayr",
+      "names": [
+        {
+          "value": "محمد بن جبير بن مطعم",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn Jubayr ibn Muṭʿim",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 157,
+            "section": "Second class of the Successors of Medina",
+            "digitalUrl": "https://khzanah.com/books/1686/text/ar/151"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's second class of the Medinan Successors. Individual identity should be checked against the cross-references printed with the entry."
+        }
+      ]
+    },
+    {
+      "id": "nafi-ibn-jubayr",
+      "names": [
+        {
+          "value": "نافع بن جبير بن مطعم",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Nāfiʿ ibn Jubayr ibn Muṭʿim",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 158,
+            "section": "Second class of the Successors of Medina",
+            "digitalUrl": "https://www.islamdoc.com/Taba9at-Ibn-Saad/05_75825.pdf#page=159"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's second class of the Medinan Successors. Individual identity should be checked against the cross-references printed with the entry."
+        }
+      ]
+    },
+    {
+      "id": "abu-bakr-ibn-abdurrahman",
+      "names": [
+        {
+          "value": "أبو بكر بن عبد الرحمن بن الحارث بن هشام",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Bakr ibn ʿAbd al-Raḥmān ibn al-Ḥārith ibn Hishām",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 159,
+            "section": "Second class of the Successors of Medina",
+            "digitalUrl": "https://www.islamdoc.com/Taba9at-Ibn-Saad/05_75825.pdf#page=159"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's second class of the Medinan Successors. Individual identity should be checked against the cross-references printed with the entry."
+        }
+      ]
+    },
+    {
+      "id": "ikrima-ibn-abdurrahman",
+      "names": [
+        {
+          "value": "عكرمة بن عبد الرحمن بن الحارث بن هشام",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿIkrima ibn ʿAbd al-Raḥmān ibn al-Ḥārith ibn Hishām",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 161,
+            "section": "Second class of the Successors of Medina",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0009"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's second class of the Medinan Successors. Individual identity should be checked against the cross-references printed with the entry."
+        }
+      ]
+    },
+    {
+      "id": "muhammad-ibn-abdurrahman-ibn-al-harith",
+      "names": [
+        {
+          "value": "محمد بن عبد الرحمن بن الحارث بن هشام",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn ʿAbd al-Raḥmān ibn al-Ḥārith ibn Hishām",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 161,
+            "section": "Second class of the Successors of Medina",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0009"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's second class of the Medinan Successors. Individual identity should be checked against the cross-references printed with the entry."
+        }
+      ]
+    },
+    {
+      "id": "mughira-ibn-abdurrahman",
+      "names": [
+        {
+          "value": "المغيرة بن عبد الرحمن بن الحارث بن هشام",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Mughīra ibn ʿAbd al-Raḥmān ibn al-Ḥārith ibn Hishām",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 162,
+            "section": "Second class of the Successors of Medina",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0009"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's second class of the Medinan Successors. Individual identity should be checked against the cross-references printed with the entry."
+        }
+      ]
+    },
+    {
+      "id": "abu-said-ibn-abdurrahman",
+      "names": [
+        {
+          "value": "أبو سعيد بن عبد الرحمن بن الحارث بن هشام",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Saʿīd ibn ʿAbd al-Raḥmān ibn al-Ḥārith ibn Hishām",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 162,
+            "section": "Second class of the Successors of Medina",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0009"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's second class of the Medinan Successors. Individual identity should be checked against the cross-references printed with the entry."
+        }
+      ]
+    },
+    {
+      "id": "al-zuhri",
+      "names": [
+        {
+          "value": "محمد بن مسلم بن شهاب الزهري",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn Muslim ibn Shihāb al-Zuhrī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 161,
+            "section": "Second class of the Successors of Medina",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0009"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's second class of the Medinan Successors. Individual identity should be checked against the cross-references printed with the entry."
+        }
+      ]
+    },
+    {
+      "id": "abu-masud-al-ansari",
+      "names": [
+        {
+          "value": "أبو مسعود الأنصاري",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Masʿūd al-Anṣārī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 159,
+            "section": "Second class of the Successors of Medina",
+            "digitalUrl": "https://www.islamdoc.com/Taba9at-Ibn-Saad/05_75825.pdf#page=159"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's second class of the Medinan Successors. Individual identity should be checked against the cross-references printed with the entry."
+        }
+      ]
+    },
+    {
+      "id": "aban-ibn-uthman",
+      "names": [
+        {
+          "value": "أبان بن عثمان بن عفان",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abān ibn ʿUthmān ibn ʿAffān",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 162,
+            "section": "Second class of the Successors of Medina",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0009"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's second class of the Medinan Successors. Individual identity should be checked against the cross-references printed with the entry."
+        }
+      ]
     }
   ],
   "claims": [
@@ -2122,6 +2584,139 @@
           "notes": "Ibn Abī Ḥātim independently includes ʿĀʾisha."
         }
       ]
+    },
+    {
+      "id": "ibnsad-hamza-to-zuhri",
+      "subjectId": "hamza-ibn-abdullah-ibn-umar",
+      "objectId": "al-zuhri",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 156,
+        "section": "Second class of the Successors of Medina",
+        "digitalUrl": "https://khzanah.com/books/1686/text/ar/151"
+      },
+      "arabicText": "وقد روى عنه الزهري",
+      "translation": "Al-Zuhrī narrated from Ḥamza ibn ʿAbd Allāh ibn ʿUmar.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct statement in Ibn Saʿd. Relationship is recorded in the direction stated by the Arabic wording. Independent cross-check remains pending."
+    },
+    {
+      "id": "ibnsad-nafi-from-abu-hurayra",
+      "subjectId": "abu-hurayra",
+      "objectId": "nafi-ibn-jubayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 159,
+        "section": "Second class of the Successors of Medina",
+        "digitalUrl": "https://www.islamdoc.com/Taba9at-Ibn-Saad/05_75825.pdf#page=159"
+      },
+      "arabicText": "وقد روى نافع عن أبي هريرة",
+      "translation": "Nāfiʿ ibn Jubayr narrated from Abū Hurayra.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct statement in Ibn Saʿd. Relationship is recorded in the direction stated by the Arabic wording. Independent cross-check remains pending."
+    },
+    {
+      "id": "ibnsad-abu-bakr-from-abu-masud",
+      "subjectId": "abu-masud-al-ansari",
+      "objectId": "abu-bakr-ibn-abdurrahman",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 159,
+        "section": "Second class of the Successors of Medina",
+        "digitalUrl": "https://www.islamdoc.com/Taba9at-Ibn-Saad/05_75825.pdf#page=159"
+      },
+      "arabicText": "وقد روى أبو بكر عن أبي مسعود الأنصاري وعائشة وأم سلمة",
+      "translation": "Abū Bakr ibn ʿAbd al-Raḥmān narrated from Abū Masʿūd al-Anṣārī.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct statement in Ibn Saʿd. Relationship is recorded in the direction stated by the Arabic wording. Independent cross-check remains pending."
+    },
+    {
+      "id": "ibnsad-abu-bakr-from-aisha",
+      "subjectId": "aisha-bint-abi-bakr",
+      "objectId": "abu-bakr-ibn-abdurrahman",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 159,
+        "section": "Second class of the Successors of Medina",
+        "digitalUrl": "https://www.islamdoc.com/Taba9at-Ibn-Saad/05_75825.pdf#page=159"
+      },
+      "arabicText": "وقد روى أبو بكر عن أبي مسعود الأنصاري وعائشة وأم سلمة",
+      "translation": "Abū Bakr ibn ʿAbd al-Raḥmān narrated from ʿĀʾisha.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct statement in Ibn Saʿd. Relationship is recorded in the direction stated by the Arabic wording. Independent cross-check remains pending."
+    },
+    {
+      "id": "ibnsad-abu-bakr-from-umm-salama",
+      "subjectId": "umm-salama",
+      "objectId": "abu-bakr-ibn-abdurrahman",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 159,
+        "section": "Second class of the Successors of Medina",
+        "digitalUrl": "https://www.islamdoc.com/Taba9at-Ibn-Saad/05_75825.pdf#page=159"
+      },
+      "arabicText": "وقد روى أبو بكر عن أبي مسعود الأنصاري وعائشة وأم سلمة",
+      "translation": "Abū Bakr ibn ʿAbd al-Raḥmān narrated from Umm Salama.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct statement in Ibn Saʿd. Relationship is recorded in the direction stated by the Arabic wording. Independent cross-check remains pending."
+    },
+    {
+      "id": "ibnsad-zuhri-from-muhammad-ibn-abdurrahman",
+      "subjectId": "muhammad-ibn-abdurrahman-ibn-al-harith",
+      "objectId": "al-zuhri",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 161,
+        "section": "Second class of the Successors of Medina",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0009"
+      },
+      "arabicText": "وقد روى الزهري عن محمد بن عبد الرحمن",
+      "translation": "Al-Zuhrī narrated from Muḥammad ibn ʿAbd al-Raḥmān.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct statement in Ibn Saʿd. Relationship is recorded in the direction stated by the Arabic wording. Independent cross-check remains pending."
+    },
+    {
+      "id": "ibnsad-mughira-from-aban",
+      "subjectId": "aban-ibn-uthman",
+      "objectId": "mughira-ibn-abdurrahman",
+      "relationType": "explicit_study",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 162,
+        "section": "Second class of the Successors of Medina",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%aa%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0009"
+      },
+      "arabicText": "إلا مغازي رسول الله أخذها من أبان بن عثمان",
+      "translation": "Al-Mughīra took the Prophet's Maghāzī material from Abān ibn ʿUthmān; it was often read to him and he instructed others to learn it.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Direct statement in Ibn Saʿd. Relationship is recorded in the direction stated by the Arabic wording. Independent cross-check remains pending."
     }
   ]
 }
