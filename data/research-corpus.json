@@ -2063,6 +2063,171 @@
           "notes": "Named in the continuation of the second class of Medinan Successors. Exact identity and role should be cross-checked against parallel biographies."
         }
       ]
+    },
+    {
+      "id": "al-farafisa-ibn-umayr",
+      "names": [
+        {
+          "value": "الفرافصة بن عمير",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Farāfiṣa ibn ʿUmayr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 134,
+            "section": "First class of the Medinan Successors, entries 722–725",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+          },
+          "status": "transcribed",
+          "wordingType": "direct",
+          "notes": "Named in Ibn Saʿd's entries on printed page 134; individual name and role should be compared with the cited parallel rijāl references."
+        }
+      ]
+    },
+    {
+      "id": "qabisa-ibn-dhuayb",
+      "names": [
+        {
+          "value": "قبيصة بن ذؤيب",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Qabīṣa ibn Dhuʾayb",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 134,
+            "section": "First class of the Medinan Successors, entries 722–725",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+          },
+          "status": "transcribed",
+          "wordingType": "direct",
+          "notes": "Named in Ibn Saʿd's entries on printed page 134; individual name and role should be compared with the cited parallel rijāl references."
+        }
+      ]
+    },
+    {
+      "id": "abu-ghatafan-ibn-tarif",
+      "names": [
+        {
+          "value": "أبو غطفان بن طريف",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Ghaṭafān ibn Ṭarīf",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 134,
+            "section": "First class of the Medinan Successors, entries 722–725",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+          },
+          "status": "transcribed",
+          "wordingType": "direct",
+          "notes": "Named in Ibn Saʿd's entries on printed page 134; individual name and role should be compared with the cited parallel rijāl references."
+        }
+      ]
+    },
+    {
+      "id": "abu-murra-mawla-aqil",
+      "names": [
+        {
+          "value": "أبو مرة مولى عقيل بن أبي طالب",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Murra, freedman of ʿAqīl ibn Abī Ṭālib",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 134,
+            "section": "First class of the Medinan Successors, entries 722–725",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+          },
+          "status": "transcribed",
+          "wordingType": "direct",
+          "notes": "Named in Ibn Saʿd's entries on printed page 134; individual name and role should be compared with the cited parallel rijāl references."
+        }
+      ]
+    },
+    {
+      "id": "abu-waqid-al-laythi",
+      "names": [
+        {
+          "value": "أبو واقد الليثي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Wāqid al-Laythī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 134,
+            "section": "First class of the Medinan Successors, entries 722–725",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+          },
+          "status": "transcribed",
+          "wordingType": "direct",
+          "notes": "Named in Ibn Saʿd's entries on printed page 134; individual name and role should be compared with the cited parallel rijāl references."
+        }
+      ]
     }
   ],
   "claims": [
@@ -3145,6 +3310,101 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "Ibn Saʿd explicitly states that Abū Jaʿfar met Jābir and narrated from him. Abū Jaʿfar here is identified in context as Muḥammad ibn ʿAlī."
+    },
+    {
+      "id": "ibnsad-farafisa-from-uthman",
+      "subjectId": "uthman-ibn-affan",
+      "objectId": "al-farafisa-ibn-umayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 134,
+        "section": "First class of the Medinan Successors, entries 722–725",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "روى عن عثمان بن عفان",
+      "translation": "al-Farāfiṣa narrated from ʿUthmān ibn ʿAffān.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Cross-checks in Khalīfa ibn Khayyāṭ, al-Bukhārī and Ibn Abī Ḥātim remain pending."
+    },
+    {
+      "id": "ibnsad-qabisa-from-uthman",
+      "subjectId": "uthman-ibn-affan",
+      "objectId": "qabisa-ibn-dhuayb",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 134,
+        "section": "First class of the Medinan Successors, entries 722–725",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وسمع من عثمان بن عفان",
+      "translation": "Qabīṣa heard from ʿUthmān ibn ʿAffān.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Cross-checks in Khalīfa ibn Khayyāṭ, al-Bukhārī and Ibn Abī Ḥātim remain pending."
+    },
+    {
+      "id": "ibnsad-abu-murra-from-uthman",
+      "subjectId": "uthman-ibn-affan",
+      "objectId": "abu-murra-mawla-aqil",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 134,
+        "section": "First class of the Medinan Successors, entries 722–725",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وكان شيخا قديما قد روى عن عثمان بن عفان وأبي هريرة وأبي واقد الليثي",
+      "translation": "Abū Murra narrated from ʿUthmān ibn ʿAffān.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Cross-checks in Khalīfa ibn Khayyāṭ, al-Bukhārī and Ibn Abī Ḥātim remain pending."
+    },
+    {
+      "id": "ibnsad-abu-murra-from-abu-hurayra",
+      "subjectId": "abu-hurayra",
+      "objectId": "abu-murra-mawla-aqil",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 134,
+        "section": "First class of the Medinan Successors, entries 722–725",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وكان شيخا قديما قد روى عن عثمان بن عفان وأبي هريرة وأبي واقد الليثي",
+      "translation": "Abū Murra narrated from Abū Hurayra.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Cross-checks in Khalīfa ibn Khayyāṭ, al-Bukhārī and Ibn Abī Ḥātim remain pending."
+    },
+    {
+      "id": "ibnsad-abu-murra-from-abu-waqid",
+      "subjectId": "abu-waqid-al-laythi",
+      "objectId": "abu-murra-mawla-aqil",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 134,
+        "section": "First class of the Medinan Successors, entries 722–725",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D8%AC%D9%84%D8%AF-05-212fd581/text/0007"
+      },
+      "arabicText": "وكان شيخا قديما قد روى عن عثمان بن عفان وأبي هريرة وأبي واقد الليثي",
+      "translation": "Abū Murra narrated from Abū Wāqid al-Laythī.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/hearing statement in Ibn Saʿd. Cross-checks in Khalīfa ibn Khayyāṭ, al-Bukhārī and Ibn Abī Ḥātim remain pending."
     }
   ]
 }
