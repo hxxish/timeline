@@ -1934,7 +1934,22 @@
       "wordingType": "direct",
       "status": "transcribed",
       "confidence": "high",
-      "reviewNotes": "Explicit collective list in Ibn Saʿd. Each listed Companion is represented as a separate relationship claim. Cross-check in early rijāl works remains pending."
+      "reviewNotes": "Explicit collective list in Ibn Saʿd. Each listed Companion is represented as a separate relationship claim. Cross-check in early rijāl works remains pending.",
+      "corroborations": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 8,
+            "page": 147,
+            "section": "Entry 667",
+            "digitalUrl": "https://babelmadina.com/livre/s_jarh/2384"
+          },
+          "arabicText": "روى عن عثمان وعلى وأبيه وعائشة رضي الله عنهم",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "Ibn Abī Ḥātim independently includes ʿUthmān."
+        }
+      ]
     },
     {
       "id": "ibnsad-musa-from-talha-ibn-ubayd-allah",
@@ -1992,6 +2007,121 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "Explicit collective list in Ibn Saʿd. Each listed Companion is represented as a separate relationship claim. Cross-check in early rijāl works remains pending."
+    },
+    {
+      "id": "ibnsad-musa-from-father-talha",
+      "subjectId": "talha-ibn-ubayd-allah",
+      "objectId": "musa-ibn-talha",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 147,
+        "section": "Entry 667: Mūsā ibn Ṭalḥa",
+        "digitalUrl": "https://babelmadina.com/livre/s_jarh/2384"
+      },
+      "arabicText": "روى عن عثمان وعلى وأبيه وعائشة رضي الله عنهم",
+      "translation": "Ibn Abī Ḥātim states that Mūsā narrated from his father, Ṭalḥa.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator-source statement in the cited rijāl entry. Cross-source wording and exact edition pagination should be checked before final approval.",
+      "corroborations": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 8,
+            "page": 147,
+            "section": "Entry 667",
+            "digitalUrl": "https://babelmadina.com/livre/s_jarh/2384"
+          },
+          "arabicText": "روى عن عثمان وعلى وأبيه وعائشة رضي الله عنهم",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "Ibn Abī Ḥātim explicitly says 'his father'."
+        },
+        {
+          "sourceId": "bukhari-tarikh-kabir",
+          "locator": {
+            "volume": 4,
+            "page": 346,
+            "section": "Entry 10431",
+            "digitalUrl": "https://khzanah.com/books/113/text/ar/276"
+          },
+          "arabicText": "سمع أباه، وعائشة",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "Al-Bukhārī independently states that Mūsā heard his father and ʿĀʾisha."
+        }
+      ]
+    },
+    {
+      "id": "ibnsad-musa-from-ali",
+      "subjectId": "ali-ibn-abi-talib",
+      "objectId": "musa-ibn-talha",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-abi-hatim-jarh",
+      "locator": {
+        "volume": 8,
+        "page": 147,
+        "section": "Entry 667: Mūsā ibn Ṭalḥa",
+        "digitalUrl": "https://babelmadina.com/livre/s_jarh/2384"
+      },
+      "arabicText": "روى عن عثمان وعلى وأبيه وعائشة رضي الله عنهم",
+      "translation": "Ibn Abī Ḥātim states that Mūsā narrated from ʿAlī.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator-source statement in the cited rijāl entry. Cross-source wording and exact edition pagination should be checked before final approval.",
+      "corroborations": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 8,
+            "page": 147,
+            "section": "Entry 667",
+            "digitalUrl": "https://babelmadina.com/livre/s_jarh/2384"
+          },
+          "arabicText": "روى عن عثمان وعلى وأبيه وعائشة رضي الله عنهم",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "Ibn Abī Ḥātim independently includes ʿAlī."
+        }
+      ]
+    },
+    {
+      "id": "ibnsad-musa-from-aisha",
+      "subjectId": "aisha-bint-abi-bakr",
+      "objectId": "musa-ibn-talha",
+      "relationType": "narrated_from",
+      "sourceId": "bukhari-tarikh-kabir",
+      "locator": {
+        "volume": 4,
+        "page": 346,
+        "section": "Entry 10431: Mūsā ibn Ṭalḥa",
+        "digitalUrl": "https://khzanah.com/books/113/text/ar/276"
+      },
+      "arabicText": "سمع أباه وعائشة",
+      "translation": "Al-Bukhārī states that Mūsā heard from his father and ʿĀʾisha.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator-source statement in the cited rijāl entry. Cross-source wording and exact edition pagination should be checked before final approval.",
+      "corroborations": [
+        {
+          "sourceId": "ibn-abi-hatim-jarh",
+          "locator": {
+            "volume": 8,
+            "page": 147,
+            "section": "Entry 667",
+            "digitalUrl": "https://babelmadina.com/livre/s_jarh/2384"
+          },
+          "arabicText": "روى عن عثمان وعلى وأبيه وعائشة رضي الله عنهم",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "Ibn Abī Ḥātim independently includes ʿĀʾisha."
+        }
+      ]
     }
   ]
 }
