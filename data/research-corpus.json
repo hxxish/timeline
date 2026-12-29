@@ -13775,6 +13775,37 @@
           "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section; no relationship is inferred where the entry provides none."
         }
       ]
+    },
+    {
+      "id": "sufyan-ibn-uyayna",
+      "names": [
+        {
+          "value": "سفيان بن عيينة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Sufyān ibn ʿUyayna",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Fourth class Medinan biographies: Kathīr ibn Kathīr and al-ʿAbbās ibn ʿAbd Allāh ibn Maʿbad"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named as a narrator from both individuals in Ibn Saʿd's fourth-class section."
+        }
+      ]
     }
   ],
   "claims": [
