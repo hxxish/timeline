@@ -30,19 +30,55 @@ g[data-p]{cursor:pointer;transition:opacity .3s}.dim{opacity:.22}
 .ring{animation:r .9s ease-out 2;transform-origin:center;transform-box:fill-box}
 @keyframes r{from{transform:scale(1);opacity:1}to{transform:scale(2.6);opacity:0}}
 @media (prefers-reduced-motion:reduce){.draw,.fade,.ring{animation-duration:.01s;animation-delay:0s!important}}
-#map{max-width:560px;margin:8px auto;width:100%;height:auto}
+#map{max-width:none;margin:8px auto;width:100%;height:auto;min-height:220px}
 .ev{border-top:1px solid var(--line);padding:8px 0}.ar{font-family:Amiri,serif;font-size:1.2rem}
+
+/* Desktop workspace: large navigable timeline on the left, persistent research panel on the right. */
+:root{color-scheme:light}
+body{height:100dvh;overflow:hidden}
+header{height:112px;flex:0 0 112px;padding:9px 18px 8px;background:var(--bg);border-bottom:1px solid var(--line)}
+header h1{font-size:1.55rem;line-height:1.15}
+header>p{font-size:12px;margin:2px 0 5px}
+.toolbar{margin:5px 0 0;display:flex;align-items:center;gap:10px}
+.toolbar #q{min-width:210px}
+.zoom-tools{display:flex;align-items:center;gap:6px;margin-left:auto}
+.zoom-tools input[type=range]{width:150px;accent-color:var(--t);padding:0}
+.zoom-tools output{min-width:42px;text-align:right;font-size:12px;color:var(--mute)}
+#layout{height:calc(100dvh - 112px);min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,390px);gap:0}
+#sc{height:100%;max-height:none;min-width:0;overflow:auto;border:0;border-right:1px solid var(--line);background:var(--card);overscroll-behavior:contain;cursor:grab}
+#sc:active{cursor:grabbing}
+#tl{max-width:none}
+#side{height:100%;min-height:0;overflow:auto;background:var(--bg);overscroll-behavior:contain}
+#side>section{padding:12px 16px}
+#net{border-bottom:1px solid var(--line)}
+#net .row{align-items:center}
+#map{max-width:none;width:100%;min-height:240px;margin:8px auto}
+#books h2{margin-bottom:8px}
+#books .row{padding:4px 0;border-bottom:1px solid color-mix(in srgb,var(--line) 60%,transparent)}
+#books button{font-size:13px}
+@media(max-width:900px){
+ #layout{grid-template-columns:minmax(0,1fr) 320px}
+ .zoom-tools input[type=range]{width:100px}
+}
+@media(max-width:680px){
+ body{height:auto;min-height:100dvh;overflow:auto}
+ header{height:auto;min-height:112px}
+ #layout{height:auto;min-height:calc(100dvh - 112px);display:flex;flex-direction:column}
+ #sc{height:58dvh;min-height:360px;border-right:0;border-bottom:1px solid var(--line)}
+ #side{height:auto;max-height:48dvh}
+ .toolbar{flex-wrap:wrap}
+ .zoom-tools{margin-left:0}
+ #map{min-height:190px}
+}
 </style>
 </head>
 <body>
 <header>
 <h1>The Living Timeline</h1>
 <p>Solid line: found in a named source online, awaiting a scholar’s review. Dashed line: not yet checked. Dates and placements are unchecked.</p>
-<div class="row"><input id="q" list="names" placeholder="Search a scholar" aria-label="Search a scholar"><datalist id="names"></datalist><button id="only" aria-pressed="false">Sourced links only</button><button id="out" aria-label="Zoom out">−</button><button id="in" aria-label="Zoom in">+</button></div>
+<div class="row toolbar"><input id="q" list="names" placeholder="Search a scholar" aria-label="Search a scholar"><datalist id="names"></datalist><button id="only" aria-pressed="false">Sourced links only</button><div class="zoom-tools"><button id="out" aria-label="Zoom out">−</button><input id="zoom" type="range" min="0.45" max="2.8" step="0.05" value="1.25" aria-label="Timeline zoom"><button id="in" aria-label="Zoom in">+</button><button id="fit" title="Reset zoom">Fit</button><output id="zoom-value">125%</output></div></div>
 </header>
-<div class="scroll" id="sc"><svg id="tl" role="group" aria-label="Timeline by region and death year"></svg></div>
-<section id="net" aria-live="polite"></section>
-<section id="books"></section>
+<main id="layout"><div class="scroll" id="sc"><svg id="tl" role="group" aria-label="Timeline by region and death year"></svg></div><aside id="side"><section id="net" aria-live="polite"></section><section id="books"></section></aside></main>
 <script>
 const D=`abubakr|Abu Bakr|أبو بكر الصديق|13|
 muadh|Mu‘adh ibn Jabal|معاذ بن جبل|18|
@@ -252,7 +288,8 @@ function network(){
   <svg id="map" viewBox="0 0 360 ${H}" role="group" aria-label="Teachers and students of ${c.n}">${lines}<circle cx="180" cy="${cy}" r="14" fill="var(--ink)" data-p="${cur}"/>${nodes}<text x="180" y="${cy+32}" text-anchor="middle" style="font-weight:700">${c.n}</text></svg>
   <h3>Sources for these links</h3>${ev||'<p>No sourced link for this scholar yet.</p>'}`;
 }
-function draw(move=true){timeline();network();if(move){const s=$('sc'),p=by[cur];s.scrollTo({left:p.x-s.clientWidth/2,top:p.y-s.clientHeight/2,behavior:'smooth'})}}
+function syncZoom(){ $('zoom').value=z; $('zoom-value').textContent=Math.round(z*100)+'%'; }
+function draw(move=true){timeline();network();syncZoom();if(move){const s=$('sc'),p=by[cur];s.scrollTo({left:p.x-s.clientWidth/2,top:p.y-s.clientHeight/2,behavior:'smooth'})}}
 function pick(id){if(id===cur){bio=!bio;network();return}trail.push(cur);cur=id;bio=false;draw()}
 $('books').innerHTML='<h2>Books and commentaries</h2>'+B.map(([w,a,[c,ca]])=>`<div class="row"><button data-p="${a}">${w}</button><span>explained by</span><button data-p="${ca}">${c}, ${by[ca].n}</button></div>`).join('');
 $('names').innerHTML=P.map(p=>`<option value="${p.n}">${p.ar}</option>`).join('');
@@ -262,9 +299,14 @@ document.addEventListener('click',e=>{const n=e.target.closest('[data-p]');
   else if(e.target.id==='back'){cur=trail.pop();bio=false;draw()}
   else if(e.target.id==='prof'){bio=!bio;network()}
   else if(e.target.id==='only'){only=!only;e.target.setAttribute('aria-pressed',only);draw(false)}
-  else if(e.target.id==='in'){z=Math.min(2,z*1.3);draw()}
-  else if(e.target.id==='out'){z=Math.max(.45,z/1.3);draw()}});
+  else if(e.target.id==='in'){z=Math.min(2.8,z*1.2);draw(false)}
+  else if(e.target.id==='out'){z=Math.max(.45,z/1.2);draw(false)}
+  else if(e.target.id==='fit'){z=1.25;draw(false)}});
 document.addEventListener('keydown',e=>{const g=e.target.closest('g[data-p]');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(g.dataset.p)}});
+
+// Map-style zoom: slider, wheel around cursor, and native drag/trackpad scrolling.
+$('zoom').addEventListener('input',e=>{const old=z;z=+e.target.value;const s=$('sc'),cx=s.scrollLeft+s.clientWidth/2,cy=s.scrollTop+s.clientHeight/2;timeline();network();syncZoom();s.scrollLeft=cx*(z/old)-s.clientWidth/2;s.scrollTop=cy*(z/old)-s.clientHeight/2});
+$('sc').addEventListener('wheel',e=>{if(e.ctrlKey||e.metaKey||Math.abs(e.deltaY)>Math.abs(e.deltaX)){e.preventDefault();const s=$('sc'),rect=s.getBoundingClientRect(),px=e.clientX-rect.left,py=e.clientY-rect.top,old=z;z=Math.max(.45,Math.min(2.8,z*(e.deltaY<0?1.08:1/1.08)));timeline();network();syncZoom();s.scrollLeft=(s.scrollLeft+px)*(z/old)-px;s.scrollTop=(s.scrollTop+py)*(z/old)-py}},{passive:false});
 draw();
 </script>
 </body>
