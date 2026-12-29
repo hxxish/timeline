@@ -1975,6 +1975,19 @@
           "status": "source_located",
           "wordingType": "not_transcribed",
           "notes": "Named in the continuation of the second class of Medinan Successors. Exact identity and role should be cross-checked against parallel biographies."
+        },
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 167,
+            "section": "Entry 755: ʿAlī ibn al-Ḥusayn",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D9%82%D8%AF%DB%8C%D9%85-%D8%AC%D9%84%D8%AF-05-e5e80bd5/text/0009"
+          },
+          "status": "transcribed",
+          "wordingType": "direct",
+          "arabicText": "كان يجالس أسلم مولى عمر",
+          "notes": "Ibn Saʿd records his regular companionship with Aslam, and separately records a shared discussion circle with Sulaymān ibn Yasār."
         }
       ]
     },
@@ -3256,6 +3269,40 @@
           "status": "source_located",
           "wordingType": "not_transcribed",
           "notes": "Individual entry in Ibn Saʿd; cross-check parallel entries in Khalīfa ibn Khayyāṭ and early rijāl works."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-abi-salama-al-majishun",
+      "names": [
+        {
+          "value": "عبد الله بن أبي سلمة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Abī Salama (identified in the passage as al-Mājishūn)",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 168,
+            "section": "Report of ʿAlī ibn al-Ḥusayn and Sulaymān ibn Yasār's discussion circle",
+            "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D9%82%D8%AF%DB%8C%D9%85-%D8%AC%D9%84%D8%AF-05-e5e80bd5/text/0009"
+          },
+          "status": "source_located",
+          "wordingType": "direct",
+          "arabicText": "فإذا أرادا أن يقوما قرأ عليهم عبد الله بن أبي سلمة سورة",
+          "notes": "Ibn Saʿd's transmitter is identified in the margin as al-Mājishūn. Full identity and generation need separate confirmation."
         }
       ]
     }
@@ -5565,6 +5612,82 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "Direct entry in Ibn Abī Ḥātim. The same entry states that al-Zuhrī narrated from him and that Abū Zurʿa considered him trustworthy."
+    },
+    {
+      "id": "ibnsad-ali-met-aslam",
+      "subjectId": "ali-ibn-al-husayn",
+      "objectId": "aslam-mawla-umar",
+      "relationType": "met",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 167,
+        "section": "Entry 755: ʿAlī ibn al-Ḥusayn",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D9%82%D8%AF%DB%8C%D9%85-%D8%AC%D9%84%D8%AF-05-e5e80bd5/text/0009"
+      },
+      "arabicText": "كان علي بن حسين يخرج على راحلته إلى مكة ويرجع لا يقرعها وكان يجالس أسلم مولى عمر",
+      "translation": "Ibn Saʿd says ʿAlī ibn al-Ḥusayn regularly kept company with Aslam, the freedman of ʿUmar.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Regular companionship; not a teacher-student direction."
+    },
+    {
+      "id": "ibnsad-ali-met-sulayman",
+      "subjectId": "ali-ibn-al-husayn",
+      "objectId": "sulayman-ibn-yasar",
+      "relationType": "met",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 168,
+        "section": "Entry 755: ʿAlī ibn al-Ḥusayn",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D9%82%D8%AF%DB%8C%D9%85-%D8%AC%D9%84%D8%AF-05-e5e80bd5/text/0009"
+      },
+      "arabicText": "رأيت علي بن حسين وسليمان بن يسار يجلسان بين القبر والمنبر يتحدثان إلى ارتفاع الضحى ويتذاكران فإذا أرادا أن يقوما قرأ عليهم عبد الله بن أبي سلمة سورة فإذا فرغ دعوا",
+      "translation": "ʿAlī ibn al-Ḥusayn and Sulaymān ibn Yasār regularly sat together and discussed matters between the Prophet's grave and pulpit.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "This records a shared scholarly discussion, not a directional teacher-student link."
+    },
+    {
+      "id": "ibnsad-abdullah-abi-salama-read-to-ali",
+      "subjectId": "abdullah-ibn-abi-salama-al-majishun",
+      "objectId": "ali-ibn-al-husayn",
+      "relationType": "read_to",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 168,
+        "section": "Entry 755: ʿAlī ibn al-Ḥusayn",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D9%82%D8%AF%DB%8C%D9%85-%D8%AC%D9%84%D8%AF-05-e5e80bd5/text/0009"
+      },
+      "arabicText": "رأيت علي بن حسين وسليمان بن يسار يجلسان بين القبر والمنبر يتحدثان إلى ارتفاع الضحى ويتذاكران فإذا أرادا أن يقوما قرأ عليهم عبد الله بن أبي سلمة سورة فإذا فرغ دعوا",
+      "translation": "ʿAbd Allāh ibn Abī Salama read a sūrah to the gathering that included ʿAlī ibn al-Ḥusayn.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "The report says he read to them after their discussion; do not interpret this alone as formal studentship."
+    },
+    {
+      "id": "ibnsad-abdullah-abi-salama-read-to-sulayman",
+      "subjectId": "abdullah-ibn-abi-salama-al-majishun",
+      "objectId": "sulayman-ibn-yasar",
+      "relationType": "read_to",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 168,
+        "section": "Entry 755: ʿAlī ibn al-Ḥusayn",
+        "digitalUrl": "https://scribetools.com/en/library/rijal/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D9%84%D8%A7%D9%95%D8%A8%D9%86-%D8%B3%D8%B9%D8%AF-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9-%D9%82%D8%AF%DB%8C%D9%85-%D8%AC%D9%84%D8%AF-05-e5e80bd5/text/0009"
+      },
+      "arabicText": "رأيت علي بن حسين وسليمان بن يسار يجلسان بين القبر والمنبر يتحدثان إلى ارتفاع الضحى ويتذاكران فإذا أرادا أن يقوما قرأ عليهم عبد الله بن أبي سلمة سورة فإذا فرغ دعوا",
+      "translation": "ʿAbd Allāh ibn Abī Salama read a sūrah to the gathering that included Sulaymān ibn Yasār.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "The report says he read to them after their discussion; do not interpret this alone as formal studentship."
     }
   ]
 }
