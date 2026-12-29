@@ -19106,6 +19106,686 @@
           "notes": "Named in Ibn Saʿd's Meccan fourth-class section. Arabic transcription and independent corroboration remain pending."
         }
       ]
+    },
+    {
+      "id": "dawud-ibn-abd-alrahman-al-attar",
+      "names": [
+        {
+          "value": "داود بن عبد الرحمن العطار",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Dāwūd ibn ʿAbd al-Raḥmān al-ʿAṭṭār",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the fifth class of Mecca; generational assignment is left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "41–42",
+            "section": "Fifth class of the people of Mecca; Entry 1643",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan fifth-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "muslim-ibn-khalid-al-zanji",
+      "names": [
+        {
+          "value": "مسلم بن خالد بن سعيد بن جرجة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muslim ibn Khālid ibn Saʿīd ibn Jurja (al-Zanjī)",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the fifth class of Mecca; generational assignment is left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "42",
+            "section": "Fifth class of the people of Mecca; Entry 1644",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan fifth-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "muhammad-ibn-imran-al-hajabi",
+      "names": [
+        {
+          "value": "محمد بن عمران الحجبي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn ʿImrān al-Ḥajabī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the fifth class of Mecca; generational assignment is left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "43",
+            "section": "Fifth class of the people of Mecca; Entry 1645",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan fifth-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "muhammad-ibn-uthman-al-makhzumi",
+      "names": [
+        {
+          "value": "محمد بن عثمان المخزومي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn ʿUthmān al-Makhzūmī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the fifth class of Mecca; generational assignment is left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "43",
+            "section": "Fifth class of the people of Mecca; Entry 1646",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan fifth-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "yahya-ibn-sulaym-al-taifi",
+      "names": [
+        {
+          "value": "يحيى بن سليم الطائفي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Yaḥyā ibn Sulaym al-Ṭāʾifī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the fifth class of Mecca; generational assignment is left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "43",
+            "section": "Fifth class of the people of Mecca; Entry 1647",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan fifth-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "fudayl-ibn-iyad",
+      "names": [
+        {
+          "value": "الفضيل بن عياض التميمي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Fuḍayl ibn ʿIyāḍ al-Tamīmī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "probable",
+      "notes": "Generation assigned from the teacher relationship stated in the source; cross-check still required.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "43",
+            "section": "Fifth class of the people of Mecca; Entry 1648",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan fifth-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-raja",
+      "names": [
+        {
+          "value": "عبد الله بن رجاء",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Rajāʾ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the fifth class of Mecca; generational assignment is left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "43",
+            "section": "Fifth class of the people of Mecca; Entry 1649",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan fifth-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "bishr-ibn-al-sari",
+      "names": [
+        {
+          "value": "بشر بن السري",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Bishr ibn al-Sarī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the fifth class of Mecca; generational assignment is left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "43",
+            "section": "Fifth class of the people of Mecca; Entry 1650",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan fifth-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abd-al-majid-ibn-abd-al-aziz-abi-rawwad",
+      "names": [
+        {
+          "value": "عبد المجيد بن عبد العزيز بن أبي رواد",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Majīd ibn ʿAbd al-ʿAzīz ibn Abī Rawwād",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the fifth class of Mecca; generational assignment is left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "43",
+            "section": "Fifth class of the people of Mecca; Entry 1651",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan fifth-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-al-harith-al-makhzumi",
+      "names": [
+        {
+          "value": "عبد الله بن الحارث المخزومي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn al-Ḥārith al-Makhzūmī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the fifth class of Mecca; generational assignment is left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "43",
+            "section": "Fifth class of the people of Mecca; Entry 1652",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan fifth-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "hamza-ibn-al-harith",
+      "names": [
+        {
+          "value": "حمزة بن الحارث بن عمير",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ḥamza ibn al-Ḥārith ibn ʿUmayr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the fifth class of Mecca; generational assignment is left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "43",
+            "section": "Fifth class of the people of Mecca; Entry 1653",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan fifth-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-yazid-abu-abd-alrahman-al-muqri",
+      "names": [
+        {
+          "value": "عبد الله بن يزيد",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Yazīd (Abū ʿAbd al-Raḥmān al-Muqriʾ)",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the fifth class of Mecca; generational assignment is left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "43–44",
+            "section": "Fifth class of the people of Mecca; Entry 1654",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan fifth-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "uthman-ibn-al-yaman",
+      "names": [
+        {
+          "value": "عثمان بن اليمان بن هارون",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUthmān ibn al-Yamān ibn Hārūn",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the fifth class of Mecca; generational assignment is left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "44",
+            "section": "Fifth class of the people of Mecca; Entry 1655",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan fifth-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "muammal-ibn-ismail",
+      "names": [
+        {
+          "value": "مؤمل بن إسماعيل",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muʾammal ibn Ismāʿīl",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the fifth class of Mecca; generational assignment is left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "44",
+            "section": "Fifth class of the people of Mecca; Entry 1656",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan fifth-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "alaa-ibn-abd-al-jabbar-al-attar",
+      "names": [
+        {
+          "value": "العلاء بن عبد الجبار العطار",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-ʿAlāʾ ibn ʿAbd al-Jabbār al-ʿAṭṭār",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the fifth class of Mecca; generational assignment is left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "44",
+            "section": "Fifth class of the people of Mecca; Entry 1657",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan fifth-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "said-ibn-mansur",
+      "names": [
+        {
+          "value": "سعيد بن منصور",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Saʿīd ibn Manṣūr (Abū ʿUthmān)",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the fifth class of Mecca; generational assignment is left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "44",
+            "section": "Fifth class of the people of Mecca; Entry 1658",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan fifth-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "ahmad-ibn-muhammad-al-azraqi",
+      "names": [
+        {
+          "value": "أحمد بن محمد بن الوليد الأزرقي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Aḥmad ibn Muḥammad ibn al-Walīd al-Azraqī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the fifth class of Mecca; generational assignment is left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "44",
+            "section": "Fifth class of the people of Mecca; Entry 1659",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan fifth-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-al-zubayr-al-humaydi",
+      "names": [
+        {
+          "value": "عبد الله بن الزبير الحميدي المكي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn al-Zubayr al-Ḥumaydī al-Makkī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the fifth class of Mecca; generational assignment is left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "44",
+            "section": "Fifth class of the people of Mecca; Entry 1660",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan fifth-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "abd-al-karim-abu-umayya",
+      "names": [
+        {
+          "value": "عبد الكريم أبو أمية",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Karīm Abū Umayya",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "uncertain",
+      "identityStatus": "probable",
+      "notes": "Ibn Saʿd places this person in the fifth class of Mecca; generational assignment is left uncertain pending cross-check.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "41",
+            "section": "Fifth class of the people of Mecca; Named as the first study circle attended by Sufyān ibn ʿUyayna",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan fifth-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
+    },
+    {
+      "id": "mansur-ibn-al-mutamir",
+      "names": [
+        {
+          "value": "منصور بن المعتمر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Manṣūr ibn al-Muʿtamir",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "probable",
+      "notes": "Generation assigned from the teacher relationship stated in the source; cross-check still required.",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "43",
+            "section": "Fifth class of the people of Mecca; Named as a teacher of al-Fuḍayl ibn ʿIyāḍ",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Saʿd's Meccan fifth-class section. Arabic transcription and independent corroboration remain pending."
+        }
+      ]
     }
   ],
   "claims": [
@@ -27405,6 +28085,114 @@
       "status": "source_located",
       "confidence": "high",
       "reviewNotes": "Explicit statement in entry 1640. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-abd-al-karim-to-sufyan-circle",
+      "subjectId": "abd-al-karim-abu-umayya",
+      "objectId": "sufyan-ibn-uyayna",
+      "relationType": "explicit_study",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "41",
+        "section": "Fifth class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "Sufyān ibn ʿUyayna said the first study circle he attended was that of ʿAbd al-Karīm Abū Umayya, whom he sat with as a fifteen-year-old.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit first-circle attendance and sitting with the teacher; identity of ʿAbd al-Karīm Abū Umayya remains to be cross-checked. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-zuhri-met-sufyan-uyayna",
+      "subjectId": "al-zuhri",
+      "objectId": "sufyan-ibn-uyayna",
+      "relationType": "met",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "41",
+        "section": "Fifth class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "Sufyān ibn ʿUyayna met al-Zuhrī during the latter's visit to Mecca and asked him about hadith.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "The passage describes a direct encounter and question; al-Zuhrī did not answer the question, so this is not coded as a narration link. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-mansur-from-fudayl",
+      "subjectId": "mansur-ibn-al-mutamir",
+      "objectId": "fudayl-ibn-iyad",
+      "relationType": "heard_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "43",
+        "section": "Fifth class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "Al-Fuḍayl ibn ʿIyāḍ heard hadith from Manṣūr ibn al-Muʿtamir and others.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicitly stated in the biography of al-Fuḍayl. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-ismail-kathir-from-yahya-sulaym",
+      "subjectId": "ismail-ibn-kathir",
+      "objectId": "yahya-ibn-sulaym-al-taifi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "43",
+        "section": "Fifth class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "Yaḥyā ibn Sulaym narrated from Ismāʿīl ibn Kathīr.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit teacher list in entry 1647. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-abdullah-khuthaym-from-yahya-sulaym",
+      "subjectId": "abdullah-ibn-uthman-ibn-khuthaym",
+      "objectId": "yahya-ibn-sulaym-al-taifi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "43",
+        "section": "Fifth class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "Yaḥyā ibn Sulaym narrated from ʿAbd Allāh ibn Khuthaym.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "medium",
+      "reviewNotes": "The abbreviated name is provisionally matched to the fuller Meccan entry ʿAbd Allāh ibn ʿUthmān ibn Khuthaym; identity match requires review. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-sufyan-from-humaydi",
+      "subjectId": "sufyan-ibn-uyayna",
+      "objectId": "abdullah-ibn-al-zubayr-al-humaydi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "44",
+        "section": "Fifth class of the people of Mecca",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/602-classes-of-mecca"
+      },
+      "translation": "ʿAbd Allāh ibn al-Zubayr al-Ḥumaydī was the companion and transmitter of Sufyān ibn ʿUyayna.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Ibn Saʿd explicitly calls him Sufyān's companion and transmitter; the directional relationship is Sufyān to al-Ḥumaydī. Arabic transcription and independent corroboration remain pending."
     }
   ]
 }
