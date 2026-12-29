@@ -1,0 +1,361 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hxxish.github.io/timeline/schemas/research-record.schema.json",
+  "title": "The Living Timeline research record",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "people",
+    "sources",
+    "claims"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0"
+    },
+    "people": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/person"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source"
+      }
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/claim"
+      }
+    }
+  },
+  "$defs": {
+    "person": {
+      "type": "object",
+      "required": [
+        "id",
+        "names",
+        "generation",
+        "identityStatus"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9_-]*$"
+        },
+        "names": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "value",
+              "language"
+            ],
+            "properties": {
+              "value": {
+                "type": "string"
+              },
+              "language": {
+                "enum": [
+                  "ar",
+                  "en",
+                  "other"
+                ]
+              },
+              "kind": {
+                "enum": [
+                  "personal",
+                  "kunya",
+                  "laqab",
+                  "nisbah",
+                  "variant",
+                  "normalized"
+                ]
+              },
+              "sourceId": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "generation": {
+          "enum": [
+            "sahabi",
+            "tabii",
+            "atba_al_tabii",
+            "other",
+            "uncertain"
+          ]
+        },
+        "identityStatus": {
+          "enum": [
+            "identified",
+            "probable",
+            "homonym_unresolved",
+            "disputed"
+          ]
+        },
+        "death": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "value": {
+                "type": [
+                  "integer",
+                  "string",
+                  "null"
+                ]
+              },
+              "calendar": {
+                "enum": [
+                  "AH",
+                  "CE",
+                  "unknown"
+                ]
+              },
+              "precision": {
+                "enum": [
+                  "exact",
+                  "approximate",
+                  "range",
+                  "unknown"
+                ]
+              },
+              "sourceId": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "birth": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "value": {
+                "type": [
+                  "integer",
+                  "string",
+                  "null"
+                ]
+              },
+              "calendar": {
+                "enum": [
+                  "AH",
+                  "CE",
+                  "unknown"
+                ]
+              },
+              "precision": {
+                "enum": [
+                  "exact",
+                  "approximate",
+                  "range",
+                  "unknown"
+                ]
+              },
+              "sourceId": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "regions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "place": {
+                "type": "string"
+              },
+              "role": {
+                "enum": [
+                  "birth",
+                  "residence",
+                  "travel",
+                  "death",
+                  "unknown"
+                ]
+              },
+              "sourceId": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "id",
+        "author",
+        "title",
+        "sourceType"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "author": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "deathAH": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "sourceType": {
+          "enum": [
+            "classical_biography",
+            "rijal",
+            "hadith",
+            "history",
+            "modern_study",
+            "digital_edition"
+          ]
+        },
+        "editor": {
+          "type": "string"
+        },
+        "publisher": {
+          "type": "string"
+        },
+        "place": {
+          "type": "string"
+        },
+        "year": {
+          "type": "string"
+        },
+        "volumeCount": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "claim": {
+      "type": "object",
+      "required": [
+        "id",
+        "subjectId",
+        "objectId",
+        "relationType",
+        "sourceId",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "subjectId": {
+          "type": "string",
+          "description": "Teacher/source person for directional relations."
+        },
+        "objectId": {
+          "type": "string",
+          "description": "Student/recipient person for directional relations."
+        },
+        "relationType": {
+          "enum": [
+            "explicit_study",
+            "narrated_from",
+            "heard_from",
+            "met",
+            "corresponded_with",
+            "read_to",
+            "inferred",
+            "disputed",
+            "rejected"
+          ]
+        },
+        "sourceId": {
+          "type": "string"
+        },
+        "locator": {
+          "type": "object",
+          "properties": {
+            "volume": {
+              "type": [
+                "string",
+                "integer"
+              ]
+            },
+            "page": {
+              "type": [
+                "string",
+                "integer"
+              ]
+            },
+            "section": {
+              "type": "string"
+            },
+            "digitalUrl": {
+              "type": "string",
+              "format": "uri"
+            }
+          }
+        },
+        "arabicText": {
+          "type": "string"
+        },
+        "translation": {
+          "type": "string"
+        },
+        "wordingType": {
+          "enum": [
+            "direct",
+            "quoted_by_later_author",
+            "paraphrase",
+            "not_transcribed"
+          ]
+        },
+        "status": {
+          "enum": [
+            "unreviewed",
+            "source_located",
+            "transcribed",
+            "cross_checked",
+            "reviewed",
+            "disputed",
+            "rejected"
+          ]
+        },
+        "confidence": {
+          "enum": [
+            "high",
+            "medium",
+            "low",
+            "unknown"
+          ]
+        },
+        "reviewNotes": {
+          "type": "string"
+        },
+        "reviewedBy": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}
