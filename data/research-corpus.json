@@ -7410,6 +7410,238 @@
           "notes": "Named in Ibn Abī Ḥātim's entry for Nāfiʿ; identities with common names require cross-checking."
         }
       ]
+    },
+    {
+      "id": "thabit-ibn-abdullah-ibn-zubayr",
+      "names": [
+        {
+          "value": "ثابت بن عبد الله بن الزبير",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Thābit ibn ʿAbd Allāh ibn al-Zubayr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 328,
+            "section": "Third class of the Medinan Successors, entry thabit-ibn-abdullah-ibn-zubayr",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/634"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class Medinan section. Where no transmitter links are recorded, do not infer any."
+        }
+      ]
+    },
+    {
+      "id": "abu-bakr-ibn-abdullah-ibn-zubayr",
+      "names": [
+        {
+          "value": "أبو بكر بن عبد الله بن الزبير",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Bakr ibn ʿAbd Allāh ibn al-Zubayr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 328,
+            "section": "Third class of the Medinan Successors, entry abu-bakr-ibn-abdullah-ibn-zubayr",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/634"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class Medinan section. Where no transmitter links are recorded, do not infer any."
+        }
+      ]
+    },
+    {
+      "id": "hashim-ibn-abdullah-ibn-zubayr",
+      "names": [
+        {
+          "value": "هاشم بن عبد الله بن الزبير",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Hāshim ibn ʿAbd Allāh ibn al-Zubayr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 329,
+            "section": "Third class of the Medinan Successors, entry hashim-ibn-abdullah-ibn-zubayr",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/634"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class Medinan section. Where no transmitter links are recorded, do not infer any."
+        }
+      ]
+    },
+    {
+      "id": "amir-ibn-abdullah-ibn-zubayr",
+      "names": [
+        {
+          "value": "عامر بن عبد الله بن الزبير",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿĀmir ibn ʿAbd Allāh ibn al-Zubayr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 329,
+            "section": "Third class of the Medinan Successors, entry amir-ibn-abdullah-ibn-zubayr",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/634"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class Medinan section. Where no transmitter links are recorded, do not infer any."
+        }
+      ],
+      "notes": "Ibn Saʿd describes him as devout and virtuous, and as trustworthy and reliable, with only a few hadith."
+    },
+    {
+      "id": "muhammad-ibn-jafar-ibn-zubayr",
+      "names": [
+        {
+          "value": "محمد بن جعفر بن الزبير",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn Jaʿfar ibn al-Zubayr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 330,
+            "section": "Third class of the Medinan Successors, entry muhammad-ibn-jafar-ibn-zubayr",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/634"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class Medinan section. Where no transmitter links are recorded, do not infer any."
+        }
+      ]
+    },
+    {
+      "id": "abd-al-malik-ibn-abd-al-aziz-ibn-jurayj",
+      "names": [
+        {
+          "value": "عبد الملك بن عبد العزيز بن جريج",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Malik ibn ʿAbd al-ʿAzīz ibn Jurayj (Ibn Jurayj)",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 330,
+            "section": "Third class of the Medinan Successors, entry abd-al-malik-ibn-abd-al-aziz-ibn-jurayj",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/634"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class Medinan section. Where no transmitter links are recorded, do not infer any."
+        }
+      ]
+    },
+    {
+      "id": "al-walid-ibn-kathir",
+      "names": [
+        {
+          "value": "الوليد بن كثير",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Walīd ibn Kathīr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "page": 330,
+            "section": "Third class of the Medinan Successors, entry al-walid-ibn-kathir",
+            "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/634"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's third-class Medinan section. Where no transmitter links are recorded, do not infer any."
+        }
+      ]
     }
   ],
   "claims": [
@@ -11886,6 +12118,63 @@
       "status": "transcribed",
       "confidence": "high",
       "reviewNotes": "Direct teacher/student list in Ibn Abī Ḥātim. Links to ʿĀʾisha and Abū Saʿīd are additions to Ibn Saʿd's list; do not infer direct audition beyond the source's wording."
+    },
+    {
+      "id": "ibnsad-muhammad-jafar-from-ibn-ishaq",
+      "subjectId": "muhammad-ibn-jafar-ibn-zubayr",
+      "objectId": "muhammad-ibn-ishaq",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 330,
+        "section": "Entry 1012: Muḥammad ibn Jaʿfar ibn al-Zubayr",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/634"
+      },
+      "arabicText": "وقد روى محمد بن إسحاق عن محمد بن جعفر",
+      "translation": "Muḥammad ibn Isḥāq narrated from Muḥammad ibn Jaʿfar ibn al-Zubayr.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/student statement in Ibn Saʿd's third-class section."
+    },
+    {
+      "id": "ibnsad-ibn-jurayj-from-muhammad-jafar",
+      "subjectId": "muhammad-ibn-jafar-ibn-zubayr",
+      "objectId": "abd-al-malik-ibn-abd-al-aziz-ibn-jurayj",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 330,
+        "section": "Entry 1012: Muḥammad ibn Jaʿfar ibn al-Zubayr",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/634"
+      },
+      "arabicText": "وروى عنه أيضا ابن جريج والوليد بن كثير",
+      "translation": "Ibn Jurayj narrated from Muḥammad ibn Jaʿfar ibn al-Zubayr.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/student statement in Ibn Saʿd's third-class section."
+    },
+    {
+      "id": "ibnsad-walid-kathir-from-muhammad-jafar",
+      "subjectId": "muhammad-ibn-jafar-ibn-zubayr",
+      "objectId": "al-walid-ibn-kathir",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 330,
+        "section": "Entry 1012: Muḥammad ibn Jaʿfar ibn al-Zubayr",
+        "digitalUrl": "https://babelmadina.com/livre/s_ibnsad/634"
+      },
+      "arabicText": "وروى عنه أيضا ابن جريج والوليد بن كثير",
+      "translation": "Al-Walīd ibn Kathīr narrated from Muḥammad ibn Jaʿfar ibn al-Zubayr.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator/student statement in Ibn Saʿd's third-class section."
     }
   ]
 }
