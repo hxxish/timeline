@@ -5,8 +5,8 @@
     "tabii",
     "atba_al_tabii"
   ],
-  "status": "source_catalogue_started",
-  "note": "This file is the source catalogue foundation. No people or teacher-student claims are marked reviewed until extracted with exact locators and Arabic evidence.",
+  "status": "initial_source_extraction",
+  "note": "Initial source-located batch from Ibn Sa'd. Records are not yet cross-checked; do not publish them as reviewed. Arabic transcription and independent rijal corroboration are pending.",
   "sources": [
     {
       "id": "ibn-sad-tabaqat",
@@ -82,6 +82,700 @@
       "notes": "Later narrator synthesis; use as a finding aid and cross-check, not as a substitute for recording the earlier source cited."
     }
   ],
-  "people": [],
-  "claims": []
+  "people": [
+    {
+      "id": "abdurrahman-ibn-al-harith-ibn-hisham",
+      "names": [
+        {
+          "value": "عبد الرحمن بن الحارث بن هشام",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Raḥmān ibn al-Ḥārith ibn Hishām",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+    },
+    {
+      "id": "said-ibn-al-musayyab",
+      "names": [
+        {
+          "value": "سعيد بن المسيب",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Saʿīd ibn al-Musayyab",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+    },
+    {
+      "id": "urwa-ibn-al-zubayr",
+      "names": [
+        {
+          "value": "عروة بن الزبير",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUrwa ibn al-Zubayr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+    },
+    {
+      "id": "umar-ibn-al-khattab",
+      "names": [
+        {
+          "value": "عمر بن الخطاب",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUmar ibn al-Khaṭṭāb",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+    },
+    {
+      "id": "usama-ibn-zayd",
+      "names": [
+        {
+          "value": "أسامة بن زيد",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Usāma ibn Zayd",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+    },
+    {
+      "id": "abdullah-ibn-umar",
+      "names": [
+        {
+          "value": "عبد الله بن عمر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn ʿUmar",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+    },
+    {
+      "id": "jabir-ibn-abdullah",
+      "names": [
+        {
+          "value": "جابر بن عبد الله",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Jābir ibn ʿAbd Allāh",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+    },
+    {
+      "id": "abu-said-al-khudri",
+      "names": [
+        {
+          "value": "أبو سعيد الخدري",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Saʿīd al-Khudrī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+    },
+    {
+      "id": "rafi-ibn-khadij",
+      "names": [
+        {
+          "value": "رافع بن خديج",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Rāfiʿ ibn Khadīj",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+    },
+    {
+      "id": "abdullah-ibn-amr",
+      "names": [
+        {
+          "value": "عبد الله بن عمرو",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn ʿAmr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+    },
+    {
+      "id": "abu-hurayra",
+      "names": [
+        {
+          "value": "أبو هريرة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Hurayra",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+    },
+    {
+      "id": "salama-ibn-al-akwa",
+      "names": [
+        {
+          "value": "سلمة بن الأكوع",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Salama ibn al-Akwaʿ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+    },
+    {
+      "id": "abdullah-ibn-abbas",
+      "names": [
+        {
+          "value": "عبد الله بن عباس",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn ʿAbbās",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+    },
+    {
+      "id": "aisha-bint-abi-bakr",
+      "names": [
+        {
+          "value": "عائشة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿĀʾisha",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+    },
+    {
+      "id": "umm-salama",
+      "names": [
+        {
+          "value": "أم سلمة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Umm Salama",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+    },
+    {
+      "id": "maymuna-bint-al-harith",
+      "names": [
+        {
+          "value": "ميمونة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Maymūna",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+    },
+    {
+      "id": "zayd-ibn-thabit",
+      "names": [
+        {
+          "value": "زيد بن ثابت",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Zayd ibn Thābit",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+    },
+    {
+      "id": "abdurrahman-ibn-abd-al-qari",
+      "names": [
+        {
+          "value": "عبد الرحمن بن عبد القاري",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Raḥmān ibn ʿAbd al-Qārī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+    },
+    {
+      "id": "bashir-ibn-abi-masud",
+      "names": [
+        {
+          "value": "بشير بن أبي مسعود الأنصاري",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Bashīr ibn Abī Masʿūd al-Anṣārī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+    },
+    {
+      "id": "zubayd-ibn-al-salt",
+      "names": [
+        {
+          "value": "زبيد بن الصلت",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Zubayd ibn al-Ṣalt",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+    },
+    {
+      "id": "yahya-ibn-abd-al-rahman-ibn-hatib",
+      "names": [
+        {
+          "value": "يحيى بن عبد الرحمن بن حاطب",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Yaḥyā ibn ʿAbd al-Raḥmān ibn Ḥāṭib",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+    },
+    {
+      "id": "jumhan",
+      "names": [
+        {
+          "value": "جمهان",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Jumhān",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "notes": "Included from Ibn Saʿd, al-Ṭabaqāt al-Kubrā. This record is source-located; biographical details and identity cross-checks remain pending."
+    }
+  ],
+  "claims": [
+    {
+      "id": "ibnsad-urwa-from-zayd-ibn-thabit",
+      "subjectId": "zayd-ibn-thabit",
+      "objectId": "urwa-ibn-al-zubayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 136,
+        "section": "The second class of the Successors of Medina",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+      },
+      "translation": "Ibn Saʿd states that ʿUrwa related from Zayd ibn Thābit.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator-source listing in Ibn Saʿd; Arabic wording should be transcribed from the Arabic view and independently cross-checked."
+    },
+    {
+      "id": "ibnsad-urwa-from-usama-ibn-zayd",
+      "subjectId": "usama-ibn-zayd",
+      "objectId": "urwa-ibn-al-zubayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 136,
+        "section": "The second class of the Successors of Medina",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+      },
+      "translation": "Ibn Saʿd includes Usāma ibn Zayd among those from whom ʿUrwa related.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator-source listing in Ibn Saʿd; Arabic wording and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-urwa-from-abdullah-ibn-umar",
+      "subjectId": "abdullah-ibn-umar",
+      "objectId": "urwa-ibn-al-zubayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 136,
+        "section": "The second class of the Successors of Medina",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+      },
+      "translation": "Ibn Saʿd includes ʿAbd Allāh ibn ʿUmar among those from whom ʿUrwa related.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator-source listing in Ibn Saʿd; Arabic wording and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-urwa-from-jabir-ibn-abdullah",
+      "subjectId": "jabir-ibn-abdullah",
+      "objectId": "urwa-ibn-al-zubayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 136,
+        "section": "The second class of the Successors of Medina",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+      },
+      "translation": "Ibn Saʿd includes Jābir ibn ʿAbd Allāh among those from whom ʿUrwa related.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator-source listing in Ibn Saʿd; Arabic wording and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-urwa-from-abu-said-al-khudri",
+      "subjectId": "abu-said-al-khudri",
+      "objectId": "urwa-ibn-al-zubayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 136,
+        "section": "The second class of the Successors of Medina",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+      },
+      "translation": "Ibn Saʿd includes Abū Saʿīd al-Khudrī among those from whom ʿUrwa related.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator-source listing in Ibn Saʿd; Arabic wording and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-urwa-from-rafi-ibn-khadij",
+      "subjectId": "rafi-ibn-khadij",
+      "objectId": "urwa-ibn-al-zubayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 136,
+        "section": "The second class of the Successors of Medina",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+      },
+      "translation": "Ibn Saʿd includes Rāfiʿ ibn Khadīj among those from whom ʿUrwa related.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator-source listing in Ibn Saʿd; Arabic wording and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-urwa-from-abdullah-ibn-amr",
+      "subjectId": "abdullah-ibn-amr",
+      "objectId": "urwa-ibn-al-zubayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 136,
+        "section": "The second class of the Successors of Medina",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+      },
+      "translation": "Ibn Saʿd includes ʿAbd Allāh ibn ʿAmr among those from whom ʿUrwa related.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator-source listing in Ibn Saʿd; Arabic wording and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-urwa-from-abu-hurayra",
+      "subjectId": "abu-hurayra",
+      "objectId": "urwa-ibn-al-zubayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 136,
+        "section": "The second class of the Successors of Medina",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+      },
+      "translation": "Ibn Saʿd includes Abū Hurayra among those from whom ʿUrwa related.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator-source listing in Ibn Saʿd; Arabic wording and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-urwa-from-salama-ibn-al-akwa",
+      "subjectId": "salama-ibn-al-akwa",
+      "objectId": "urwa-ibn-al-zubayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 136,
+        "section": "The second class of the Successors of Medina",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+      },
+      "translation": "Ibn Saʿd includes Salama ibn al-Akwaʿ among those from whom ʿUrwa related.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator-source listing in Ibn Saʿd; Arabic wording and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-urwa-from-abdullah-ibn-abbas",
+      "subjectId": "abdullah-ibn-abbas",
+      "objectId": "urwa-ibn-al-zubayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 136,
+        "section": "The second class of the Successors of Medina",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+      },
+      "translation": "Ibn Saʿd includes ʿAbd Allāh ibn ʿAbbās among those from whom ʿUrwa related.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator-source listing in Ibn Saʿd; Arabic wording and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-urwa-from-aisha-bint-abi-bakr",
+      "subjectId": "aisha-bint-abi-bakr",
+      "objectId": "urwa-ibn-al-zubayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 136,
+        "section": "The second class of the Successors of Medina",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+      },
+      "translation": "Ibn Saʿd includes ʿĀʾisha among those from whom ʿUrwa related.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator-source listing in Ibn Saʿd; Arabic wording and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-urwa-from-umm-salama",
+      "subjectId": "umm-salama",
+      "objectId": "urwa-ibn-al-zubayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 136,
+        "section": "The second class of the Successors of Medina",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+      },
+      "translation": "Ibn Saʿd includes Umm Salama among those from whom ʿUrwa related.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator-source listing in Ibn Saʿd; Arabic wording and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-urwa-from-maymuna-bint-al-harith",
+      "subjectId": "maymuna-bint-al-harith",
+      "objectId": "urwa-ibn-al-zubayr",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 136,
+        "section": "The second class of the Successors of Medina",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/507-urwa-al-qasim-salim"
+      },
+      "translation": "Ibn Saʿd includes Maymūna among those from whom ʿUrwa related.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit narrator-source listing in Ibn Saʿd; Arabic wording and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-umar-from-abdurrahman-ibn-al-harith",
+      "subjectId": "umar-ibn-al-khattab",
+      "objectId": "abdurrahman-ibn-al-harith-ibn-hisham",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 5,
+        "page": 3,
+        "section": "The first class of the Successors of Medina",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/501-born-in-the-prophets-time"
+      },
+      "translation": "Ibn Saʿd states that ʿAbd al-Raḥmān ibn al-Ḥārith related from ʿUmar ibn al-Khaṭṭāb.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit statement in the biography; Arabic wording and independent corroboration remain pending."
+    }
+  ]
 }
