@@ -3437,6 +3437,171 @@
           "notes": "Individual entry in Ibn Saʿd's continuation of the second class of Medinan Successors."
         }
       ]
+    },
+    {
+      "id": "sulayman-ibn-abi-hathma",
+      "names": [
+        {
+          "value": "سليمان بن أبي حثمة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-hajar-tahdhib"
+        },
+        {
+          "value": "Sulaymān ibn Abī Ḥathma",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-hajar-tahdhib"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-hajar-tahdhib",
+          "locator": {
+            "volume": 15,
+            "page": 93,
+            "section": "Entry 8488: Abū Bakr ibn Sulaymān ibn Abī Ḥathma",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/1278/p/11915"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Ḥajar's later synthesis as a source for Abū Bakr ibn Sulaymān."
+        }
+      ]
+    },
+    {
+      "id": "al-shifa-bint-abdullah",
+      "names": [
+        {
+          "value": "الشفاء بنت عبد الله",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-hajar-tahdhib"
+        },
+        {
+          "value": "al-Shifāʾ bint ʿAbd Allāh",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-hajar-tahdhib"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-hajar-tahdhib",
+          "locator": {
+            "volume": 15,
+            "page": 93,
+            "section": "Entry 8488: Abū Bakr ibn Sulaymān ibn Abī Ḥathma",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/1278/p/11915"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Ḥajar's later synthesis as a source for Abū Bakr ibn Sulaymān."
+        }
+      ]
+    },
+    {
+      "id": "said-ibn-zayd",
+      "names": [
+        {
+          "value": "سعيد بن زيد",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-hajar-tahdhib"
+        },
+        {
+          "value": "Saʿīd ibn Zayd",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-hajar-tahdhib"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-hajar-tahdhib",
+          "locator": {
+            "volume": 15,
+            "page": 93,
+            "section": "Entry 8488: Abū Bakr ibn Sulaymān ibn Abī Ḥathma",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/1278/p/11915"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Ḥajar's later synthesis as a source for Abū Bakr ibn Sulaymān."
+        }
+      ]
+    },
+    {
+      "id": "hafsa-bint-umar",
+      "names": [
+        {
+          "value": "حفصة بنت عمر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-hajar-tahdhib"
+        },
+        {
+          "value": "Ḥafṣa bint ʿUmar",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-hajar-tahdhib"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-hajar-tahdhib",
+          "locator": {
+            "volume": 15,
+            "page": 93,
+            "section": "Entry 8488: Abū Bakr ibn Sulaymān ibn Abī Ḥathma",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/1278/p/11915"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Ḥajar's later synthesis as a source for Abū Bakr ibn Sulaymān."
+        }
+      ]
+    },
+    {
+      "id": "hakim-ibn-hizam",
+      "names": [
+        {
+          "value": "حكيم بن حزام",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-hajar-tahdhib"
+        },
+        {
+          "value": "Ḥakīm ibn Ḥizām",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-hajar-tahdhib"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-hajar-tahdhib",
+          "locator": {
+            "volume": 15,
+            "page": 93,
+            "section": "Entry 8488: Abū Bakr ibn Sulaymān ibn Abī Ḥathma",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/1278/p/11915"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Named in Ibn Ḥajar's later synthesis as a source for Abū Bakr ibn Sulaymān."
+        }
+      ]
     }
   ],
   "claims": [
@@ -5857,7 +6022,155 @@
       "wordingType": "direct",
       "status": "transcribed",
       "confidence": "high",
-      "reviewNotes": "Explicit source/student relationship statement in Ibn Saʿd."
+      "reviewNotes": "Explicit source/student relationship statement in Ibn Saʿd.",
+      "corroborations": [
+        {
+          "sourceId": "ibn-hajar-tahdhib",
+          "locator": {
+            "volume": 15,
+            "page": 93,
+            "section": "Entry 8488",
+            "digitalUrl": "https://qurangallery.com/maktabah/book/1278/p/11915"
+          },
+          "arabicText": "وعنه: الزهري",
+          "wordingType": "direct",
+          "status": "cross_checked",
+          "notes": "Ibn Ḥajar independently lists al-Zuhrī among those who narrated from Abū Bakr ibn Sulaymān."
+        }
+      ]
+    },
+    {
+      "id": "ibnhajar-abu-bakr-sulayman-from-sulayman-ibn-abi-hathma",
+      "subjectId": "sulayman-ibn-abi-hathma",
+      "objectId": "abu-bakr-ibn-sulayman-ibn-abi-hathma",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-hajar-tahdhib",
+      "locator": {
+        "volume": 15,
+        "page": 93,
+        "section": "Entry 8488: Abū Bakr ibn Sulaymān ibn Abī Ḥathma",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/1278/p/11915"
+      },
+      "arabicText": "روى عن أبيه، وجدته الشفاء، وسعيد بن زيد بن عمرو، وعبد الله وحفصة ابني عمر بن الخطاب، وحكيم بن حزام، وأبي هريرة",
+      "translation": "Ibn Ḥajar lists his father, Sulaymān ibn Abī Ḥathma among Abū Bakr ibn Sulaymān's sources.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Later synthesis in Tahdhīb al-Tahdhīb. Keep this separate from Ibn Saʿd's earlier list, which explicitly names Saʿd ibn Abī Waqqāṣ; no contradiction is inferred from omissions."
+    },
+    {
+      "id": "ibnhajar-abu-bakr-sulayman-from-al-shifa-bint-abdullah",
+      "subjectId": "al-shifa-bint-abdullah",
+      "objectId": "abu-bakr-ibn-sulayman-ibn-abi-hathma",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-hajar-tahdhib",
+      "locator": {
+        "volume": 15,
+        "page": 93,
+        "section": "Entry 8488: Abū Bakr ibn Sulaymān ibn Abī Ḥathma",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/1278/p/11915"
+      },
+      "arabicText": "روى عن أبيه، وجدته الشفاء، وسعيد بن زيد بن عمرو، وعبد الله وحفصة ابني عمر بن الخطاب، وحكيم بن حزام، وأبي هريرة",
+      "translation": "Ibn Ḥajar lists his grandmother al-Shifāʾ among Abū Bakr ibn Sulaymān's sources.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Later synthesis in Tahdhīb al-Tahdhīb. Keep this separate from Ibn Saʿd's earlier list, which explicitly names Saʿd ibn Abī Waqqāṣ; no contradiction is inferred from omissions."
+    },
+    {
+      "id": "ibnhajar-abu-bakr-sulayman-from-said-ibn-zayd",
+      "subjectId": "said-ibn-zayd",
+      "objectId": "abu-bakr-ibn-sulayman-ibn-abi-hathma",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-hajar-tahdhib",
+      "locator": {
+        "volume": 15,
+        "page": 93,
+        "section": "Entry 8488: Abū Bakr ibn Sulaymān ibn Abī Ḥathma",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/1278/p/11915"
+      },
+      "arabicText": "روى عن أبيه، وجدته الشفاء، وسعيد بن زيد بن عمرو، وعبد الله وحفصة ابني عمر بن الخطاب، وحكيم بن حزام، وأبي هريرة",
+      "translation": "Ibn Ḥajar lists Saʿīd ibn Zayd ibn ʿAmr among Abū Bakr ibn Sulaymān's sources.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Later synthesis in Tahdhīb al-Tahdhīb. Keep this separate from Ibn Saʿd's earlier list, which explicitly names Saʿd ibn Abī Waqqāṣ; no contradiction is inferred from omissions."
+    },
+    {
+      "id": "ibnhajar-abu-bakr-sulayman-from-abdullah-ibn-umar",
+      "subjectId": "abdullah-ibn-umar",
+      "objectId": "abu-bakr-ibn-sulayman-ibn-abi-hathma",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-hajar-tahdhib",
+      "locator": {
+        "volume": 15,
+        "page": 93,
+        "section": "Entry 8488: Abū Bakr ibn Sulaymān ibn Abī Ḥathma",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/1278/p/11915"
+      },
+      "arabicText": "روى عن أبيه، وجدته الشفاء، وسعيد بن زيد بن عمرو، وعبد الله وحفصة ابني عمر بن الخطاب، وحكيم بن حزام، وأبي هريرة",
+      "translation": "Ibn Ḥajar lists ʿAbd Allāh ibn ʿUmar among Abū Bakr ibn Sulaymān's sources.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Later synthesis in Tahdhīb al-Tahdhīb. Keep this separate from Ibn Saʿd's earlier list, which explicitly names Saʿd ibn Abī Waqqāṣ; no contradiction is inferred from omissions."
+    },
+    {
+      "id": "ibnhajar-abu-bakr-sulayman-from-hafsa-bint-umar",
+      "subjectId": "hafsa-bint-umar",
+      "objectId": "abu-bakr-ibn-sulayman-ibn-abi-hathma",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-hajar-tahdhib",
+      "locator": {
+        "volume": 15,
+        "page": 93,
+        "section": "Entry 8488: Abū Bakr ibn Sulaymān ibn Abī Ḥathma",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/1278/p/11915"
+      },
+      "arabicText": "روى عن أبيه، وجدته الشفاء، وسعيد بن زيد بن عمرو، وعبد الله وحفصة ابني عمر بن الخطاب، وحكيم بن حزام، وأبي هريرة",
+      "translation": "Ibn Ḥajar lists Ḥafṣa bint ʿUmar among Abū Bakr ibn Sulaymān's sources.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Later synthesis in Tahdhīb al-Tahdhīb. Keep this separate from Ibn Saʿd's earlier list, which explicitly names Saʿd ibn Abī Waqqāṣ; no contradiction is inferred from omissions."
+    },
+    {
+      "id": "ibnhajar-abu-bakr-sulayman-from-hakim-ibn-hizam",
+      "subjectId": "hakim-ibn-hizam",
+      "objectId": "abu-bakr-ibn-sulayman-ibn-abi-hathma",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-hajar-tahdhib",
+      "locator": {
+        "volume": 15,
+        "page": 93,
+        "section": "Entry 8488: Abū Bakr ibn Sulaymān ibn Abī Ḥathma",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/1278/p/11915"
+      },
+      "arabicText": "روى عن أبيه، وجدته الشفاء، وسعيد بن زيد بن عمرو، وعبد الله وحفصة ابني عمر بن الخطاب، وحكيم بن حزام، وأبي هريرة",
+      "translation": "Ibn Ḥajar lists Ḥakīm ibn Ḥizām among Abū Bakr ibn Sulaymān's sources.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Later synthesis in Tahdhīb al-Tahdhīb. Keep this separate from Ibn Saʿd's earlier list, which explicitly names Saʿd ibn Abī Waqqāṣ; no contradiction is inferred from omissions."
+    },
+    {
+      "id": "ibnhajar-abu-bakr-sulayman-from-abu-hurayra",
+      "subjectId": "abu-hurayra",
+      "objectId": "abu-bakr-ibn-sulayman-ibn-abi-hathma",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-hajar-tahdhib",
+      "locator": {
+        "volume": 15,
+        "page": 93,
+        "section": "Entry 8488: Abū Bakr ibn Sulaymān ibn Abī Ḥathma",
+        "digitalUrl": "https://qurangallery.com/maktabah/book/1278/p/11915"
+      },
+      "arabicText": "روى عن أبيه، وجدته الشفاء، وسعيد بن زيد بن عمرو، وعبد الله وحفصة ابني عمر بن الخطاب، وحكيم بن حزام، وأبي هريرة",
+      "translation": "Ibn Ḥajar lists Abū Hurayra among Abū Bakr ibn Sulaymān's sources.",
+      "wordingType": "direct",
+      "status": "transcribed",
+      "confidence": "high",
+      "reviewNotes": "Later synthesis in Tahdhīb al-Tahdhīb. Keep this separate from Ibn Saʿd's earlier list, which explicitly names Saʿd ibn Abī Waqqāṣ; no contradiction is inferred from omissions."
     }
   ]
 }
