@@ -15144,6 +15144,70 @@
           "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section; retain source-specific judgements about reliability."
         }
       ]
+    },
+    {
+      "id": "abd-al-majid-ibn-abi-ubayd",
+      "names": [
+        {
+          "value": "عبد المجيد بن أبي عبس بن محمد بن أبي عبس",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Majīd ibn Abī ʿAbs ibn Muḥammad ibn Abī ʿAbs",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Entry 1405: ʿAbd al-Majīd ibn Abī ʿAbs",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section."
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-al-harith-ibn-al-fadl",
+      "names": [
+        {
+          "value": "عبد الله بن الحارث بن الفضل بن الحارث بن عمير",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn al-Ḥārith ibn al-Faḍl ibn al-Ḥārith ibn ʿUmayr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 5,
+            "section": "Entry 1406: ʿAbd Allāh ibn al-Ḥārith ibn al-Faḍl",
+            "digitalUrl": "https://tafheemulquran.net/library/books/shamela-book-1686/chapters/27261"
+          },
+          "status": "source_located",
+          "wordingType": "not_transcribed",
+          "notes": "Individual entry in Ibn Saʿd's sixth-class Medinan section."
+        }
+      ]
     }
   ],
   "claims": [
