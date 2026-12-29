@@ -22492,6 +22492,426 @@
           "notes": "Entry located in Ibn Saʿd. Printed page and full transcription remain to be collated."
         }
       ]
+    },
+    {
+      "id": "tariq-ibn-shihab",
+      "names": [
+        {
+          "value": "طارق بن شهاب",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ṭāriq ibn Shihāb",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text."
+    },
+    {
+      "id": "qays-ibn-abi-hazim",
+      "names": [
+        {
+          "value": "قيس بن أبي حازم",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Qays ibn Abī Ḥāzim",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text."
+    },
+    {
+      "id": "rafi-ibn-abi-rafi",
+      "names": [
+        {
+          "value": "رافع بن أبي رافع",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Rāfiʿ ibn Abī Rāfiʿ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text."
+    },
+    {
+      "id": "suwayd-ibn-ghafala",
+      "names": [
+        {
+          "value": "سويد بن غفلة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Suwayd ibn Ghafala",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text."
+    },
+    {
+      "id": "al-aswad-ibn-yazid",
+      "names": [
+        {
+          "value": "الأسود بن يزيد",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Aswad ibn Yazīd",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text."
+    },
+    {
+      "id": "masruq-ibn-al-ajda",
+      "names": [
+        {
+          "value": "مسروق بن الأجدع",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Masrūq ibn al-Ajdaʿ",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text."
+    },
+    {
+      "id": "khabbab-ibn-al-aratt",
+      "names": [
+        {
+          "value": "خباب بن الأرت",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Khabbāb ibn al-Aratt",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text."
+    },
+    {
+      "id": "khalid-ibn-al-walid",
+      "names": [
+        {
+          "value": "خالد بن الوليد",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Khālid ibn al-Walīd",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text."
+    },
+    {
+      "id": "hudhayfa-ibn-al-yaman",
+      "names": [
+        {
+          "value": "حذيفة بن اليمان",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ḥudhayfa ibn al-Yamān",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text."
+    },
+    {
+      "id": "uqba-ibn-amir",
+      "names": [
+        {
+          "value": "عقبة بن عامر",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUqba ibn ʿĀmir",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text."
+    },
+    {
+      "id": "jarir-ibn-abdullah",
+      "names": [
+        {
+          "value": "جرير بن عبد الله",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Jarīr ibn ʿAbd Allāh",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text."
+    },
+    {
+      "id": "adi-ibn-amira",
+      "names": [
+        {
+          "value": "عدي بن عميرة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAdī ibn ʿAmīra",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text."
+    },
+    {
+      "id": "salman-al-farisi",
+      "names": [
+        {
+          "value": "سلمان الفارسي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Salmān al-Fārisī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text."
+    },
+    {
+      "id": "abu-musa-al-ashari",
+      "names": [
+        {
+          "value": "أبو موسى الأشعري",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Mūsā al-Ashʿarī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text."
+    },
+    {
+      "id": "muadh-ibn-jabal",
+      "names": [
+        {
+          "value": "معاذ بن جبل",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muʿādh ibn Jabal",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "sahabi",
+      "identityStatus": "identified",
+      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text."
+    },
+    {
+      "id": "ubayd-ibn-umayr",
+      "names": [
+        {
+          "value": "عبيد بن عمير",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUbayd ibn ʿUmayr",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text."
+    },
+    {
+      "id": "abd-al-rahman-ibn-yazid",
+      "names": [
+        {
+          "value": "عبد الرحمن بن يزيد",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd al-Raḥmān ibn Yazīd",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text."
+    },
+    {
+      "id": "ibrahim-al-nakhai",
+      "names": [
+        {
+          "value": "إبراهيم النخعي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ibrāhīm al-Nakhaʿī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text."
+    },
+    {
+      "id": "alqama-ibn-qays",
+      "names": [
+        {
+          "value": "علقمة بن قيس",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAlqama ibn Qays",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text."
+    },
+    {
+      "id": "abu-abd-al-rahman-al-sulami",
+      "names": [
+        {
+          "value": "أبو عبد الرحمن السلمي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū ʿAbd al-Raḥmān al-Sulamī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text."
+    },
+    {
+      "id": "amr-ibn-maymun",
+      "names": [
+        {
+          "value": "عمرو بن ميمون",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAmr ibn Maymūn",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "tabii",
+      "identityStatus": "identified",
+      "notes": "Identified in Ibn Saʿd's Kufan biographies; source-specific status and any uncertainty should be reviewed against the Arabic text."
     }
   ],
   "claims": [
@@ -31817,6 +32237,816 @@
       "status": "source_located",
       "confidence": "high",
       "reviewNotes": "Directly stated in Ibn Saʿd's entry. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-abu-bakr-al-siddiq-to-tariq-ibn-shihab",
+      "subjectId": "abu-bakr-al-siddiq",
+      "objectId": "tariq-ibn-shihab",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "131",
+        "section": "The first class of al-Kūfa, pp. 131–133",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Ṭāriq ibn Shihāb related from Abū Bakr al-Ṣiddīq.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-umar-ibn-al-khattab-to-tariq-ibn-shihab",
+      "subjectId": "umar-ibn-al-khattab",
+      "objectId": "tariq-ibn-shihab",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "131",
+        "section": "The first class of al-Kūfa, pp. 131–133",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Ṭāriq ibn Shihāb related from ʿUmar ibn al-Khaṭṭāb.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-uthman-ibn-affan-to-tariq-ibn-shihab",
+      "subjectId": "uthman-ibn-affan",
+      "objectId": "tariq-ibn-shihab",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "131",
+        "section": "The first class of al-Kūfa, pp. 131–133",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Ṭāriq ibn Shihāb related from ʿUthmān ibn ʿAffān.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-ali-ibn-abi-talib-to-tariq-ibn-shihab",
+      "subjectId": "ali-ibn-abi-talib",
+      "objectId": "tariq-ibn-shihab",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "131",
+        "section": "The first class of al-Kūfa, pp. 131–133",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Ṭāriq ibn Shihāb related from ʿAlī ibn Abī Ṭālib.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-abdullah-ibn-masud-to-tariq-ibn-shihab",
+      "subjectId": "abdullah-ibn-masud",
+      "objectId": "tariq-ibn-shihab",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "131",
+        "section": "The first class of al-Kūfa, pp. 131–133",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Ṭāriq ibn Shihāb related from ʿAbd Allāh ibn Masʿūd.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-khalid-ibn-al-walid-to-tariq-ibn-shihab",
+      "subjectId": "khalid-ibn-al-walid",
+      "objectId": "tariq-ibn-shihab",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "131",
+        "section": "The first class of al-Kūfa, pp. 131–133",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Ṭāriq ibn Shihāb related from Khālid ibn al-Walīd.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-hudhayfa-ibn-al-yaman-to-tariq-ibn-shihab",
+      "subjectId": "hudhayfa-ibn-al-yaman",
+      "objectId": "tariq-ibn-shihab",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "131",
+        "section": "The first class of al-Kūfa, pp. 131–133",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Ṭāriq ibn Shihāb related from Ḥudhayfa ibn al-Yamān.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-salman-al-farisi-to-tariq-ibn-shihab",
+      "subjectId": "salman-al-farisi",
+      "objectId": "tariq-ibn-shihab",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "131",
+        "section": "The first class of al-Kūfa, pp. 131–133",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Ṭāriq ibn Shihāb related from Salmān al-Fārisī.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-abu-musa-al-ashari-to-tariq-ibn-shihab",
+      "subjectId": "abu-musa-al-ashari",
+      "objectId": "tariq-ibn-shihab",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "131",
+        "section": "The first class of al-Kūfa, pp. 131–133",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Ṭāriq ibn Shihāb related from Abū Mūsā al-Ashʿarī.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-abu-said-al-khudri-to-tariq-ibn-shihab",
+      "subjectId": "abu-said-al-khudri",
+      "objectId": "tariq-ibn-shihab",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "131",
+        "section": "The first class of al-Kūfa, pp. 131–133",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Ṭāriq ibn Shihāb related from Abū Saʿīd al-Khudrī.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-abu-bakr-al-siddiq-to-qays-ibn-abi-hazim",
+      "subjectId": "abu-bakr-al-siddiq",
+      "objectId": "qays-ibn-abi-hazim",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "131",
+        "section": "The first class of al-Kūfa, pp. 131–133",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Qays ibn Abī Ḥāzim related from Abū Bakr al-Ṣiddīq.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-umar-ibn-al-khattab-to-qays-ibn-abi-hazim",
+      "subjectId": "umar-ibn-al-khattab",
+      "objectId": "qays-ibn-abi-hazim",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "131",
+        "section": "The first class of al-Kūfa, pp. 131–133",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Qays ibn Abī Ḥāzim related from ʿUmar ibn al-Khaṭṭāb.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-uthman-ibn-affan-to-qays-ibn-abi-hazim",
+      "subjectId": "uthman-ibn-affan",
+      "objectId": "qays-ibn-abi-hazim",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "131",
+        "section": "The first class of al-Kūfa, pp. 131–133",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Qays ibn Abī Ḥāzim related from ʿUthmān ibn ʿAffān.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-ali-ibn-abi-talib-to-qays-ibn-abi-hazim",
+      "subjectId": "ali-ibn-abi-talib",
+      "objectId": "qays-ibn-abi-hazim",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "131",
+        "section": "The first class of al-Kūfa, pp. 131–133",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Qays ibn Abī Ḥāzim related from ʿAlī ibn Abī Ṭālib.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-talha-ibn-ubaydullah-to-qays-ibn-abi-hazim",
+      "subjectId": "talha-ibn-ubayd-allah",
+      "objectId": "qays-ibn-abi-hazim",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "131",
+        "section": "The first class of al-Kūfa, pp. 131–133",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Qays ibn Abī Ḥāzim related from Ṭalḥa ibn ʿUbayd Allāh.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-zubayr-ibn-al-awwam-to-qays-ibn-abi-hazim",
+      "subjectId": "zubayr-ibn-al-awwam",
+      "objectId": "qays-ibn-abi-hazim",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "131",
+        "section": "The first class of al-Kūfa, pp. 131–133",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Qays ibn Abī Ḥāzim related from al-Zubayr ibn al-ʿAwwām.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-sad-ibn-abi-waqqas-to-qays-ibn-abi-hazim",
+      "subjectId": "sad-ibn-abi-waqqas",
+      "objectId": "qays-ibn-abi-hazim",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "131",
+        "section": "The first class of al-Kūfa, pp. 131–133",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Qays ibn Abī Ḥāzim related from Saʿd ibn Abī Waqqāṣ.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-abdullah-ibn-masud-to-qays-ibn-abi-hazim",
+      "subjectId": "abdullah-ibn-masud",
+      "objectId": "qays-ibn-abi-hazim",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "131",
+        "section": "The first class of al-Kūfa, pp. 131–133",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Qays ibn Abī Ḥāzim related from ʿAbd Allāh ibn Masʿūd.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-khabbab-ibn-al-aratt-to-qays-ibn-abi-hazim",
+      "subjectId": "khabbab-ibn-al-aratt",
+      "objectId": "qays-ibn-abi-hazim",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "131",
+        "section": "The first class of al-Kūfa, pp. 131–133",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Qays ibn Abī Ḥāzim related from Khabbāb ibn al-Aratt.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-khalid-ibn-al-walid-to-qays-ibn-abi-hazim",
+      "subjectId": "khalid-ibn-al-walid",
+      "objectId": "qays-ibn-abi-hazim",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "131",
+        "section": "The first class of al-Kūfa, pp. 131–133",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Qays ibn Abī Ḥāzim related from Khālid ibn al-Walīd.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-hudhayfa-ibn-al-yaman-to-qays-ibn-abi-hazim",
+      "subjectId": "hudhayfa-ibn-al-yaman",
+      "objectId": "qays-ibn-abi-hazim",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "131",
+        "section": "The first class of al-Kūfa, pp. 131–133",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Qays ibn Abī Ḥāzim related from Ḥudhayfa ibn al-Yamān.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-abu-hurayra-to-qays-ibn-abi-hazim",
+      "subjectId": "abu-hurayra",
+      "objectId": "qays-ibn-abi-hazim",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "131",
+        "section": "The first class of al-Kūfa, pp. 131–133",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Qays ibn Abī Ḥāzim related from Abū Hurayra.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-uqba-ibn-amir-to-qays-ibn-abi-hazim",
+      "subjectId": "uqba-ibn-amir",
+      "objectId": "qays-ibn-abi-hazim",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "131",
+        "section": "The first class of al-Kūfa, pp. 131–133",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Qays ibn Abī Ḥāzim related from ʿUqba ibn ʿĀmir.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-jarir-ibn-abdullah-to-qays-ibn-abi-hazim",
+      "subjectId": "jarir-ibn-abdullah",
+      "objectId": "qays-ibn-abi-hazim",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "131",
+        "section": "The first class of al-Kūfa, pp. 131–133",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Qays ibn Abī Ḥāzim related from Jarīr ibn ʿAbd Allāh.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-adi-ibn-amira-to-qays-ibn-abi-hazim",
+      "subjectId": "adi-ibn-amira",
+      "objectId": "qays-ibn-abi-hazim",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "131",
+        "section": "The first class of al-Kūfa, pp. 131–133",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Qays ibn Abī Ḥāzim related from ʿAdī ibn ʿAmīra.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-asma-bint-abi-bakr-to-qays-ibn-abi-hazim",
+      "subjectId": "asma-bint-abi-bakr",
+      "objectId": "qays-ibn-abi-hazim",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "131",
+        "section": "The first class of al-Kūfa, pp. 131–133",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Qays ibn Abī Ḥāzim related from Asmāʾ bint Abī Bakr.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-abu-bakr-al-siddiq-to-rafi-ibn-abi-rafi",
+      "subjectId": "abu-bakr-al-siddiq",
+      "objectId": "rafi-ibn-abi-rafi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "132",
+        "section": "The first class of al-Kūfa, pp. 131–133",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Rāfiʿ ibn Abī Rāfiʿ related from Abū Bakr al-Ṣiddīq.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-abdullah-ibn-masud-to-suwayd-ibn-ghafala",
+      "subjectId": "abdullah-ibn-masud",
+      "objectId": "suwayd-ibn-ghafala",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "132–133",
+        "section": "The first class of al-Kūfa, pp. 131–133",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Suwayd ibn Ghafala related from ʿAbd Allāh ibn Masʿūd.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-abu-bakr-al-siddiq-to-al-aswad-ibn-yazid",
+      "subjectId": "abu-bakr-al-siddiq",
+      "objectId": "al-aswad-ibn-yazid",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "134–138",
+        "section": "The first class of al-Kūfa, pp. 134–139",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that al-Aswad ibn Yazīd related from Abū Bakr al-Ṣiddīq.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-umar-ibn-al-khattab-to-al-aswad-ibn-yazid",
+      "subjectId": "umar-ibn-al-khattab",
+      "objectId": "al-aswad-ibn-yazid",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "134–138",
+        "section": "The first class of al-Kūfa, pp. 134–139",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that al-Aswad ibn Yazīd related from ʿUmar ibn al-Khaṭṭāb.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-ali-ibn-abi-talib-to-al-aswad-ibn-yazid",
+      "subjectId": "ali-ibn-abi-talib",
+      "objectId": "al-aswad-ibn-yazid",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "134–138",
+        "section": "The first class of al-Kūfa, pp. 134–139",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that al-Aswad ibn Yazīd related from ʿAlī ibn Abī Ṭālib.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-abdullah-ibn-masud-to-al-aswad-ibn-yazid",
+      "subjectId": "abdullah-ibn-masud",
+      "objectId": "al-aswad-ibn-yazid",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "134–138",
+        "section": "The first class of al-Kūfa, pp. 134–139",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that al-Aswad ibn Yazīd related from ʿAbd Allāh ibn Masʿūd.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-muadh-ibn-jabal-to-al-aswad-ibn-yazid",
+      "subjectId": "muadh-ibn-jabal",
+      "objectId": "al-aswad-ibn-yazid",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "134–138",
+        "section": "The first class of al-Kūfa, pp. 134–139",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that al-Aswad ibn Yazīd related from Muʿādh ibn Jabal.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-salman-al-farisi-to-al-aswad-ibn-yazid",
+      "subjectId": "salman-al-farisi",
+      "objectId": "al-aswad-ibn-yazid",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "134–138",
+        "section": "The first class of al-Kūfa, pp. 134–139",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that al-Aswad ibn Yazīd related from Salmān al-Fārisī.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-abu-musa-al-ashari-to-al-aswad-ibn-yazid",
+      "subjectId": "abu-musa-al-ashari",
+      "objectId": "al-aswad-ibn-yazid",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "134–138",
+        "section": "The first class of al-Kūfa, pp. 134–139",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that al-Aswad ibn Yazīd related from Abū Mūsā al-Ashʿarī.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-aisha-bint-abi-bakr-to-al-aswad-ibn-yazid",
+      "subjectId": "aisha-bint-abi-bakr",
+      "objectId": "al-aswad-ibn-yazid",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "134–138",
+        "section": "The first class of al-Kūfa, pp. 134–139",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that al-Aswad ibn Yazīd related from ʿĀʾisha.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-abu-bakr-al-siddiq-to-masruq-ibn-al-ajda",
+      "subjectId": "abu-bakr-al-siddiq",
+      "objectId": "masruq-ibn-al-ajda",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "138–139",
+        "section": "The first class of al-Kūfa, pp. 134–139",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Masrūq ibn al-Ajdaʿ related from Abū Bakr al-Ṣiddīq.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-umar-ibn-al-khattab-to-masruq-ibn-al-ajda",
+      "subjectId": "umar-ibn-al-khattab",
+      "objectId": "masruq-ibn-al-ajda",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "138–139",
+        "section": "The first class of al-Kūfa, pp. 134–139",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Masrūq ibn al-Ajdaʿ related from ʿUmar ibn al-Khaṭṭāb.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-ali-ibn-abi-talib-to-masruq-ibn-al-ajda",
+      "subjectId": "ali-ibn-abi-talib",
+      "objectId": "masruq-ibn-al-ajda",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "138–139",
+        "section": "The first class of al-Kūfa, pp. 134–139",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Masrūq ibn al-Ajdaʿ related from ʿAlī ibn Abī Ṭālib.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-abdullah-ibn-masud-to-masruq-ibn-al-ajda",
+      "subjectId": "abdullah-ibn-masud",
+      "objectId": "masruq-ibn-al-ajda",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "138–139",
+        "section": "The first class of al-Kūfa, pp. 134–139",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Masrūq ibn al-Ajdaʿ related from ʿAbd Allāh ibn Masʿūd.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-khabbab-ibn-al-aratt-to-masruq-ibn-al-ajda",
+      "subjectId": "khabbab-ibn-al-aratt",
+      "objectId": "masruq-ibn-al-ajda",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "138–139",
+        "section": "The first class of al-Kūfa, pp. 134–139",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Masrūq ibn al-Ajdaʿ related from Khabbāb ibn al-Aratt.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-ubayy-ibn-kab-to-masruq-ibn-al-ajda",
+      "subjectId": "ubayy-ibn-kab",
+      "objectId": "masruq-ibn-al-ajda",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "138–139",
+        "section": "The first class of al-Kūfa, pp. 134–139",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Masrūq ibn al-Ajdaʿ related from Ubayy ibn Kaʿb.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-abdullah-ibn-amr-to-masruq-ibn-al-ajda",
+      "subjectId": "abdullah-ibn-amr",
+      "objectId": "masruq-ibn-al-ajda",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "138–139",
+        "section": "The first class of al-Kūfa, pp. 134–139",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Masrūq ibn al-Ajdaʿ related from ʿAbd Allāh ibn ʿAmr.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-aisha-bint-abi-bakr-to-masruq-ibn-al-ajda",
+      "subjectId": "aisha-bint-abi-bakr",
+      "objectId": "masruq-ibn-al-ajda",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "138–139",
+        "section": "The first class of al-Kūfa, pp. 134–139",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Masrūq ibn al-Ajdaʿ related from ʿĀʾisha.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-kufa-ubayd-ibn-umayr-to-masruq-ibn-al-ajda",
+      "subjectId": "ubayd-ibn-umayr",
+      "objectId": "masruq-ibn-al-ajda",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "138–139",
+        "section": "The first class of al-Kūfa, pp. 134–139",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/608-first-class-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Masrūq ibn al-Ajdaʿ related from ʿUbayd ibn ʿUmayr ibn Qatāda al-Laythī.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
     }
   ]
 }
