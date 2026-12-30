@@ -397,7 +397,7 @@ function bioMarkup(){
 }
 
 let z=1.25,cur='abbas',trail=[],only=false,bio=false;
-const ok=(t,s)=>!!E[t+'>'+s]||!!researchData?.claims?.some(c=>c.subjectId===t&&c.objectId===s&&c.status!=='rejected');
+const ok=(t,s)=>!!E[t+'>'+s]||!!researchData?.claims?.some(c=>c.subjectId===t&&c.objectId===s&&(!only||['source_located','verified','corroborated'].includes(c.status)));
 const teach=id=>by[id].t.filter(t=>!only||ok(t,id)).map(i=>by[i]);
 const studs=id=>P.filter(p=>p.t.includes(id)&&(!only||ok(id,p.id)));
 const X=d=>60+z*(d<=300?d*10:3000+(d-300)*1.8);
