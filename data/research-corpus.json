@@ -20660,8 +20660,63 @@
           "status": "source_located",
           "wordingType": "not_transcribed",
           "notes": "Named in Ibn Saʿd's al-Ṭāʾif section; Arabic transcription and independent corroboration remain pending."
+        },
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "367",
+            "section": "The later classes of Kufa; entry 2742",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase"
         }
-      ]
+      ],
+      "profile": {
+        "fullName": "Ḥumayd ibn ʿAbd al-Raḥmān ibn Ḥumayd al-Ruʾāsī",
+        "kunya": "Abū ʿAwf",
+        "tribalAffiliation": [
+          "Ruʾās"
+        ],
+        "residence": [
+          "Kufa"
+        ],
+        "summary": "A Kufan hadith transmitter who served as imam of Wakīʿ ibn al-Jarrāḥ's mosque. Ibn Saʿd explicitly names al-Aʿmash and al-Ḥasan ibn Ṣāliḥ among those from whom he transmitted.",
+        "scholarlyRoles": [
+          "Hadith transmitter",
+          "Mosque imam"
+        ],
+        "reportedTeachers": [
+          "al-Aʿmash",
+          "al-Ḥasan ibn Ṣāliḥ"
+        ],
+        "reportedStudents": [],
+        "notableReports": [
+          "He was imam of the mosque of Wakīʿ ibn al-Jarrāḥ.",
+          "He transmitted from al-Aʿmash and extensively from al-Ḥasan ibn Ṣāliḥ.",
+          "Died in Kufa in 170 AH during the caliphate of Hārūn al-Rashīd.",
+          "Ibn Saʿd describes him as trustworthy and prolific, noting that not all of his material was written down."
+        ],
+        "dates": {
+          "death": "170 AH"
+        },
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "367",
+              "section": "The later classes of Kufa; entry 2742",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "source_located_profile",
+        "reviewNotes": "The explicit 'related from' wording supports the two teacher names. His role as imam of Wakīʿ's mosque is not itself a teacher-student claim."
+      }
     },
     {
       "id": "man-ibn-isa",
@@ -23696,6 +23751,374 @@
           "notes": "Biographical profile summarized from the cited class entry; no unreported teacher/student edges inferred."
         }
       ]
+    },
+    {
+      "id": "muhammad-ibn-al-fudayl-ibn-ghazwan",
+      "names": [
+        {
+          "value": "محمد بن الفضيل بن غزوان الضبي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn al-Fuḍayl ibn Ghazwān al-Ḍabbī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "other",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "362",
+            "section": "The seventh class; entry 2703",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase"
+        }
+      ],
+      "profile": {
+        "fullName": "Muḥammad ibn al-Fuḍayl ibn Ghazwān al-Ḍabbī",
+        "kunya": "Abū ʿAbd al-Raḥmān",
+        "tribalAffiliation": [
+          "Ḍabba"
+        ],
+        "residence": [
+          "Kufa"
+        ],
+        "summary": "A Kufan transmitter whose grandfather Ghazwān was reported to have been present at al-Qādisiyya. Ibn Saʿd records his death and a qualified assessment of his reliability.",
+        "scholarlyRoles": [
+          "Hadith transmitter"
+        ],
+        "reportedTeachers": [],
+        "reportedStudents": [],
+        "notableReports": [
+          "His grandfather Ghazwān was reported to have been present at al-Qādisiyya with his master, a man of Banū Ḍabba.",
+          "Died in Kufa in 195 AH; Wakīʿ ibn al-Jarrāḥ attended his funeral.",
+          "Ibn Saʿd describes him as trustworthy and truthful with many reports, while also recording that he was regarded as a Shīʿī and that some critics did not accept him as an authority."
+        ],
+        "dates": {
+          "death": "195 AH"
+        },
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "362",
+              "section": "The seventh class; entry 2703",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "source_located_profile",
+        "reviewNotes": "Preserve Ibn Saʿd's full, qualified assessment; do not reduce it to an unqualified reliability label."
+      }
+    },
+    {
+      "id": "abdullah-ibn-idris-al-awdi",
+      "names": [
+        {
+          "value": "عبد الله بن إدريس بن يزيد الأودي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Idrīs ibn Yazīd al-Awdī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "other",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "362",
+            "section": "The seventh class; entry 2704",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase"
+        }
+      ],
+      "profile": {
+        "fullName": "ʿAbd Allāh ibn Idrīs ibn Yazīd ibn ʿAbd al-Raḥmān al-Awdī",
+        "kunya": "Abū Muḥammad",
+        "tribalAffiliation": [
+          "al-Awd"
+        ],
+        "residence": [
+          "Kufa"
+        ],
+        "summary": "A Kufan hadith transmitter from Madhḥij. Ibn Saʿd gives his birth and death dates and describes him in strongly favourable terms.",
+        "scholarlyRoles": [
+          "Hadith transmitter",
+          "Hadith authority"
+        ],
+        "reportedTeachers": [],
+        "reportedStudents": [],
+        "notableReports": [
+          "Born in 115 AH during the caliphate of Hishām ibn ʿAbd al-Malik.",
+          "Died in Kufa in the first ten days of Dhū al-Ḥijja 192 AH.",
+          "Ibn Saʿd describes him as trustworthy, firm, prolific in narration, an authority, and a man of the Sunna and community."
+        ],
+        "dates": {
+          "birth": "115 AH",
+          "death": "Dhū al-Ḥijja 192 AH"
+        },
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "362",
+              "section": "The seventh class; entry 2704",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "source_located_profile",
+        "reviewNotes": "This is a profile summary of Ibn Saʿd's entry. Do not infer teacher or student links beyond explicitly stated transmission."
+      }
+    },
+    {
+      "id": "ibrahim-ibn-humayd-al-ruasi",
+      "names": [
+        {
+          "value": "إبراهيم بن حميد بن عبد الرحمن الرؤاسي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ibrāhīm ibn Ḥumayd al-Ruʾāsī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "other",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "363",
+            "section": "The seventh class; entry 2707",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase"
+        }
+      ],
+      "profile": {
+        "fullName": "Ibrāhīm ibn Ḥumayd ibn ʿAbd al-Raḥmān al-Ruʾāsī",
+        "kunya": "Abū Isḥāq",
+        "tribalAffiliation": [
+          "Ruʾās"
+        ],
+        "residence": [
+          "Kufa"
+        ],
+        "summary": "A Kufan transmitter from the Ruʾāsī family. Ibn Saʿd's brief notice supplies his kunya and death date but little further biographical detail.",
+        "scholarlyRoles": [
+          "Hadith transmitter"
+        ],
+        "reportedTeachers": [],
+        "reportedStudents": [],
+        "notableReports": [
+          "Died in 178 AH during the caliphate of Hārūn al-Rashīd."
+        ],
+        "dates": {
+          "death": "178 AH"
+        },
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "363",
+              "section": "The seventh class; entry 2707",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "source_located_profile",
+        "reviewNotes": "The entry is brief; no teacher or student links are inferred."
+      }
+    },
+    {
+      "id": "abdullah-ibn-numayr-al-hamdani",
+      "names": [
+        {
+          "value": "عبد الله بن نمير الهمداني الخارفي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbd Allāh ibn Numayr al-Hamdānī al-Khārifī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "other",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "366",
+            "section": "The later classes of Kufa; entry 2726",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase"
+        }
+      ],
+      "profile": {
+        "fullName": "ʿAbd Allāh ibn Numayr ibn ʿAbd Allāh ibn Abī Ḥayya ibn Sarḥ ibn Salama ibn Saʿd ibn al-Ḥakam ibn Salmān ibn Mālik al-Hamdānī al-Khārifī",
+        "kunya": "Abū Hishām",
+        "tribalAffiliation": [
+          "Hamdān",
+          "Khārif"
+        ],
+        "residence": [
+          "Kufa"
+        ],
+        "summary": "A Kufan hadith transmitter of Hamdānī and Khārifī affiliation. Ibn Saʿd preserves his extended lineage, kunya, death date and positive assessment.",
+        "scholarlyRoles": [
+          "Hadith transmitter"
+        ],
+        "reportedTeachers": [],
+        "reportedStudents": [],
+        "notableReports": [
+          "Died in Kufa in Rabīʿ al-Awwal 199 AH.",
+          "Muḥammad ibn Bishr al-ʿAbdī, described as his friend, prayed over him.",
+          "Ibn Saʿd describes him as trustworthy, truthful and prolific in narration."
+        ],
+        "dates": {
+          "death": "Rabīʿ al-Awwal 199 AH"
+        },
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "366",
+              "section": "The later classes of Kufa; entry 2726",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "source_located_profile",
+        "reviewNotes": "The mention of Muḥammad ibn Bishr as his friend is not treated as evidence of a teacher-student relationship."
+      }
+    },
+    {
+      "id": "ubayd-allah-ibn-musa-al-absi",
+      "names": [
+        {
+          "value": "عبيد الله بن موسى بن المختار العبسي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUbayd Allāh ibn Mūsā al-ʿAbsī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "other",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "374",
+            "section": "The later classes of Kufa; entry 2748",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase"
+        }
+      ],
+      "profile": {
+        "fullName": "ʿUbayd Allāh ibn Mūsā ibn al-Mukhtār al-ʿAbsī",
+        "kunya": "Abū Muḥammad",
+        "tribalAffiliation": [
+          "ʿAbs"
+        ],
+        "residence": [
+          "Kufa"
+        ],
+        "summary": "A Kufan Qur'an reciter and hadith transmitter. Ibn Saʿd records his Qur'an recitation teachers, his mosque teaching, a substantial list of narrators from whom he transmitted, and a qualified assessment that includes both praise and criticism.",
+        "scholarlyRoles": [
+          "Qur'an reciter",
+          "Qur'an teacher",
+          "Hadith transmitter"
+        ],
+        "reportedTeachers": [
+          "al-Aʿmash",
+          "Hishām ibn ʿUrwa",
+          "Ismāʿīl ibn Abī Khālid",
+          "Zakariyyāʾ ibn Abī Zāʾida",
+          "ʿUthmān ibn al-Aswad",
+          "Muḥammad ibn ʿAbd al-Raḥmān ibn Abī Laylā",
+          "Qur'an recitation: ʿĪsā ibn ʿUmar",
+          "Qur'an recitation: ʿAlī ibn Ṣāliḥ ibn Ḥayy"
+        ],
+        "reportedStudents": [],
+        "notableReports": [
+          "Recited the Qur'an before ʿĪsā ibn ʿUmar and ʿAlī ibn Ṣāliḥ ibn Ḥayy, and taught Qur'an recitation in his mosque.",
+          "Ibn Saʿd says he transmitted extensively from Isrāʾīl ibn Yūnus ibn Abī Isḥāq.",
+          "Died in Kufa at the end of Shawwāl 213 AH.",
+          "Ibn Saʿd calls him trustworthy and truthful, God willing, with many reports, while also recording criticism of some reports he transmitted in support of Shīʿism."
+        ],
+        "dates": {
+          "death": "End of Shawwāl 213 AH"
+        },
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "374",
+              "section": "The later classes of Kufa; entry 2748",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "source_located_profile",
+        "reviewNotes": "Keep Qur'an recitation/reading relationships distinct from hadith transmission. Preserve the qualified reliability assessment and the criticism reported by Ibn Saʿd."
+      }
     }
   ],
   "claims": [
