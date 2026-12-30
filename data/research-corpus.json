@@ -9039,8 +9039,75 @@
           "status": "source_located",
           "wordingType": "not_transcribed",
           "notes": "Named in the cited biographical entry; identity with similarly named narrators must be checked before merging."
+        },
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "350–352",
+            "section": "Sufyān al-Thawrī and the sixth class",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/622-sufyan-al-thawri"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase",
+          "notes": "Biographical profile summarized from the cited class entry; no unreported teacher/student edges inferred."
         }
-      ]
+      ],
+      "profile": {
+        "fullName": "Sufyān ibn Saʿīd ibn Masrūq ibn Ḥabīb al-Thawrī",
+        "kunya": "Abū ʿAbd Allāh",
+        "tribalAffiliation": [
+          "Thawr",
+          "Madhḥij"
+        ],
+        "residence": [
+          "Kufa",
+          "Mecca",
+          "Basra (final refuge)"
+        ],
+        "summary": "A major Kufan hadith authority and ascetic. Ibn Saʿd records his birth, reliability, teaching, trade journeys to Yemen, withdrawal from political authorities and final concealment in Basra.",
+        "scholarlyRoles": [
+          "Hadith imam",
+          "Kufan scholar",
+          "Ascetic"
+        ],
+        "reportedTeachers": [],
+        "reportedStudents": [
+          "Yaḥyā ibn Saʿīd al-Qaṭṭān",
+          "ʿAbd al-Raḥmān ibn Mahdī",
+          "Jarīr ibn Ḥāzim",
+          "al-Mubārak ibn Faḍāla",
+          "Ḥammād ibn Salama",
+          "Ḥammād ibn Zayd",
+          "Marḥūm al-ʿAṭṭār"
+        ],
+        "notableReports": [
+          "Born in 97 AH during Sulaymān ibn ʿAbd al-Malik's caliphate.",
+          "Ibn Saʿd reports agreement that he died in Basra in Shaʿbān 161 AH while in hiding.",
+          "Described as trustworthy, firm and reliable, with many narrations and authority.",
+          "He travelled to Yemen to trade and distributed his profits among relatives and associates.",
+          "In Basra, Yaḥyā ibn Saʿīd al-Qaṭṭān brought hadith scholars to hear from him; several named scholars are listed."
+        ],
+        "dates": {
+          "birth": "97 AH",
+          "death": "Shaʿbān 161 AH"
+        },
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "350–352",
+              "section": "Sufyān al-Thawrī and the sixth class",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/622-sufyan-al-thawri"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "source_located_profile",
+        "reviewNotes": "Students listed are those explicitly described as coming to hear from him in Basra in this passage. The full teacher list should be taken from his dedicated rijāl and biographical entries."
+      }
     },
     {
       "id": "shuba-ibn-al-hajjaj",
@@ -18282,8 +18349,62 @@
           "status": "source_located",
           "wordingType": "not_transcribed",
           "notes": "Named in Ibn Saʿd's Meccan third-class section. Arabic transcription and independent corroboration remain pending."
+        },
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "365",
+            "section": "The last classes of al-Kūfa; entry 2727",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase",
+          "notes": "Biographical profile summarized from the cited class entry; no unreported teacher/student edges inferred."
         }
-      ]
+      ],
+      "profile": {
+        "fullName": "Wakīʿ ibn al-Jarrāḥ ibn Malīḥ ibn ʿAdī al-Ruʾāsī",
+        "kunya": "Abū Sufyān",
+        "tribalAffiliation": [
+          "Ruʾās ibn Kilāb",
+          "ʿĀmir ibn Ṣaʿṣaʿa"
+        ],
+        "residence": [
+          "Kufa"
+        ],
+        "summary": "A major Kufan hadith authority. Ibn Saʿd records his lineage and kunya, his pilgrimage, death during the return journey and a strong assessment of his reliability and standing.",
+        "scholarlyRoles": [
+          "Hadith transmitter",
+          "Hadith authority"
+        ],
+        "reportedTeachers": [],
+        "reportedStudents": [],
+        "notableReports": [
+          "Performed pilgrimage in 196 AH.",
+          "Died at Fayd in Muḥarram 197 AH while returning from pilgrimage.",
+          "Ibn Saʿd describes him as trustworthy, sure, learned and of high standing, with many narrations, and an authority."
+        ],
+        "dates": {
+          "birth": "Not stated in this entry",
+          "death": "Muḥarram 197 AH"
+        },
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "365",
+              "section": "The last classes of al-Kūfa; entry 2727",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "source_located_profile",
+        "reviewNotes": "No teachers or students added from this short entry; separate explicit transmission lists are required."
+      }
     },
     {
       "id": "al-fadl-ibn-dukayn",
@@ -23341,6 +23462,238 @@
           "status": "source_located",
           "wordingType": "paraphrase",
           "notes": "Biographical profile compiled from this individual/class entry; date variants and distinction between direct transmission and other contact are retained."
+        }
+      ]
+    },
+    {
+      "id": "abu-bakr-ibn-ayyash",
+      "names": [
+        {
+          "value": "أبو بكر بن عياش",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Bakr ibn ʿAyyāsh",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "profile": {
+        "fullName": "Abū Bakr ibn ʿAyyāsh al-Asadī",
+        "kunya": "Abū Bakr",
+        "tribalAffiliation": [
+          "al-Asadī"
+        ],
+        "residence": [
+          "Kufa"
+        ],
+        "summary": "A long-lived Kufan transmitter and worshipper whose students continued to write from him late in life. Ibn Saʿd records a strong report of his regular worship and a mixed hadith assessment.",
+        "scholarlyRoles": [
+          "Hadith transmitter",
+          "Worshipper"
+        ],
+        "reportedTeachers": [],
+        "reportedStudents": [
+          "Younger transmitters (not individually named in this entry)"
+        ],
+        "notableReports": [
+          "A freedman of Wāṣil ibn Ḥayyān al-Aḥdab al-Asadī.",
+          "Wakīʿ observed him praying from the end of Friday prayer until ʿAṣr and said he had known him by that practice for forty years.",
+          "Died in Kufa in Jumādā al-Ūlā 193 AH.",
+          "Ibn Saʿd describes him as trustworthy and truthful, knowledgeable in hadith and learning, while also noting that he made many mistakes."
+        ],
+        "dates": {
+          "birth": "Not stated in this entry",
+          "death": "Jumādā al-Ūlā 193 AH"
+        },
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "360",
+              "section": "The last classes of al-Kūfa; entry 2690",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "source_located_profile",
+        "reviewNotes": "Preserve the mixed evaluation; do not reduce it to an unqualified 'trustworthy' label."
+      },
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "360",
+            "section": "The last classes of al-Kūfa; entry 2690",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase",
+          "notes": "Biographical profile summarized from the cited class entry; no unreported teacher/student edges inferred."
+        }
+      ]
+    },
+    {
+      "id": "hamza-al-zayyat",
+      "names": [
+        {
+          "value": "حمزة الزيات",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ḥamza al-Zayyāt",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "profile": {
+        "fullName": "Ḥamza ibn ʿUmāra al-Zayyāt",
+        "kunya": "Abū ʿUmāra",
+        "tribalAffiliation": [
+          "Freedman of the family of ʿIkrima ibn Ribʿī al-Taymī"
+        ],
+        "residence": [
+          "Kufa",
+          "Ḥulwān"
+        ],
+        "summary": "A Kufan Qur'an reciter known also for knowledge of inheritance shares. Ibn Saʿd describes his livelihood in trade between Kufa and Ḥulwān and records praise from Sufyān al-Thawrī for his recitation and inheritance expertise.",
+        "scholarlyRoles": [
+          "Qur'an reciter",
+          "Specialist in inheritance shares",
+          "Hadith transmitter"
+        ],
+        "reportedTeachers": [],
+        "reportedStudents": [],
+        "notableReports": [
+          "Carried oil from Kufa to Ḥulwān and brought cheese and walnuts back to Kufa.",
+          "Sufyān al-Thawrī is reported to have praised his expertise in Qur'an recitation and inheritance shares.",
+          "Died in Ḥulwān in 156 AH.",
+          "Described as righteous, truthful and a man of the Sunna."
+        ],
+        "dates": {
+          "birth": "Not stated in this entry",
+          "death": "156 AH"
+        },
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "358",
+              "section": "Sufyān al-Thawrī and the sixth class; entry 2688",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/622-sufyan-al-thawri"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "source_located_profile",
+        "reviewNotes": "This entry primarily provides biographical and scholarly descriptors; no transmission edges inferred."
+      },
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "358",
+            "section": "Sufyān al-Thawrī and the sixth class; entry 2688",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/622-sufyan-al-thawri"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase",
+          "notes": "Biographical profile summarized from the cited class entry; no unreported teacher/student edges inferred."
+        }
+      ]
+    },
+    {
+      "id": "al-qasim-ibn-ma-n",
+      "names": [
+        {
+          "value": "القاسم بن معن",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Qāsim ibn Maʿn",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "atba_al_tabii",
+      "identityStatus": "identified",
+      "profile": {
+        "fullName": "al-Qāsim ibn Maʿn ibn ʿAbd al-Raḥmān ibn ʿAbd Allāh ibn Masʿūd al-Hudhalī",
+        "kunya": "Abū ʿAbd Allāh",
+        "tribalAffiliation": [
+          "Hudhayl",
+          "Confederate of Banū Zuhra"
+        ],
+        "residence": [
+          "Kufa"
+        ],
+        "summary": "A Kufan judge and scholar from the family line of ʿAbd Allāh ibn Masʿūd. Ibn Saʿd describes his expertise across hadith, law, poetry and Arab battle history, as well as his generosity and refusal to take payment for judicial service.",
+        "scholarlyRoles": [
+          "Judge of Kufa",
+          "Hadith scholar",
+          "Jurist",
+          "Poet"
+        ],
+        "reportedTeachers": [],
+        "reportedStudents": [],
+        "notableReports": [
+          "Served as judge of Kufa and took no payment for the office until his death.",
+          "Described as trustworthy and learned in hadith, law, poetry and the battle days of the Arabs.",
+          "Was called the Shaʿbī of his time.",
+          "Described as generous."
+        ],
+        "dates": {
+          "birth": "Not stated in this entry",
+          "death": "Not stated in this entry"
+        },
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "358",
+              "section": "Sufyān al-Thawrī and the sixth class; entry 2683",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/622-sufyan-al-thawri"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "source_located_profile",
+        "reviewNotes": "The entry does not state a death date in the cited passage; leave it unknown."
+      },
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "358",
+            "section": "Sufyān al-Thawrī and the sixth class; entry 2683",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/622-sufyan-al-thawri"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase",
+          "notes": "Biographical profile summarized from the cited class entry; no unreported teacher/student edges inferred."
         }
       ]
     }
