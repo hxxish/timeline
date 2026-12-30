@@ -24119,6 +24119,291 @@
         "status": "source_located_profile",
         "reviewNotes": "Keep Qur'an recitation/reading relationships distinct from hadith transmission. Preserve the qualified reliability assessment and the criticism reported by Ibn Saʿd."
       }
+    },
+    {
+      "id": "al-qasim-ibn-malik-al-muzani",
+      "names": [
+        {
+          "value": "القاسم بن مالك المزني",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "al-Qāsim ibn Mālik al-Muzanī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "other",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "363",
+            "section": "The seventh class; entry 2708",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase"
+        }
+      ],
+      "profile": {
+        "fullName": "al-Qāsim ibn Mālik al-Muzanī",
+        "kunya": "Abū Jaʿfar",
+        "tribalAffiliation": [
+          "Muzayna"
+        ],
+        "residence": [
+          "Kufa"
+        ],
+        "summary": "A Kufan hadith transmitter. Ibn Saʿd's brief notice gives his kunya and a positive assessment of his hadith.",
+        "scholarlyRoles": [
+          "Hadith transmitter"
+        ],
+        "reportedTeachers": [],
+        "reportedStudents": [],
+        "notableReports": [
+          "Ibn Saʿd describes him as trustworthy and good in hadith."
+        ],
+        "dates": {},
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "363",
+              "section": "The seventh class; entry 2708",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "source_located_profile",
+        "reviewNotes": "Brief entry; no unreported teacher or student links inferred."
+      }
+    },
+    {
+      "id": "abda-ibn-sulayman",
+      "names": [
+        {
+          "value": "عبدة بن سليمان بن حاجب",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿAbda ibn Sulaymān",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "other",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "363",
+            "section": "The seventh class; entry 2710",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase"
+        }
+      ],
+      "profile": {
+        "fullName": "ʿAbda ibn Sulaymān ibn Ḥājib ibn Zurāra ibn ʿAbd al-Raḥmān ibn Ṣurad ibn Sumayr ibn Mulayl ibn ʿAbd Allāh ibn Abī Bakr ibn Kilāb",
+        "kunya": "Abū Muḥammad",
+        "tribalAffiliation": [
+          "Kilāb"
+        ],
+        "residence": [
+          "Kufa"
+        ],
+        "summary": "A Kufan transmitter whose given name was ʿAbd al-Raḥmān, though the nickname ʿAbda became the name by which he was known.",
+        "scholarlyRoles": [
+          "Hadith transmitter"
+        ],
+        "reportedTeachers": [],
+        "reportedStudents": [],
+        "notableReports": [
+          "His given name was ʿAbd al-Raḥmān, but the nickname ʿAbda prevailed.",
+          "Died in Kufa in Rajab 188 AH; Muḥammad ibn Rabīʿa al-Kilābī prayed over him.",
+          "Ibn Saʿd describes him as trustworthy."
+        ],
+        "dates": {
+          "death": "Rajab 188 AH"
+        },
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "363",
+              "section": "The seventh class; entry 2710",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "source_located_profile",
+        "reviewNotes": "Brief entry; no unreported teacher or student links inferred."
+      }
+    },
+    {
+      "id": "muhammad-ibn-bishr-al-abdi",
+      "names": [
+        {
+          "value": "محمد بن بشر بن الفرافصة العبدي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn Bishr ibn al-Furāfiṣa al-ʿAbdī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "other",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "366",
+            "section": "The later classes of Kufa; entry 2725",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase"
+        }
+      ],
+      "profile": {
+        "fullName": "Muḥammad ibn Bishr ibn al-Furāfiṣa al-ʿAbdī",
+        "kunya": "Abū ʿAbd Allāh",
+        "tribalAffiliation": [
+          "ʿAbd al-Qays"
+        ],
+        "residence": [
+          "Kufa"
+        ],
+        "summary": "A Kufan hadith transmitter. Ibn Saʿd records his death and describes him as trustworthy with many narrations.",
+        "scholarlyRoles": [
+          "Hadith transmitter"
+        ],
+        "reportedTeachers": [],
+        "reportedStudents": [],
+        "notableReports": [
+          "Died in Kufa in Jumādā al-Ūlā 203 AH.",
+          "Ibn Saʿd describes him as trustworthy and prolific in narration."
+        ],
+        "dates": {
+          "death": "Jumādā al-Ūlā 203 AH"
+        },
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "366",
+              "section": "The later classes of Kufa; entry 2725",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "source_located_profile",
+        "reviewNotes": "Brief entry; no unreported teacher or student links inferred."
+      }
+    },
+    {
+      "id": "muhadir-ibn-al-muwarri-al-hamdani",
+      "names": [
+        {
+          "value": "محاضر بن المورع الهمداني",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥāḍir ibn al-Muwarriʿ al-Hamdānī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "other",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "366",
+            "section": "The later classes of Kufa; entry 2741",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase"
+        }
+      ],
+      "profile": {
+        "fullName": "Muḥāḍir ibn al-Muwarriʿ al-Hamdānī al-Yāmī",
+        "kunya": "Abū al-Muwarriʿ",
+        "tribalAffiliation": [
+          "Hamdān",
+          "Yām"
+        ],
+        "residence": [
+          "Kufa"
+        ],
+        "summary": "A Kufan hadith transmitter associated with the cemetery of Kinda. Ibn Saʿd explicitly names al-Aʿmash and Hishām ibn ʿUrwa among those from whom he transmitted.",
+        "scholarlyRoles": [
+          "Hadith transmitter"
+        ],
+        "reportedTeachers": [
+          "al-Aʿmash",
+          "Hishām ibn ʿUrwa"
+        ],
+        "reportedStudents": [],
+        "notableReports": [
+          "He lived in the cemetery of Kinda.",
+          "He transmitted from al-Aʿmash, Hishām ibn ʿUrwa and others.",
+          "He was initially reluctant to transmit hadith, then later did so.",
+          "Died in Kufa in Shawwāl 206 AH.",
+          "Ibn Saʿd describes him as trustworthy and truthful."
+        ],
+        "dates": {
+          "death": "Shawwāl 206 AH"
+        },
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "366",
+              "section": "The later classes of Kufa; entry 2741",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "source_located_profile",
+        "reviewNotes": "The two named transmitters are explicitly reported in the entry; the unnamed 'others' are not expanded into claims."
+      }
     }
   ],
   "claims": [
@@ -34308,6 +34593,42 @@
       "status": "source_located",
       "confidence": "high",
       "reviewNotes": "Direct transmission wording in the individual biography; no inference from chronology, location or association."
+    },
+    {
+      "id": "ibnsad-muhadir-from-amash",
+      "subjectId": "al-amash",
+      "objectId": "muhadir-ibn-al-muwarri-al-hamdani",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "366",
+        "section": "The later classes of Kufa; entry 2741",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly lists al-Aʿmash among those from whom Muḥāḍir ibn al-Muwarriʿ transmitted.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Direct transmission statement in the individual biography."
+    },
+    {
+      "id": "ibnsad-muhadir-from-hisham-urwa",
+      "subjectId": "hisham-ibn-urwa",
+      "objectId": "muhadir-ibn-al-muwarri-al-hamdani",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "366",
+        "section": "The later classes of Kufa; entry 2741",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly lists Hishām ibn ʿUrwa among those from whom Muḥāḍir ibn al-Muwarriʿ transmitted.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Direct transmission statement in the individual biography."
     }
   ]
 }
