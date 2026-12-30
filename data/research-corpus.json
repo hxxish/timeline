@@ -34236,6 +34236,78 @@
       "status": "source_located",
       "confidence": "high",
       "reviewNotes": "Relationship is taken from the named narrator's explicit list of those from whom he related. Arabic transcription and independent corroboration remain pending."
+    },
+    {
+      "id": "ibnsad-humayd-ruasi-from-amash",
+      "subjectId": "al-amash",
+      "objectId": "humayd-ibn-abd-alrahman-al-ruasi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "367",
+        "section": "The later classes of Kufa; entry 2742",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly says Ḥumayd al-Ruʾāsī transmitted from al-Aʿmash.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Direct transmission wording in the individual biography; no inference from chronology, location or association."
+    },
+    {
+      "id": "ibnsad-ubaydullah-musa-from-amash",
+      "subjectId": "al-amash",
+      "objectId": "ubayd-allah-ibn-musa-al-absi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "374",
+        "section": "The later classes of Kufa; entry 2748",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly lists al-Aʿmash among those from whom ʿUbayd Allāh ibn Mūsā transmitted.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Direct transmission wording in the individual biography; no inference from chronology, location or association."
+    },
+    {
+      "id": "ibnsad-ubaydullah-musa-from-hisham-urwa",
+      "subjectId": "hisham-ibn-urwa",
+      "objectId": "ubayd-allah-ibn-musa-al-absi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "374",
+        "section": "The later classes of Kufa; entry 2748",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly lists Hishām ibn ʿUrwa among those from whom ʿUbayd Allāh ibn Mūsā transmitted.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Direct transmission wording in the individual biography; no inference from chronology, location or association."
+    },
+    {
+      "id": "ibnsad-ubaydullah-musa-from-uthman-aswad",
+      "subjectId": "uthman-ibn-al-aswad",
+      "objectId": "ubayd-allah-ibn-musa-al-absi",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "374",
+        "section": "The later classes of Kufa; entry 2748",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly lists ʿUthmān ibn al-Aswad among those from whom ʿUbayd Allāh ibn Mūsā transmitted.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Direct transmission wording in the individual biography; no inference from chronology, location or association."
     }
   ]
 }
