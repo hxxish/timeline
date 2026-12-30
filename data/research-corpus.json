@@ -24404,6 +24404,657 @@
         "status": "source_located_profile",
         "reviewNotes": "The two named transmitters are explicitly reported in the entry; the unnamed 'others' are not expanded into claims."
       }
+    },
+    {
+      "id": "hafs-ibn-ghiyath",
+      "names": [
+        {
+          "value": "حفص بن غياث النخعي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ḥafṣ ibn Ghiyāth al-Nakhaʿī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "other",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "361",
+            "section": "The seventh class; entry 2696",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase"
+        }
+      ],
+      "profile": {
+        "fullName": "Ḥafṣ ibn Ghiyāth ibn Ṭalq ibn Muʿāwiya ibn Mālik ibn al-Ḥārith ibn Thaʿlaba ibn ʿĀmir ibn Rabīʿa ibn Jusham ibn Wahbīl ibn Saʿd ibn Mālik al-Nakhaʿī",
+        "kunya": "Abū ʿUmar",
+        "tribalAffiliation": [
+          "al-Nakhaʿ",
+          "Madhḥij"
+        ],
+        "residence": [
+          "Kufa"
+        ],
+        "summary": "A Kufan hadith transmitter and judge appointed in Baghdad and Kufa under Hārūn al-Rashīd. Ibn Saʿd records his birth and death dates and an important qualification to his reliability assessment.",
+        "scholarlyRoles": [
+          "Hadith transmitter",
+          "Judge"
+        ],
+        "reportedTeachers": [],
+        "reportedStudents": [],
+        "notableReports": [
+          "Born in 117 AH during the caliphate of Hishām ibn ʿAbd al-Malik.",
+          "Appointed judge in Baghdad, then in Kufa, by Hārūn al-Rashīd.",
+          "Died in the first ten days of Dhū al-Ḥijja 194 AH.",
+          "Ibn Saʿd describes him as trustworthy, sure and firm, but adds that he used to conceal gaps in his chains."
+        ],
+        "dates": {
+          "birth": "117 AH",
+          "death": "First ten days of Dhū al-Ḥijja 194 AH"
+        },
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "361",
+              "section": "The seventh class; entry 2696",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "source_located_profile",
+        "reviewNotes": "The tadlīs-related qualification is retained. Do not present the reliability assessment without this caveat."
+      }
+    },
+    {
+      "id": "abu-khalid-al-ahmar",
+      "names": [
+        {
+          "value": "أبو خالد الأحمر سليمان بن حيان",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Abū Khālid al-Aḥmar Sulaymān ibn Ḥayyān",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "other",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "362",
+            "section": "The seventh class; entry 2711",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase"
+        }
+      ],
+      "profile": {
+        "fullName": "Sulaymān ibn Ḥayyān, known as Abū Khālid al-Aḥmar",
+        "kunya": "Abū Khālid",
+        "tribalAffiliation": [
+          "Freedman of Banū Jaʿfar ibn Kilāb"
+        ],
+        "residence": [
+          "Kufa"
+        ],
+        "summary": "A Kufan hadith transmitter. Ibn Saʿd records his death in 189 AH and describes him as trustworthy with many reports.",
+        "scholarlyRoles": [
+          "Hadith transmitter"
+        ],
+        "reportedTeachers": [],
+        "reportedStudents": [],
+        "notableReports": [
+          "Died in Kufa in Shawwāl 189 AH during the caliphate of Hārūn al-Rashīd.",
+          "Ibn Saʿd describes him as trustworthy and prolific in narration."
+        ],
+        "dates": {
+          "death": "Shawwāl 189 AH"
+        },
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "362",
+              "section": "The seventh class; entry 2711",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "source_located_profile",
+        "reviewNotes": "Profile summarized from Ibn Saʿd's entry; no unreported relationships inferred."
+      }
+    },
+    {
+      "id": "yahya-ibn-al-yaman",
+      "names": [
+        {
+          "value": "يحيى بن اليمان العجلي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Yaḥyā ibn al-Yamān al-ʿIjlī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "other",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "362",
+            "section": "The seventh class; entry 2712",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase"
+        }
+      ],
+      "profile": {
+        "fullName": "Yaḥyā ibn al-Yamān al-ʿIjlī",
+        "kunya": "Abū Zakariyyāʾ",
+        "tribalAffiliation": [],
+        "residence": [
+          "Kufa"
+        ],
+        "summary": "A Kufan transmitter whose notice includes a clear caution about accuracy. Ibn Saʿd reports that he had many narrations but made many mistakes and was not treated as an authority when contradicted.",
+        "scholarlyRoles": [
+          "Hadith transmitter"
+        ],
+        "reportedTeachers": [],
+        "reportedStudents": [],
+        "notableReports": [
+          "Died in Kufa in Rajab 189 AH during the caliphate of Hārūn al-Rashīd.",
+          "Ibn Saʿd says he had many reports but made many mistakes, and was not taken as an authority when contradicted."
+        ],
+        "dates": {
+          "death": "Rajab 189 AH"
+        },
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "362",
+              "section": "The seventh class; entry 2712",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "source_located_profile",
+        "reviewNotes": "Preserve the explicit criticism; volume of narration must not be mistaken for reliability."
+      }
+    },
+    {
+      "id": "uqba-ibn-khalid-al-sakuni",
+      "names": [
+        {
+          "value": "عقبة بن خالد السكوني",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "ʿUqba ibn Khālid al-Sakūnī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "other",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "365",
+            "section": "The later classes of Kufa; entry 2730",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase"
+        }
+      ],
+      "profile": {
+        "fullName": "ʿUqba ibn Khālid al-Sakūnī",
+        "kunya": "Not stated in this entry",
+        "tribalAffiliation": [],
+        "residence": [
+          "Kufa"
+        ],
+        "summary": "A Kufan hadith transmitter. Ibn Saʿd explicitly names several transmitters from whom he related, including al-Aʿmash and Hishām ibn ʿUrwa.",
+        "scholarlyRoles": [
+          "Hadith transmitter"
+        ],
+        "reportedTeachers": [
+          "al-Aʿmash",
+          "Ismāʿīl ibn Abī Khālid",
+          "ʿAbd al-Malik ibn Abī Sulaymān",
+          "Hishām ibn ʿUrwa",
+          "ʿUbayd Allāh ibn ʿUmar",
+          "Mūsā ibn Muḥammad ibn Ibrāhīm"
+        ],
+        "reportedStudents": [],
+        "notableReports": [
+          "Transmitted from al-Aʿmash, Ismāʿīl ibn Abī Khālid, ʿAbd al-Malik ibn Abī Sulaymān, Hishām ibn ʿUrwa, ʿUbayd Allāh ibn ʿUmar and Mūsā ibn Muḥammad ibn Ibrāhīm.",
+          "Died in Kufa in 188 AH."
+        ],
+        "dates": {
+          "death": "188 AH"
+        },
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "365",
+              "section": "The later classes of Kufa; entry 2730",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "source_located_profile",
+        "reviewNotes": "Profile summarized from Ibn Saʿd's entry; no unreported relationships inferred."
+      }
+    },
+    {
+      "id": "ziyad-ibn-abdullah-al-bakkai",
+      "names": [
+        {
+          "value": "زياد بن عبد الله البكائي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Ziyād ibn ʿAbd Allāh al-Bakkāʾī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "other",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "365",
+            "section": "The later classes of Kufa; entry 2731",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase"
+        }
+      ],
+      "profile": {
+        "fullName": "Ziyād ibn ʿAbd Allāh ibn al-Ṭufayl al-Bakkāʾī",
+        "kunya": "Abū Muḥammad",
+        "tribalAffiliation": [
+          "Banū ʿĀmir ibn Ṣaʿṣaʿa"
+        ],
+        "residence": [
+          "Kufa"
+        ],
+        "summary": "A Kufan transmitter who transmitted from several prominent Kufan authorities and also studied inheritance law and the Maghāzī. Ibn Saʿd records that he was considered weak, while noting that reports were nevertheless transmitted from him.",
+        "scholarlyRoles": [
+          "Hadith transmitter"
+        ],
+        "reportedTeachers": [
+          "Manṣūr ibn al-Muʿtamir",
+          "Mughīra",
+          "al-Aʿmash",
+          "Ismāʿīl ibn Abī Khālid",
+          "Muḥammad ibn Sālim (inheritance shares)",
+          "Muḥammad ibn Isḥāq (Maghāzī)"
+        ],
+        "reportedStudents": [],
+        "notableReports": [
+          "He heard from Manṣūr ibn al-Muʿtamir, Mughīra, al-Aʿmash and Ismāʿīl ibn Abī Khālid.",
+          "He learned inheritance shares from Muḥammad ibn Sālim and Maghāzī from Muḥammad ibn Isḥāq.",
+          "Died in Kufa in 183 AH.",
+          "Ibn Saʿd reports that he was considered weak, although narrations were transmitted from him."
+        ],
+        "dates": {
+          "death": "183 AH"
+        },
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "365",
+              "section": "The later classes of Kufa; entry 2731",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "source_located_profile",
+        "reviewNotes": "Preserve the weak assessment and distinguish hadith transmission from his specific study of inheritance and Maghāzī."
+      }
+    },
+    {
+      "id": "yaqla-ibn-ubayd-al-tanafisi",
+      "names": [
+        {
+          "value": "يعلى بن عبيد الطنافسي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Yaʿlā ibn ʿUbayd al-Ṭanāfisī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "other",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "366",
+            "section": "The later classes of Kufa; entry 2736",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase"
+        }
+      ],
+      "profile": {
+        "fullName": "Yaʿlā ibn ʿUbayd ibn Abī Umayya al-Ṭanāfisī",
+        "kunya": "Abū Yūsuf",
+        "tribalAffiliation": [],
+        "residence": [
+          "Kufa"
+        ],
+        "summary": "A Kufan hadith transmitter. Ibn Saʿd records his birth and death dates and describes him as trustworthy with many reports.",
+        "scholarlyRoles": [
+          "Hadith transmitter"
+        ],
+        "reportedTeachers": [],
+        "reportedStudents": [],
+        "notableReports": [
+          "Born in 117 AH during the caliphate of Hishām ibn ʿAbd al-Malik.",
+          "Died in Kufa on 5 Shawwāl 209 AH.",
+          "Ibn Saʿd describes him as trustworthy and prolific in narration."
+        ],
+        "dates": {
+          "birth": "117 AH",
+          "death": "5 Shawwāl 209 AH"
+        },
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "366",
+              "section": "The later classes of Kufa; entry 2736",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "source_located_profile",
+        "reviewNotes": "Profile summarized from Ibn Saʿd's entry; no unreported relationships inferred."
+      }
+    },
+    {
+      "id": "muhammad-ibn-ubayd-al-tanafisi",
+      "names": [
+        {
+          "value": "محمد بن عبيد الطنافسي",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Muḥammad ibn ʿUbayd al-Ṭanāfisī",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "other",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "366",
+            "section": "The later classes of Kufa; entry 2737",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase"
+        }
+      ],
+      "profile": {
+        "fullName": "Muḥammad ibn ʿUbayd ibn Abī Umayya al-Ṭanāfisī",
+        "kunya": "Abū ʿAbd Allāh",
+        "tribalAffiliation": [],
+        "residence": [
+          "Kufa"
+        ],
+        "summary": "A Kufan hadith transmitter and brother of Yaʿlā ibn ʿUbayd. Ibn Saʿd records that he lived in Baghdad before returning to Kufa, and describes him as trustworthy with many reports.",
+        "scholarlyRoles": [
+          "Hadith transmitter"
+        ],
+        "reportedTeachers": [],
+        "reportedStudents": [],
+        "notableReports": [
+          "Lived in Baghdad for an extended period before returning to Kufa.",
+          "Died in Kufa in 204 AH, before his brother Yaʿlā.",
+          "Ibn Saʿd describes him as trustworthy, prolific in narration and a man of the Sunna and community."
+        ],
+        "dates": {
+          "death": "204 AH"
+        },
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "366",
+              "section": "The later classes of Kufa; entry 2737",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "source_located_profile",
+        "reviewNotes": "Profile summarized from Ibn Saʿd's entry; no unreported relationships inferred."
+      }
+    },
+    {
+      "id": "qabisah-ibn-uqbah",
+      "names": [
+        {
+          "value": "قبيصة بن عقبة",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Qabīṣa ibn ʿUqba",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "other",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "369",
+            "section": "The later classes of Kufa; entry 2757",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase"
+        }
+      ],
+      "profile": {
+        "fullName": "Qabīṣa ibn ʿUqba",
+        "kunya": "Abū ʿĀmir",
+        "tribalAffiliation": [
+          "Banū Suwāʾa ibn ʿĀmir ibn Ṣaʿṣaʿa"
+        ],
+        "residence": [
+          "Kufa"
+        ],
+        "summary": "A Kufan hadith transmitter whose entry explicitly emphasizes the large number of reports he transmitted from Sufyān al-Thawrī.",
+        "scholarlyRoles": [
+          "Hadith transmitter"
+        ],
+        "reportedTeachers": [
+          "Sufyān al-Thawrī"
+        ],
+        "reportedStudents": [],
+        "notableReports": [
+          "Died in Kufa in Ṣafar 215 AH.",
+          "Ibn Saʿd describes him as trustworthy and truthful, with many reports from Sufyān al-Thawrī."
+        ],
+        "dates": {
+          "death": "Ṣafar 215 AH"
+        },
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "369",
+              "section": "The later classes of Kufa; entry 2757",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "source_located_profile",
+        "reviewNotes": "Profile summarized from Ibn Saʿd's entry; no unreported relationships inferred."
+      }
+    },
+    {
+      "id": "yahya-ibn-said-aban",
+      "names": [
+        {
+          "value": "يحيى بن سعيد بن أبان",
+          "language": "ar",
+          "kind": "personal",
+          "sourceId": "ibn-sad-tabaqat"
+        },
+        {
+          "value": "Yaḥyā ibn Saʿīd ibn Abān",
+          "language": "en",
+          "kind": "normalized",
+          "sourceId": "ibn-sad-tabaqat"
+        }
+      ],
+      "generation": "other",
+      "identityStatus": "identified",
+      "evidence": [
+        {
+          "sourceId": "ibn-sad-tabaqat",
+          "locator": {
+            "volume": 6,
+            "page": "366",
+            "section": "The later classes of Kufa; entry 2739",
+            "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+          },
+          "status": "source_located",
+          "wordingType": "paraphrase"
+        }
+      ],
+      "profile": {
+        "fullName": "Yaḥyā ibn Saʿīd ibn Abān ibn Saʿīd ibn al-ʿĀṣ ibn Saʿīd ibn al-ʿĀṣ ibn Umayya ibn ʿAbd Shams",
+        "kunya": "Abū Ayyūb",
+        "tribalAffiliation": [],
+        "residence": [
+          "Kufa"
+        ],
+        "summary": "A transmitter from the Umayyad line who later moved to Baghdad. Ibn Saʿd explicitly lists several of his hadith sources and separately notes that he transmitted Maghāzī from Muḥammad ibn Isḥāq.",
+        "scholarlyRoles": [
+          "Hadith transmitter"
+        ],
+        "reportedTeachers": [
+          "al-Aʿmash",
+          "Hishām ibn ʿUrwa",
+          "Yaḥyā ibn Saʿīd al-Anṣārī",
+          "Ismāʿīl ibn Abī Khālid",
+          "Muḥammad ibn Isḥāq (Maghāzī)"
+        ],
+        "reportedStudents": [],
+        "notableReports": [
+          "Transmitted from al-Aʿmash, Hishām ibn ʿUrwa, Yaḥyā ibn Saʿīd al-Anṣārī and Ismāʿīl ibn Abī Khālid.",
+          "He transmitted Maghāzī from Muḥammad ibn Isḥāq.",
+          "Moved to Baghdad, lived there and died there."
+        ],
+        "dates": {},
+        "sourceRecords": [
+          {
+            "sourceId": "ibn-sad-tabaqat",
+            "locator": {
+              "volume": 6,
+              "page": "366",
+              "section": "The later classes of Kufa; entry 2739",
+              "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+            },
+            "status": "source_located",
+            "wordingType": "paraphrase"
+          }
+        ],
+        "status": "source_located_profile",
+        "reviewNotes": "Keep the Maghāzī transmission from Ibn Isḥāq distinguished from the named hadith sources."
+      }
     }
   ],
   "claims": [
@@ -34629,6 +35280,96 @@
       "status": "source_located",
       "confidence": "high",
       "reviewNotes": "Direct transmission statement in the individual biography."
+    },
+    {
+      "id": "ibnsad-uqba-from-amash",
+      "subjectId": "al-amash",
+      "objectId": "uqba-ibn-khalid-al-sakuni",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "365",
+        "section": "The later classes of Kufa; entry 2730",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly lists al-Aʿmash among those from whom ʿUqba ibn Khālid transmitted.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit transmission wording in the individual entry. The source's separate mention of Maghāzī or other study is not automatically generalized to hadith."
+    },
+    {
+      "id": "ibnsad-uqba-from-hisham",
+      "subjectId": "hisham-ibn-urwa",
+      "objectId": "uqba-ibn-khalid-al-sakuni",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "365",
+        "section": "The later classes of Kufa; entry 2730",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly lists Hishām ibn ʿUrwa among those from whom ʿUqba ibn Khālid transmitted.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit transmission wording in the individual entry. The source's separate mention of Maghāzī or other study is not automatically generalized to hadith."
+    },
+    {
+      "id": "ibnsad-qabisa-from-thawri",
+      "subjectId": "sufyan-al-thawri",
+      "objectId": "qabisah-ibn-uqbah",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "369",
+        "section": "The later classes of Kufa; entry 2757",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly states that Qabīṣa ibn ʿUqba transmitted many reports from Sufyān al-Thawrī.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit transmission wording in the individual entry. The source's separate mention of Maghāzī or other study is not automatically generalized to hadith."
+    },
+    {
+      "id": "ibnsad-yahya-aban-from-amash",
+      "subjectId": "al-amash",
+      "objectId": "yahya-ibn-said-aban",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "366",
+        "section": "The later classes of Kufa; entry 2739",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly lists al-Aʿmash among those from whom Yaḥyā ibn Saʿīd ibn Abān transmitted.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit transmission wording in the individual entry. The source's separate mention of Maghāzī or other study is not automatically generalized to hadith."
+    },
+    {
+      "id": "ibnsad-yahya-aban-from-hisham",
+      "subjectId": "hisham-ibn-urwa",
+      "objectId": "yahya-ibn-said-aban",
+      "relationType": "narrated_from",
+      "sourceId": "ibn-sad-tabaqat",
+      "locator": {
+        "volume": 6,
+        "page": "366",
+        "section": "The later classes of Kufa; entry 2739",
+        "digitalUrl": "https://tafseel.ch/en/books/tabaqat-ibn-saad/623-last-classes-of-kufa"
+      },
+      "translation": "Ibn Saʿd explicitly lists Hishām ibn ʿUrwa among those from whom Yaḥyā ibn Saʿīd ibn Abān transmitted.",
+      "wordingType": "paraphrase",
+      "status": "source_located",
+      "confidence": "high",
+      "reviewNotes": "Explicit transmission wording in the individual entry. The source's separate mention of Maghāzī or other study is not automatically generalized to hadith."
     }
   ]
 }
