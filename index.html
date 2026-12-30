@@ -384,7 +384,7 @@ fetch('data/research-corpus.json').then(r=>r.ok?r.json():null).then(d=>{if(!d)re
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function bioMarkup(){
  const id=profileAliases[cur]||cur,p=researchProfiles[id];
- if(!p)return `<div class="profile"><p>Died about ${esc(by[cur].d)} AH. Timeline region: ${esc(reg[cur]||'Not assigned')}.</p><p>No extended source-backed profile has been added for this scholar yet. The timeline currently has a basic record only.</p></div>`;
+ if(!p){const teachers=teach(cur).map(x=>x.n),students=studs(cur).map(x=>x.n);return `<div class="profile"><p><b>Timeline biography</b></p><p>Died about ${esc(by[cur].d)} AH. Timeline region: ${esc(reg[cur]||'Not assigned')}.</p><p><b>Teachers in current dataset:</b> ${esc(teachers.join(', ')||'Not yet recorded')}</p><p><b>Students in current dataset:</b> ${esc(students.join(', ')||'Not yet recorded')}</p><p>No expanded biographical entry has been source-checked for this scholar yet. This is a basic timeline profile, not a complete biography.</p></div>`;}
  const list=(label,items)=>items?.length?`<h3>${label}</h3><p>${items.map(esc).join(' · ')}</p>`:'';
  const dates=p.dates||{},source=p.sourceRecords?.[0]?.locator?.digitalUrl;
  return `<div class="profile"><p>${esc(p.summary||'')}</p>
