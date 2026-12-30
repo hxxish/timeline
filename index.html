@@ -75,7 +75,7 @@ header>p{font-size:12px;margin:2px 0 5px}
 <header>
 <h1>The Living Timeline <span class="build-tag">Updated · 30 Dec 2026</span></h1>
 <p>Solid line: found in a named source online, awaiting a scholar’s review. Dashed line: not yet checked. Dates and placements are unchecked.</p>
-<div class="row toolbar"><input id="q" list="names" placeholder="Search a scholar" aria-label="Search a scholar"><datalist id="names"></datalist><button id="only" aria-pressed="false">Sourced links only</button></div>
+<div class="row toolbar"><input id="q" list="names" placeholder="Search a scholar" aria-label="Search a scholar"><datalist id="names"></datalist><button id="only" aria-pressed="false">Sourced links only</button><button id="clear" type="button">Show all scholars</button></div>
 </header>
 <main id="layout"><div class="scroll" id="sc"><div class="timeline-zoom" aria-label="Timeline zoom"><span>Zoom</span><button id="out" aria-label="Zoom timeline out">−</button><button id="in" aria-label="Zoom timeline in">+</button></div><svg id="tl" role="group" aria-label="Timeline by region and death year"></svg></div><aside id="side"><section id="net" aria-live="polite"></section><section id="books"></section></aside></main>
 <script>
@@ -390,7 +390,7 @@ function timeline(){
   const W=X(1470)+100;let h='';
   bands.forEach(([n,y,ht],i)=>h+=`<rect y="${y}" width="${W}" height="${ht}" fill="var(--bg)" opacity="${i%2?0:.8}"/><text x="8" y="${y+17}" style="font-weight:700;fill:var(--mute)">${n}</text>`);
   [11,50,100,150,200,250,300,500,700,900,1100,1300,1420].forEach(y=>h+=`<path d="M${X(y)} 30V${top}" stroke="var(--line)" opacity=".5"/><text x="${X(y)-12}" y="22">${y} AH</text>`);
-  const c=by[cur],T=teach(cur),St=studs(cur),near=new Set([cur,...T.map(p=>p.id),...St.map(p=>p.id)]);
+  const c=cur?by[cur]:null,T=cur?teach(cur):[],St=cur?studs(cur):[],near=cur?new Set([cur,...T.map(p=>p.id),...St.map(p=>p.id)]):new Set();
   P.forEach(p=>teach(p.id).forEach(a=>{if(a.id!==cur&&p.id!==cur)h+=`<path d="M${a.x} ${a.y}L${p.x} ${p.y}" stroke="var(--line)" opacity=".25"/>`}));
   T.forEach((a,i)=>h+=path(a.x,a.y,c.x,c.y,'--t',ok(a.id,cur),i*.08));
   St.forEach((a,i)=>h+=path(c.x,c.y,a.x,a.y,'--s',ok(cur,a.id),.5+i*.06));
@@ -399,6 +399,7 @@ function timeline(){
   const s=$('tl');s.setAttribute('width',W);s.setAttribute('height',top);s.innerHTML=h;
 }
 function network(){
+  if(!cur){$('net').innerHTML='<h2>All scholars</h2><p>No scholar selected. All names are shown on the timeline without connection highlights.</p><p>Select any name to explore their teachers, students and profile.</p>';return}
   const c=by[cur],T=teach(cur),St=studs(cur),H=Math.max(T.length,St.length,3)*34+40,cy=H/2+10;
   const node=(p,i,n,x,anchor,col)=>{const y=cy+(i-(n-1)/2)*34,edge=x<180?x+6:x-6;return [y,`<g data-p="${p.id}" tabindex="0" role="button"><rect x="${x<180?0:232}" y="${y-15}" width="128" height="30" fill="transparent"/><circle cx="${edge}" cy="${y}" r="5" fill="var(${col})"/><text x="${x<180?edge-9:edge+9}" y="${y+5}" text-anchor="${anchor}" style="font-size:${p.n.length>15?11:13}px">${p.n}</text></g>`]};
   let lines='',nodes='';
@@ -413,8 +414,9 @@ function network(){
   <h3>Sources for these links</h3>${ev||'<p>No sourced link for this scholar yet.</p>'}`;
 }
 
-function draw(move=true){timeline();network();if(move){const s=$('sc'),p=by[cur];s.scrollTo({left:p.x-s.clientWidth/2,top:p.y-s.clientHeight/2,behavior:'smooth'})}}
-function pick(id){if(id===cur){bio=!bio;network();return}trail.push(cur);cur=id;bio=false;draw()}
+function draw(move=true){timeline();network();if(move&&cur){const s=$('sc'),p=by[cur];s.scrollTo({left:p.x-s.clientWidth/2,top:p.y-s.clientHeight/2,behavior:'smooth'})}}
+function clearSelection(){cur=null;trail=[];bio=false;draw(false)}
+function pick(id){if(id===cur){clearSelection();return}if(cur)trail.push(cur);cur=id;bio=false;draw()}
 $('books').innerHTML='<h2>Books and commentaries</h2>'+B.map(([w,a,[c,ca]])=>`<div class="row"><button data-p="${a}">${w}</button><span>explained by</span><button data-p="${ca}">${c}, ${by[ca].n}</button></div>`).join('');
 $('names').innerHTML=P.map(p=>`<option value="${p.n}">${p.ar}</option>`).join('');
 const normalizeSearch=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,'').replace(/[^a-z0-9\u0600-\u06ff]+/g,' ').trim().replace(/\s+/g,' ');
@@ -424,7 +426,8 @@ $('q').addEventListener('change',e=>searchScholar(e.target.value));
 $('q').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();searchScholar(e.target.value)}});
 document.addEventListener('click',e=>{const n=e.target.closest('[data-p]');
   if(n)pick(n.dataset.p);
-  else if(e.target.id==='back'){cur=trail.pop();bio=false;draw()}
+  else if(e.target.id==='back'){cur=trail.pop()||null;bio=false;draw()}
+  else if(e.target.id==='clear'){clearSelection()}
   else if(e.target.id==='prof'){bio=!bio;network()}
   else if(e.target.id==='only'){only=!only;e.target.setAttribute('aria-pressed',only);draw(false)}
   else if(e.target.id==='in'){z=Math.min(2.8,z*1.2);draw(false)}
