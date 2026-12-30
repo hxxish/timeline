@@ -376,6 +376,22 @@ const P=D.split('\n').map(l=>{const[id,n,ar,d,t]=l.split('|');return{id,n,ar,d:+
 const B=[['al-Muwatta’','malik',['al-Tamhid','abdbarr']],['Sahih al-Bukhari','bukhari',['Fath al-Bari','hajar']],['Sahih Muslim','muslim',['al-Minhaj','nawawi']],['al-‘Aqidah al-Tahawiyyah','tahawi',['Sharh','ibnabiizz']],['Bulugh al-Maram','hajar',['Subul al-Salam','sanani']]];
 const by=Object.fromEntries(P.map(p=>[p.id,p])),$=id=>document.getElementById(id);
 const LANES=['Madinah','Makkah and Yemen','Iraq','Syria','Egypt','East','West and India'];
+const profileAliases={alqama:'alqama-ibn-qays',shabi:'amir-al-shabi',nakhai:'ibrahim-al-nakhai',amash:'al-amash',masruq:'masruq-ibn-al-ajda',aswad:'al-aswad-ibn-yazid',thawri:'sufyan-al-thawri',waki:'waki-ibn-al-jarrah'};
+let researchProfiles={};
+fetch('data/research-corpus.json').then(r=>r.ok?r.json():null).then(d=>{if(!d)return;researchProfiles=Object.fromEntries((d.people||[]).filter(p=>p.profile).map(p=>[p.id,p.profile]));if(cur&&bio)network()}).catch(()=>{});
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function bioMarkup(){
+ const id=profileAliases[cur]||cur,p=researchProfiles[id];
+ if(!p)return `<div class="profile"><p>Died about ${esc(by[cur].d)} AH. Timeline region: ${esc(reg[cur]||'Not assigned')}.</p><p>No extended source-backed profile has been added for this scholar yet. The timeline currently has a basic record only.</p></div>`;
+ const list=(label,items)=>items?.length?`<h3>${label}</h3><p>${items.map(esc).join(' · ')}</p>`:'';
+ const dates=p.dates||{},source=p.sourceRecords?.[0]?.locator?.digitalUrl;
+ return `<div class="profile"><p>${esc(p.summary||'')}</p>
+ <p><b>Full name:</b> ${esc(p.fullName||'Not recorded')}<br><b>Kunya:</b> ${esc(p.kunya||'Not recorded')}<br><b>Tribe / affiliation:</b> ${esc((p.tribalAffiliation||[]).join(', ')||'Not recorded')}<br><b>Places:</b> ${esc((p.residence||[]).join(', ')||'Not recorded')}<br><b>Dates:</b> birth: ${esc(dates.birth||'Unknown')}; death: ${esc(dates.death||'Unknown')}</p>
+ ${list('Scholarly roles',p.scholarlyRoles)}${list('Teachers reported',p.reportedTeachers)}${list('Students reported',p.reportedStudents)}${list('Notable reports',p.notableReports)}
+ ${source?`<p><a href="${esc(source)}" target="_blank" rel="noopener">Open source biography</a></p>`:''}
+ <p><small>Profile status: ${esc(p.status||'source located')}. ${esc(p.reviewNotes||'')}</small></p></div>`;
+}
+
 let z=1.25,cur='abbas',trail=[],only=false,bio=false;
 const ok=(t,s)=>!!E[t+'>'+s];
 const teach=id=>by[id].t.filter(t=>!only||ok(t,id)).map(i=>by[i]);
@@ -394,8 +410,8 @@ function timeline(){
   P.forEach(p=>teach(p.id).forEach(a=>{if(a.id!==cur&&p.id!==cur)h+=`<path d="M${a.x} ${a.y}L${p.x} ${p.y}" stroke="var(--line)" opacity=".25"/>`}));
   T.forEach((a,i)=>h+=path(a.x,a.y,c.x,c.y,'--t',ok(a.id,cur),i*.08));
   St.forEach((a,i)=>h+=path(c.x,c.y,a.x,a.y,'--s',ok(cur,a.id),.5+i*.06));
-  h+=`<circle class="ring" cx="${c.x}" cy="${c.y}" r="10" fill="none" stroke="var(--ink)"/>`;
-  P.forEach(p=>h+=`<g data-p="${p.id}" tabindex="0" role="button" class="${near.has(p.id)?'':'dim'}"><rect x="${p.x-9}" y="${p.y-14}" width="${p.n.length*7.5+22}" height="28" fill="transparent"/><circle cx="${p.x}" cy="${p.y}" r="${p.id===cur?8:5}" fill="var(${p.id===cur?'--ink':T.includes(p)?'--t':St.includes(p)?'--s':'--mute'})"/><text x="${p.x+10}" y="${p.y+5}">${p.n}</text></g>`);
+  h+=`${c?'<circle class="ring" cx="'+c.x+'" cy="'+c.y+'" r="10" fill="none" stroke="var(--ink)"/>':''}`;
+  P.forEach(p=>h+=`<g data-p="${p.id}" tabindex="0" role="button" class="${cur&&!near.has(p.id)?'dim':''}"><rect x="${p.x-9}" y="${p.y-14}" width="${p.n.length*7.5+22}" height="28" fill="transparent"/><circle cx="${p.x}" cy="${p.y}" r="${p.id===cur?8:5}" fill="var(${p.id===cur?'--ink':cur&&T.includes(p)?'--t':cur&&St.includes(p)?'--s':'--mute'})"/><text x="${p.x+10}" y="${p.y+5}">${p.n}</text></g>`);
   const s=$('tl');s.setAttribute('width',W);s.setAttribute('height',top);s.innerHTML=h;
 }
 function network(){
@@ -408,7 +424,7 @@ function network(){
   const ev=[...T.map(p=>[p,c]),...St.map(p=>[c,p])].filter(([a,b])=>ok(a.id,b.id)).map(([a,b])=>{const k=E[a.id+'>'+b.id],[src,q,u]=S[k];return `<div class="ev"><b>${a.n} to ${b.n}</b><br><span class="ar" lang="ar" dir="rtl">${Q[a.id+'>'+b.id]||q}</span><br><a href="${u}" target="_blank" rel="noopener">${src}</a></div>`}).join('');
   const works=B.flatMap(([w,a,[k,ka]])=>a===cur?[w]:ka===cur?[k]:[]);
   $('net').innerHTML=`<div class="row">${trail.length?'<button id="back">Back</button>':''}<h2>${c.n}</h2>${c.ar?`<span class="ar" lang="ar" dir="rtl">${c.ar}</span>`:""}<button id="prof" aria-pressed="${bio}">Profile</button></div>
-  ${bio?`<p>Died about ${c.d} AH. Placed under ${reg[cur]}. Works here: ${works.join(', ')||'none'}. Biography not written yet.</p>`:''}
+  ${bio?bioMarkup():''}
   <p>Teachers on the left, students on the right.</p>
   <svg id="map" viewBox="0 0 360 ${H}" role="group" aria-label="Teachers and students of ${c.n}">${lines}<circle cx="180" cy="${cy}" r="14" fill="var(--ink)" data-p="${cur}"/>${nodes}<text x="180" y="${cy+32}" text-anchor="middle" style="font-weight:700">${c.n}</text></svg>
   <h3>Sources for these links</h3>${ev||'<p>No sourced link for this scholar yet.</p>'}`;
